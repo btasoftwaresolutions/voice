@@ -1,0 +1,38 @@
+==> Khởi tạo VieNeu (giọng: Mai Anh) ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+==> Model sẵn sàng. Bắt đầu đọc 33 câu.
+  [1/33] ti  3.20s
+  [2/33] ov0  2.48s
+  [3/33] ov1  4.24s
+  [4/33] ov2  2.08s
+  [5/33] ov3  2.72s
+  [6/33] ov4  3.44s
+  [7/33] ov5  2.24s
+  [8/33] ov6  1.76s
+  [9/33] ov7  1.92s
+  [10/33] ov8  1.36s
+  [11/33] ov9  3.28s
+  [12/33] ov10  2.80s
+  [13/33] ov11  3.28s
+  [14/33] ov12  3.04s
+  [15/33] ov13  3.76s
+  [16/33] ov14  3.28s
+  [17/33] ov15  2.88s
+  [18/33] ov16  2.88s
+  [19/33] ad0  2.40s
+  [20/33] ad1  1.44s
+  [21/33] ad2  2.96s
+  [22/33] ad3  1.68s
+  [23/33] ad4  3.44s
+  [24/33] ad5  3.04s
+  [25/33] ad6  3.20s
+  [26/33] ad7  2.40s
+  [27/33] ad8  2.40s
+  [28/33] ad9  4.08s
+  [29/33] ad10  4.16s
+  [30/33] ad11  2.56s
+  [31/33] ad12  1.92s
+  [32/33] ad13  2.48s
+  [33/33] end  2.64s
+==> Ghép thành vo_track_vieneu.wav ...
+==> XONG -> vo_track_vieneu.wav  ( 29.7 MB )
