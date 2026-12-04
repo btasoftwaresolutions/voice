@@ -32,7 +32,7 @@ $PY -m pip install --upgrade $PIPFLAGS pip >/dev/null
 $PY -m pip install $PIPFLAGS vieneu
 
 echo "==> Tạo voice (lần đầu tải model VieNeu từ HuggingFace, hơi lâu)"
-VIENEU_VOICE="$VOICE" $PY vieneu_vo.py
+VIENEU_VOICE="$VOICE" $PY -u vieneu_vo.py 2>&1 | tee run.log
 
 echo ""
 echo "============================================================"
