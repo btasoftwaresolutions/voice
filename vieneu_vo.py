@@ -8,7 +8,8 @@
 import sys, subprocess, os, wave, contextlib
 from vieneu import Vieneu
 
-VOICE = sys.argv[1] if len(sys.argv) > 1 else "Mai Anh"
+import os
+VOICE = os.environ.get("VIENEU_VOICE", (sys.argv[1] if len(sys.argv) > 1 else "Mai Anh"))
 T = 154.5  # tổng thời lượng video (giây)
 os.makedirs("vo", exist_ok=True)
 
