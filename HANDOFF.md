@@ -40,6 +40,16 @@ Repo này chứa pipeline tạo lời thoại (voiceover) khớp timeline cho vi
      -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest out_vi.mp4
    ```
 
+
+## Đổi giọng cho video CŨ (154.5s) — hoặc video dùng lại bộ câu — KHÔNG cần VPS
+Kho câu đã cắt sẵn 25 giọng VN ở `lines/<slug-giọng>/<key>.m4a` (text chuẩn: `lines/lines_text.json`).
+Chỉ cần ghép lại tại chỗ (ffmpeg, không VieNeu):
+```bash
+ENGINE=bank VOICE="Quỳnh Anh" LANG=vi python3 vo_gen.py script.json vo_vi.m4a
+```
+`script.json` tham chiếu `key` của câu (ti, ov0..ov16, ad0..ad13, end). Câu nào KHÔNG có trong kho (lời mới) → vo_gen.py in ra danh sách "THIẾU"; chỉ những câu đó mới cần ENGINE=vieneu (VPS) rồi bổ sung vào `lines/`.
+`script_demo.json` = timeline video demo 154.5s (mẫu để copy).
+
 ## Tạo giọng VN (một lần, nếu cần) / clone giọng riêng
 - Tạo sẵn cả 25 giọng cho một timeline: xem `gen_all_voices.sh` + `vieneu_all.py`.
 - Clone giọng riêng (vd giọng Anh bản xứ cụ thể, hoặc giọng người thật có quyền dùng): đặt `refs/<tên>.wav` (+ `<tên>.txt` lời mẫu), dùng `ENGINE=vieneu REF=refs/<tên>.wav ... vo_gen.py` hoặc `vieneu_all.py` (tự quét `refs/`).
