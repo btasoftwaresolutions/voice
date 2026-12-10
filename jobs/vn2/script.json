@@ -1,0 +1,371 @@
+{
+"total": 1220.0,
+"lines": [
+{
+"key": "3e862b7d12b8",
+"start": 0.0,
+"end": 19.9,
+"vi": "Buổi chiều ở Nhà hàng Hương Việt. Một khách đặt bàn cho tối mai ngay trên oép sai, nhận mã đặt bàn tức thì."
+},
+{
+"key": "0579a9eb81cc",
+"start": 20.0,
+"end": 39.9,
+"vi": "Chủ quán thấy lượt đặt trên sơ đồ, xác nhận và giữ bàn chỉ với một chạm."
+},
+{
+"key": "27739a4115a8",
+"start": 40.0,
+"end": 59.9,
+"vi": "Đơn đến lấy và giao tận nơi bắt đầu đổ về từ oép sai của quán,"
+},
+{
+"key": "5444bdf12c45",
+"start": 60.0,
+"end": 79.9,
+"vi": "thu ngân nhận đơn trên máy bán hàng, gửi thẳng vào quầy pha."
+},
+{
+"key": "c943c3b088b6",
+"start": 80.0,
+"end": 99.9,
+"vi": "Ở bàn số ba, khách tự quét mã Q R và gọi món."
+},
+{
+"key": "d1eb96ade5b8",
+"start": 100.0,
+"end": 119.9,
+"vi": "Ở bàn khác, bồi bàn gọi món ngay trên điện thoại."
+},
+{
+"key": "d1a284347aea",
+"start": 120.0,
+"end": 139.9,
+"vi": "Tại quầy, khách mang đi được lên đơn trong vài chạm, hoặc chỉ cần nói."
+},
+{
+"key": "787d5188c3b3",
+"start": 140.0,
+"end": 159.9,
+"vi": "Ở quầy pha, mọi đơn hiện ngay theo thứ tự, làm xong món nào bấm món đó."
+},
+{
+"key": "a6eaf78a193b",
+"start": 160.0,
+"end": 179.9,
+"vi": "Màn hình gọi đơn mời khách lên nhận món, không cần gọi tên."
+},
+{
+"key": "1ba51bfc81db",
+"start": 180.0,
+"end": 199.9,
+"vi": "Cuối ca, thu ngân đếm két và chốt ca, chênh lệch hiện rõ từng đồng."
+},
+{
+"key": "7e0827bbf177",
+"start": 200.0,
+"end": 219.9,
+"vi": "Mỗi ly bán ra đã tự trừ từng nguyên liệu trong kho theo công thức."
+},
+{
+"key": "11e75599a706",
+"start": 220.0,
+"end": 239.9,
+"vi": "Và chủ quán xem toàn bộ ngày hôm đó, tại quán lẫn on lai, với lãi thật, từ bất cứ đâu."
+},
+{
+"key": "a8480ea424e6",
+"start": 240.0,
+"end": 259.9,
+"vi": "Mỗi quán trên Bi Ti Ây Ép en Bi có sẵn một oép sai bán hàng. Đây là giao diện đang dùng, mọi chỉnh sửa nằm ở bản nháp cho tới khi bấm Xuất bản."
+},
+{
+"key": "234bbe7bcb26",
+"start": 260.0,
+"end": 279.9,
+"vi": "Thư viện có một trăm bảy mươi mẫu. Tìm theo loại quán như trà sữa, cà phê hay bánh ngọt."
+},
+{
+"key": "9112498ff0c6",
+"start": 280.0,
+"end": 299.9,
+"vi": "Xem thử bất kỳ mẫu nào, cả trên máy tính lẫn điện thoại, nơi phần lớn khách sẽ xem. Không có gì thay đổi cho tới khi anh chị chọn dùng."
+},
+{
+"key": "5f3c07dd365e",
+"start": 300.0,
+"end": 319.9,
+"vi": "Bấm Tuỳ chỉnh giao diện để sửa chữ, ảnh và cách bày từng khối trên trang, rồi Xuất bản là oép sai cập nhật ngay."
+},
+{
+"key": "c19147da7e69",
+"start": 320.0,
+"end": 339.9,
+"vi": "Mỗi quán có sẵn một địa chỉ miễn phí đuôi  chấm bi ti ây ép en bi chấm com. Muốn chuyên nghiệp hơn, mua tên miền ở bất kỳ nhà đăng ký nào, trỏ đi en ét theo hướng dẫn, hệ thống tự xác minh và cấp ét ét eo."
+},
+{
+"key": "4104ad3205e0",
+"start": 340.0,
+"end": 359.9,
+"vi": "Từ đó khách vào tên miền của quán để xem thực đơn, đặt món, đặt bàn và tích điểm, tất cả chung một hệ thống với quầy."
+},
+{
+"key": "17871b46dbea",
+"start": 360.0,
+"end": 379.9,
+"vi": "Ở bước đặt hàng, khách chọn giao tận nơi và gõ địa chỉ. Hệ thống gợi ý địa chỉ chính xác, chọn một chạm là xong."
+},
+{
+"key": "900045576380",
+"start": 380.0,
+"end": 399.9,
+"vi": "Khách xác nhận tên và số điện thoại người nhận, địa chỉ được lưu cho lần đặt sau."
+},
+{
+"key": "620af40bb637",
+"start": 400.0,
+"end": 419.9,
+"vi": "Phí giao tự tính theo quãng đường thật từ quán tới nhà khách, kèm thời gian giao dự kiến, cộng thẳng vào tổng tiền."
+},
+{
+"key": "27b850de3bac",
+"start": 420.0,
+"end": 439.9,
+"vi": "Khách trả trước bằng chuyển khoản Q R, ZaloPay, MoMo, hoặc trả tiền mặt khi nhận hàng."
+},
+{
+"key": "8dc78b1d665d",
+"start": 440.0,
+"end": 459.9,
+"vi": "Rồi khách theo dõi từng bước: quán đang pha, đã pha xong, đang giao tới, và nhắn quán ngay trên đơn nếu cần."
+},
+{
+"key": "44138d590d61",
+"start": 460.0,
+"end": 479.9,
+"vi": "Khách đặt bàn ngay trên oép sai của quán, bất kể giờ nào. Chọn số khách và ngày đến."
+},
+{
+"key": "1a4c75148b47",
+"start": 480.0,
+"end": 499.9,
+"vi": "Chỉ hiện những khung giờ quán còn nhận, theo giờ mở cửa và cài đặt đặt bàn của quán."
+},
+{
+"key": "5a5d3830ac72",
+"start": 500.0,
+"end": 519.9,
+"vi": "Khách nhập số điện thoại, tên, và chọn nhanh ghi chú như sinh nhật, có trẻ nhỏ hay cần ghế em bé."
+},
+{
+"key": "1854917b8d41",
+"start": 520.0,
+"end": 539.9,
+"vi": "Khách nhận ngay mã đặt bàn và mã Q R để đưa nhân viên khi đến quán."
+},
+{
+"key": "5a9767979d3c",
+"start": 540.0,
+"end": 559.9,
+"vi": "Trên trang quản lý, mọi lượt đặt hiện trên sơ đồ theo giờ và theo ngày, thấy ngay lúc nào đông khách."
+},
+{
+"key": "1506a9a32d92",
+"start": 560.0,
+"end": 579.9,
+"vi": "Mở lượt đặt để xem khách là ai, đi mấy người, có ghi chú gì. Hệ thống gợi ý sẵn bàn trống phù hợp."
+},
+{
+"key": "bb18501a641b",
+"start": 580.0,
+"end": 599.9,
+"vi": "Một chạm là xác nhận và giữ bàn. Khi khách đến, bấm Khách đến để nhận bàn."
+},
+{
+"key": "d92252a9c613",
+"start": 600.0,
+"end": 619.9,
+"vi": "Oép sai của quán có sẵn khu thành viên. Khách chỉ cần để lại số điện thoại khi mua là được tích điểm."
+},
+{
+"key": "1be748504a91",
+"start": 620.0,
+"end": 639.9,
+"vi": "Muốn dùng điểm hay đổi quà, khách đăng ký bằng tên, i meo và mật khẩu, xác thực bằng mã gửi về i meo."
+},
+{
+"key": "d7093f09243a",
+"start": 640.0,
+"end": 659.9,
+"vi": "Từ đó, mỗi đơn ở quầy, quét Q R tại bàn hay đặt trên oép sai đều được cộng điểm vào cùng một tài khoản."
+},
+{
+"key": "e43a5e65e411",
+"start": 660.0,
+"end": 679.9,
+"vi": "Trang nào trên oép sai của quán cũng có nút chat. Khách chọn nhanh câu hỏi về đơn, món hay đặt bàn, hoặc tự gõ."
+},
+{
+"key": "8afbb22a122c",
+"start": 680.0,
+"end": 699.9,
+"vi": "Khách gửi câu hỏi, không cần cài ứng dụng hay đăng nhập. Ngoài giờ, tin trả lời tự động báo khi nào quán phản hồi."
+},
+{
+"key": "594871946393",
+"start": 700.0,
+"end": 719.9,
+"vi": "Trên trang quản lý, tin nhắn từ oép sai về chung hộp thư với Phây búc, In xta gram và Zalo, đánh dấu rõ tin chờ trả lời."
+},
+{
+"key": "1eea358c83c3",
+"start": 720.0,
+"end": 739.9,
+"vi": "Gõ trả lời hoặc chọn câu mẫu có sẵn, gán hội thoại cho nhân viên khác khi cần."
+},
+{
+"key": "602dbefa5b30",
+"start": 740.0,
+"end": 759.9,
+"vi": "Câu trả lời hiện ngay trên màn hình của khách."
+},
+{
+"key": "164f9a2bf0d5",
+"start": 760.0,
+"end": 779.9,
+"vi": "Trong Trình chiếu mê nu, chọn cách khách xem thực đơn ở từng nơi: Q R tại bàn, Q R thẻ số, Q R tại quầy hay trên oép sai. Có sách mê nu lật trang, thẻ món, đĩa món, slider ảnh."
+},
+{
+"key": "9668a19b11f6",
+"start": 780.0,
+"end": 799.9,
+"vi": "Khách bấm Trình chiếu thực đơn, mỗi món hiện ảnh to, giá và mô tả, vuốt ngang để xem món tiếp theo."
+},
+{
+"key": "fbc21c1535d4",
+"start": 800.0,
+"end": 819.9,
+"vi": "Chuyển nhóm món chỉ một chạm, thích món nào thì thêm vào giỏ ngay. Món, giá và món tạm hết luôn khớp với thực đơn."
+},
+{
+"key": "be224b095ad7",
+"start": 820.0,
+"end": 839.9,
+"vi": "Trong Thuế và hoá đơn, kết nối hoá đơn điện tử qua SePay eInvoice hoặc Mắt Bão, chọn mẫu và ký hiệu hoá đơn, kể cả hoá đơn khởi tạo từ máy tính tiền."
+},
+{
+"key": "3b6a8901d4a8",
+"start": 840.0,
+"end": 859.9,
+"vi": "Chọn xuất tự động cho mọi đơn đã thanh toán, hoặc chỉ khi khách yêu cầu. Xuất nháp cho kế toán kiểm tra, hoặc ký và gửi cơ quan thuế ngay."
+},
+{
+"key": "8877047568b1",
+"start": 860.0,
+"end": 879.9,
+"vi": "Khách cần hoá đơn công ty? Mở đơn, nhập mã số thuế, i meo và tên đơn vị, bấm Xuất hoá đơn. Khách đặt on lai cũng tự điền thông tin hoá đơn khi đặt món."
+},
+{
+"key": "1ab45f5af8d4",
+"start": 880.0,
+"end": 899.9,
+"vi": "Mỗi bàn trong quán có một mã Q R gọi món riêng."
+},
+{
+"key": "0a026f814533",
+"start": 900.0,
+"end": 919.9,
+"vi": "In tất cả mã chỉ với một lần bấm. Mã gắn với bàn, đổi vị trí bàn không cần in lại."
+},
+{
+"key": "380e23b1f417",
+"start": 920.0,
+"end": 939.9,
+"vi": "Khách quét mã bằng điện thoại, thực đơn của đúng bàn đó mở ra ngay, không cần cài ứng dụng."
+},
+{
+"key": "4c2d098dd6d5",
+"start": 940.0,
+"end": 959.9,
+"vi": "Khách chọn món, thêm tóp pinh và số lượng."
+},
+{
+"key": "902271fee0d7",
+"start": 960.0,
+"end": 979.9,
+"vi": "Rồi xem lại món đã chọn, nhập số điện thoại để tích điểm, hoặc ghi chú như ít đá, ít ngọt."
+},
+{
+"key": "e38a432bcde5",
+"start": 980.0,
+"end": 999.9,
+"vi": "Khách chọn trả tiền mặt, chuyển khoản, ZaloPay hay MoMo, rồi bấm gửi món."
+},
+{
+"key": "712f0ac17eab",
+"start": 1000.0,
+"end": 1019.9,
+"vi": "Đơn của bàn hiện ngay trên điện thoại khách. Muốn thêm món thì bấm gọi thêm, mọi lượt cộng chung một hoá đơn bàn."
+},
+{
+"key": "1fb1d106deef",
+"start": 1020.0,
+"end": 1039.9,
+"vi": "Cần hỗ trợ? Một chạm là báo nhân viên tới bàn."
+},
+{
+"key": "05d687d3dbf8",
+"start": 1040.0,
+"end": 1059.9,
+"vi": "Còn ở trang quản lý, sơ đồ bàn cho thấy bàn nào có khách, bàn nào có món chờ mang ra, và tạm tính của từng bàn."
+},
+{
+"key": "56060a6dae41",
+"start": 1060.0,
+"end": 1079.9,
+"vi": "Mở trang P O S trên một TV hay máy tính bất kỳ, rồi chọn máy này làm Màn hình gọi đơn, hiện đơn của mọi máy bán hàng."
+},
+{
+"key": "a6daa044f9ad",
+"start": 1080.0,
+"end": 1099.9,
+"vi": "Thu ngân bán một đơn mang đi. Mã đơn in trên bill và tem ly."
+},
+{
+"key": "9af98678fbd6",
+"start": 1100.0,
+"end": 1119.9,
+"vi": "Mã đơn hiện ngay ở mục Đang chuẩn bị, khách nhìn màn hình là biết món đang được làm."
+},
+{
+"key": "c6df7efe7539",
+"start": 1120.0,
+"end": 1139.9,
+"vi": "Pha chế bấm xong, màn hình tự mời đơn lên quầy nhận món. Quầy gọn gàng, không cần gọi tên từng khách."
+},
+{
+"key": "89e1b45fd25e",
+"start": 1140.0,
+"end": 1159.9,
+"vi": "Trong mục Bill, tem ly, phiếu pha chế, chọn nội dung in trên bill: logo, lời chào, oai phai, tên thu ngân, điểm tích luỹ hay mã Q R chuyển khoản."
+},
+{
+"key": "1396ccb5c684",
+"start": 1160.0,
+"end": 1179.9,
+"vi": "Tem dán ly có nhiều khổ, bật tắt tên quán, giờ đặt, ghi chú của khách và giá món."
+},
+{
+"key": "0530f8567c5a",
+"start": 1180.0,
+"end": 1199.9,
+"vi": "Bán xong là in bill khổ 58 hoặc 80 milimet. Chưa có máy in vẫn in qua trình duyệt, tải về hoặc chia sẻ cho khách."
+},
+{
+"key": "f17914731d80",
+"start": 1200.0,
+"end": 1219.9,
+"vi": "Mỗi ly một tem, ghi rõ món, tóp pinh và số bàn, để pha chế không nhầm và khách nhận đúng ly của mình."
+}
+]
+}
