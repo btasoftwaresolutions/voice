@@ -1,0 +1,923 @@
+{
+"total": 3060.0,
+"lines": [
+{
+"key": "a35a1341046a",
+"start": 0.0,
+"end": 19.9,
+"vi": "Đã quản lý thực đơn bằng Ếch xeo? Vào Thực đơn, chọn Nhập từ Ếch xeo."
+},
+{
+"key": "be86d431011a",
+"start": 20.0,
+"end": 39.9,
+"vi": "Tải file mẫu trống, hoặc file mẫu đã điền sẵn để xem cách điền: nguyên liệu, bán thành phẩm, món và công thức."
+},
+{
+"key": "9a69c78dc739",
+"start": 40.0,
+"end": 59.9,
+"vi": "Điền xong, kéo thả file vào đây."
+},
+{
+"key": "48884693d75d",
+"start": 60.0,
+"end": 79.9,
+"vi": "Hệ thống kiểm tra từng dòng, báo lỗi, và tính sẵn giá vốn từng món trước khi ghi vào quán."
+},
+{
+"key": "b37d6cbcce6c",
+"start": 80.0,
+"end": 99.9,
+"vi": "Mọi cài đặt của quán nằm gọn trong một trang. Thay đổi lưu ngay và áp dụng cho mọi kênh bán."
+},
+{
+"key": "aab4ec63626d",
+"start": 100.0,
+"end": 119.9,
+"vi": "Tên quán, hotline và logo dùng chung cho oép sai, ứng dụng và hoá đơn in."
+},
+{
+"key": "0d2e851b5df7",
+"start": 120.0,
+"end": 139.9,
+"vi": "Mỗi chi nhánh có địa chỉ và số điện thoại riêng."
+},
+{
+"key": "fbc42494795b",
+"start": 140.0,
+"end": 159.9,
+"vi": "Giờ mở cửa cài theo từng ngày, thêm ca nghỉ trưa, hoặc áp dụng cho mọi ngày chỉ với một chạm."
+},
+{
+"key": "413d20e23e05",
+"start": 160.0,
+"end": 179.9,
+"vi": "Trong Mô hình phục vụ, chọn cách quán vận hành. Có pha chế hay bếp riêng, đơn sẽ xuống màn pha chế và làm theo mẻ."
+},
+{
+"key": "a5171320d8d4",
+"start": 180.0,
+"end": 199.9,
+"vi": "Bật bồi bàn để gọi món và thu tiền tại bàn. Quán nhỏ thì tắt đi, người bán tự làm hết, thao tác nhanh hơn."
+},
+{
+"key": "283f4983d620",
+"start": 200.0,
+"end": 219.9,
+"vi": "Chọn hình thức bán: tại quán, mang đi, đặt on lai đến lấy, giao hàng. Hình thức nào tắt sẽ ẩn khỏi máy bán hàng, mã Q R và oép sai."
+},
+{
+"key": "d1cce8d91485",
+"start": 220.0,
+"end": 239.9,
+"vi": "Cuối cùng, chọn thu tiền trước hay trả sau cho đơn tạo tại máy bán hàng. Đổi lại bất cứ lúc nào, dữ liệu không mất."
+},
+{
+"key": "709a2e156eb4",
+"start": 240.0,
+"end": 259.9,
+"vi": "Mọi máy ở quán quản lý tại một nơi: máy bán hàng, màn pha chế, màn bếp, màn hình khách."
+},
+{
+"key": "81aeec85f3d7",
+"start": 260.0,
+"end": 279.9,
+"vi": "Thêm máy mới không cần đưa mật khẩu. Chọn chi nhánh rồi tạo mã kích hoạt."
+},
+{
+"key": "19bbcdaae0de",
+"start": 280.0,
+"end": 299.9,
+"vi": "Mã kích hoạt có hạn ba phút và chỉ dùng một lần. Gửi mã qua Zalo cho nhân viên chỉ với một chạm."
+},
+{
+"key": "61f24dc2c578",
+"start": 300.0,
+"end": 319.9,
+"vi": "Trên máy mới, mở trang kích hoạt máy."
+},
+{
+"key": "196c5cd2aea2",
+"start": 320.0,
+"end": 339.9,
+"vi": "Nhập sáu số, bấm tiếp tục."
+},
+{
+"key": "6924d293e2f1",
+"start": 340.0,
+"end": 359.9,
+"vi": "Máy tự nhận đúng quán và chi nhánh. Chọn máy dùng làm gì: máy bán hàng, màn pha chế, màn bồi bàn, màn hình khách."
+},
+{
+"key": "54e4b769fa80",
+"start": 360.0,
+"end": 379.9,
+"vi": "Xong! Nhân viên chỉ cần chạm tên và nhập mã pin để bắt đầu."
+},
+{
+"key": "6bf1ccdba16b",
+"start": 380.0,
+"end": 399.9,
+"vi": "Mỗi quán có oép sai riêng, tên miền riêng."
+},
+{
+"key": "f0d18c20c4a2",
+"start": 400.0,
+"end": 419.9,
+"vi": "Khách lướt thực đơn với hình món đẹp mắt."
+},
+{
+"key": "4092f32347a0",
+"start": 420.0,
+"end": 439.9,
+"vi": "Chọn tóp pinh, số lượng, rồi thêm vào giỏ."
+},
+{
+"key": "fac50a90b61a",
+"start": 440.0,
+"end": 459.9,
+"vi": "Gọi thêm món khác chỉ với một chạm."
+},
+{
+"key": "34881ebb2c4d",
+"start": 460.0,
+"end": 479.9,
+"vi": "Giỏ hàng tự kiểm tra đơn tối thiểu và tính thuế."
+},
+{
+"key": "e02a09991905",
+"start": 480.0,
+"end": 499.9,
+"vi": "Chọn đến lấy, quán nhắn khi món xong."
+},
+{
+"key": "de9be462b99f",
+"start": 500.0,
+"end": 519.9,
+"vi": "Muốn lấy lúc khác? Hẹn giờ theo từng khung mười lăm phút."
+},
+{
+"key": "3d3e0b107648",
+"start": 520.0,
+"end": 539.9,
+"vi": "Khuyến mãi tự áp dụng, có ô nhập mã ưu đãi."
+},
+{
+"key": "c3d18be0af9c",
+"start": 540.0,
+"end": 559.9,
+"vi": "Trả bằng chuyển khoản Q R, ZaloPay, MoMo, hoặc trả khi đến lấy."
+},
+{
+"key": "d08db6fa80e5",
+"start": 560.0,
+"end": 579.9,
+"vi": "Khách theo dõi đơn trực tiếp: đã gửi, quán đang pha, món đã xong, mời đến lấy."
+},
+{
+"key": "9a0a8cb4e875",
+"start": 580.0,
+"end": 599.9,
+"vi": "Khi đặt on lai, khách thấy rõ tạm tính, khuyến mãi, thuế và tổng cộng."
+},
+{
+"key": "a14fbd39e625",
+"start": 600.0,
+"end": 619.9,
+"vi": "Chọn chuyển khoản Q R, ZaloPay, MoMo, hoặc trả khi nhận món."
+},
+{
+"key": "ce39b2f3dbcc",
+"start": 620.0,
+"end": 639.9,
+"vi": "Mã Q R đã điền sẵn số tiền và nội dung. Khách chỉ cần mở app ngân hàng và quét."
+},
+{
+"key": "f159e6a3fbfd",
+"start": 640.0,
+"end": 659.9,
+"vi": "Đơn được giữ trong mười phút chờ thanh toán."
+},
+{
+"key": "c09be60795af",
+"start": 660.0,
+"end": 679.9,
+"vi": "Ở quán, đơn hiện kèm nội dung chuyển khoản để đối soát nhanh."
+},
+{
+"key": "cb7b88d7993e",
+"start": 680.0,
+"end": 699.9,
+"vi": "Xác nhận đã nhận tiền, đơn chuyển sang đã thanh toán và vào bếp."
+},
+{
+"key": "3e0d47f32343",
+"start": 700.0,
+"end": 719.9,
+"vi": "Lúc chưa có đơn, màn hình khách tự trình chiếu món bán chạy, ưu đãi đang chạy và câu chào."
+},
+{
+"key": "61becab224e9",
+"start": 720.0,
+"end": 739.9,
+"vi": "Chủ quán chọn thời gian đổi ảnh, bật cho khách tự nhập số điện thoại tích điểm, và hiện mã Q R thanh toán to trên màn khách."
+},
+{
+"key": "4d9fafa0a1af",
+"start": 740.0,
+"end": 759.9,
+"vi": "Tải lên ảnh, video quảng cáo riêng. Một danh sách phát dùng chung cho nhiều màn hình."
+},
+{
+"key": "25d35d59168a",
+"start": 760.0,
+"end": 779.9,
+"vi": "Máy bán hàng chạy ngay trên điện thoại. Chọn hình thức: tại quầy, mang đi, đến lấy hay giao hàng."
+},
+{
+"key": "02fda4192461",
+"start": 780.0,
+"end": 799.9,
+"vi": "Chạm vào món để chọn tóp pinh."
+},
+{
+"key": "cc9f121ca0d6",
+"start": 800.0,
+"end": 819.9,
+"vi": "Chọn số lượng, giá cập nhật ngay, rồi thêm vào đơn."
+},
+{
+"key": "4ce11cd1bd6f",
+"start": 820.0,
+"end": 839.9,
+"vi": "Thêm món khác chỉ với một chạm."
+},
+{
+"key": "4073b323e1fe",
+"start": 840.0,
+"end": 859.9,
+"vi": "Trong giỏ, khuyến mãi và thuế được tính tự động."
+},
+{
+"key": "62acc3907c2b",
+"start": 860.0,
+"end": 879.9,
+"vi": "Chọn bàn trên sơ đồ. Bàn đang có khách hiện giờ vào, vẫn gọi thêm được."
+},
+{
+"key": "16336f8456ee",
+"start": 880.0,
+"end": 899.9,
+"vi": "Xong, bấm thanh toán."
+},
+{
+"key": "d99b657fe50a",
+"start": 900.0,
+"end": 919.9,
+"vi": "Khách trả bằng mã Q R chuyển khoản, ví điện tử, quẹt thẻ hay tiền mặt."
+},
+{
+"key": "0d1dacdc90e3",
+"start": 920.0,
+"end": 939.9,
+"vi": "Trả tiền mặt thì chọn nhanh mệnh giá, máy tự tính tiền thừa."
+},
+{
+"key": "5e4c78ab15d6",
+"start": 940.0,
+"end": 959.9,
+"vi": "Đơn xong, món tự gửi tới quầy pha chế, kho tự trừ theo công thức."
+},
+{
+"key": "49c7f87266b1",
+"start": 960.0,
+"end": 979.9,
+"vi": "In bill khổ năm bảy hoặc tám mươi, chia sẻ hoặc tải về."
+},
+{
+"key": "128b1a8404ca",
+"start": 980.0,
+"end": 999.9,
+"vi": "Quầy đông khách? Chạm vào trợ lý gọi món và nói."
+},
+{
+"key": "bdb26294b929",
+"start": 1000.0,
+"end": 1019.9,
+"vi": "Trợ lý hiểu đúng món, số lượng và tóp pinh. Có hai khách tên Lan, nên hỏi lại cho chắc."
+},
+{
+"key": "7ba038a042a5",
+"start": 1020.0,
+"end": 1039.9,
+"vi": "Chọn đúng khách, đơn được gắn vào khách hàng để tích điểm."
+},
+{
+"key": "0eee94bc9946",
+"start": 1040.0,
+"end": 1059.9,
+"vi": "Giỏ hàng đã điền sẵn, khuyến mãi tự áp."
+},
+{
+"key": "be5780c85205",
+"start": 1060.0,
+"end": 1079.9,
+"vi": "Thanh toán, món gửi tới quầy pha chế. Không cần bấm tìm từng món."
+},
+{
+"key": "49d93c356b4d",
+"start": 1080.0,
+"end": 1099.9,
+"vi": "Khách ngồi tại bàn, chưa muốn trả ngay?"
+},
+{
+"key": "3bd9c0892545",
+"start": 1100.0,
+"end": 1119.9,
+"vi": "Bật Trả sau, đơn được ghi vào hoá đơn của bàn."
+},
+{
+"key": "e3a6239fe484",
+"start": 1120.0,
+"end": 1139.9,
+"vi": "Món vẫn gửi ngay tới quầy pha chế."
+},
+{
+"key": "58595498baa3",
+"start": 1140.0,
+"end": 1159.9,
+"vi": "Mọi bàn chưa thanh toán nằm ở một chỗ, kèm số lượt gọi và thời gian ngồi."
+},
+{
+"key": "775a5f1223d3",
+"start": 1160.0,
+"end": 1179.9,
+"vi": "Khi khách gọi tính tiền, các lượt được cộng dồn, có giảm giá và in tạm tính."
+},
+{
+"key": "e7ae0428fbcd",
+"start": 1180.0,
+"end": 1199.9,
+"vi": "Muốn chia tiền? Chọn chia đều theo số người, hoặc chia theo món."
+},
+{
+"key": "1925e36038dc",
+"start": 1200.0,
+"end": 1219.9,
+"vi": "Mỗi người trả một cách: tiền mặt, MoMo hay chuyển khoản."
+},
+{
+"key": "dc315973f607",
+"start": 1220.0,
+"end": 1239.9,
+"vi": "Hoàn tất, bàn được giải phóng ngay cho khách mới."
+},
+{
+"key": "84a62167964d",
+"start": 1240.0,
+"end": 1259.9,
+"vi": "Đơn từ quầy, Q R tại bàn và oép sai về chung một danh sách, kèm số đơn và doanh thu trong ngày."
+},
+{
+"key": "4f159517fa0f",
+"start": 1260.0,
+"end": 1279.9,
+"vi": "Đơn khách vừa đặt trên oép sai hiện ở mục Chờ nhận, có giờ hẹn lấy."
+},
+{
+"key": "45fc967017a9",
+"start": 1280.0,
+"end": 1299.9,
+"vi": "Mở đơn xem món, tóp pinh, người đặt và cách thanh toán."
+},
+{
+"key": "97e03498c726",
+"start": 1300.0,
+"end": 1319.9,
+"vi": "Khách chuyển khoản Q R? Đối chiếu số tiền và nội dung, rồi xác nhận đã nhận tiền."
+},
+{
+"key": "154153866fb3",
+"start": 1320.0,
+"end": 1339.9,
+"vi": "Đơn hẹn giờ sẽ tự gửi bếp đúng lúc. Cần làm ngay thì bấm Gửi bếp ngay."
+},
+{
+"key": "5c843fb74d65",
+"start": 1340.0,
+"end": 1359.9,
+"vi": "Món đã xuống quầy pha chế. Khách thấy trạng thái cập nhật ngay trên điện thoại."
+},
+{
+"key": "e0a7bb523664",
+"start": 1360.0,
+"end": 1379.9,
+"vi": "Mỗi ca bán hàng có mê nu riêng: đơn trong ca, hoá đơn bàn, thu chi tiền mặt, và chốt ca."
+},
+{
+"key": "fe082409d6b4",
+"start": 1380.0,
+"end": 1399.9,
+"vi": "Trước khi chốt, hệ thống nhắc nhận đủ tiền mặt bồi bàn đang giữ, để két không bị lệch."
+},
+{
+"key": "a71a47c20c98",
+"start": 1400.0,
+"end": 1419.9,
+"vi": "Rồi kiểm tra bàn chưa thanh toán và thẻ số còn ở chỗ khách."
+},
+{
+"key": "345d7eef6d2e",
+"start": 1420.0,
+"end": 1439.9,
+"vi": "Đếm tiền theo từng mệnh giá. Số hệ thống tính chỉ hiện sau khi đếm xong, để việc đếm khách quan."
+},
+{
+"key": "49b302c421d4",
+"start": 1440.0,
+"end": 1459.9,
+"vi": "Kết quả so sánh ngay: thực đếm, hệ thống tính, và doanh thu theo từng hình thức thanh toán."
+},
+{
+"key": "e20090651a40",
+"start": 1460.0,
+"end": 1479.9,
+"vi": "Chốt ca xong, ca mới mở chỉ với một chạm, tên người mở ca được ghi lại."
+},
+{
+"key": "cca336df0667",
+"start": 1480.0,
+"end": 1499.9,
+"vi": "Đơn từ quầy, Q R tại bàn và oép sai hiện ngay trên màn pha chế, kèm tóp pinh, bàn và thời gian chờ."
+},
+{
+"key": "d489022ac47d",
+"start": 1500.0,
+"end": 1519.9,
+"vi": "Bấm bắt đầu làm, thu ngân và khách đều thấy đơn đang được pha."
+},
+{
+"key": "79a3e4d5b946",
+"start": 1520.0,
+"end": 1539.9,
+"vi": "Xong món nào, chạm vào món đó. Món nhiều ly hiện số lượng to, dễ nhìn."
+},
+{
+"key": "8752bf43c0e5",
+"start": 1540.0,
+"end": 1559.9,
+"vi": "Xong cả đơn, bồi bàn được báo mang món ra. Bấm nhầm thì gọi lại đơn chỉ với một chạm."
+},
+{
+"key": "f7977837f3be",
+"start": 1560.0,
+"end": 1579.9,
+"vi": "Phía trên đếm sẵn mỗi món cần làm bao nhiêu ly, để pha một lần cho nhiều đơn."
+},
+{
+"key": "76e60fc492d3",
+"start": 1580.0,
+"end": 1599.9,
+"vi": "Bồi bàn đăng nhập bằng mã pin, thấy ngay sơ đồ bàn: bàn trống, bàn có khách, bàn có món chờ mang ra."
+},
+{
+"key": "6fca384c1188",
+"start": 1600.0,
+"end": 1619.9,
+"vi": "Chạm vào bàn, chọn số khách và gọi món."
+},
+{
+"key": "ca6e5c68cb5d",
+"start": 1620.0,
+"end": 1639.9,
+"vi": "Chọn tóp pinh đúng như máy bán hàng."
+},
+{
+"key": "d019bcc36499",
+"start": 1640.0,
+"end": 1659.9,
+"vi": "Xem lại đơn rồi gửi pha chế."
+},
+{
+"key": "b8843839e49c",
+"start": 1660.0,
+"end": 1679.9,
+"vi": "Khu này cài trả trước, nên hệ thống nhắc thu tiền trước khi pha."
+},
+{
+"key": "53ec75d28f17",
+"start": 1680.0,
+"end": 1699.9,
+"vi": "Thu tiền ngay tại bàn, tiền mặt hay chuyển khoản đều được."
+},
+{
+"key": "235ab0b97a59",
+"start": 1700.0,
+"end": 1719.9,
+"vi": "Món sang quầy pha. Tiền bồi bàn đang giữ được ghi lại, cuối ca nộp quầy."
+},
+{
+"key": "7797d5e23746",
+"start": 1720.0,
+"end": 1739.9,
+"vi": "Khi pha xong, chuông reo trên máy bồi bàn cho tới khi có người nhận."
+},
+{
+"key": "3b901c41e1d1",
+"start": 1740.0,
+"end": 1759.9,
+"vi": "Danh sách món cần mang ra theo từng bàn."
+},
+{
+"key": "a359211a22a1",
+"start": 1760.0,
+"end": 1779.9,
+"vi": "Mang xong, chạm Mang hết. Không còn món nào bị quên."
+},
+{
+"key": "271c166ea621",
+"start": 1780.0,
+"end": 1799.9,
+"vi": "Trong thực đơn, mỗi món hiện sẵn giá vốn, tiền lãi và tỉ lệ food cost. Món nào vượt ngưỡng được tô đỏ."
+},
+{
+"key": "f61678447563",
+"start": 1800.0,
+"end": 1819.9,
+"vi": "Mở món để xem công thức cho một phần: nguyên liệu, bán thành phẩm, định mức ly và nắp. Đơn giá lấy từ giá vốn bình quân trong kho."
+},
+{
+"key": "a13f4d3c8cfb",
+"start": 1820.0,
+"end": 1839.9,
+"vi": "Giá bán, thuế, giá vốn và lãi gộp tính ngay. Food cost cao hơn mục tiêu, hệ thống gợi ý giá bán nên đặt, bấm một lần là áp dụng."
+},
+{
+"key": "21dc9ee0c39c",
+"start": 1840.0,
+"end": 1859.9,
+"vi": "Cốt trà, nước đường hay trân châu nấu sẵn được khai báo một lần là bán thành phẩm, dùng lại trong nhiều công thức món."
+},
+{
+"key": "690e77d83ce6",
+"start": 1860.0,
+"end": 1879.9,
+"vi": "Mỗi bán thành phẩm có công thức cho một mẻ, hạn dùng sau khi nấu và tồn tối thiểu. Giá vốn mỗi mililit tự tính từ nguyên liệu."
+},
+{
+"key": "198240d22f6f",
+"start": 1880.0,
+"end": 1899.9,
+"vi": "Khi nấu, bấm Nấu mẻ và chọn số mẻ. Hệ thống cho thấy nguyên liệu cần xuất và tồn kho hiện có."
+},
+{
+"key": "17bc33a9bd56",
+"start": 1900.0,
+"end": 1919.9,
+"vi": "Ghi nhận xong, nguyên liệu được trừ kho, thành phẩm cộng vào tồn, kèm mã phiếu sản xuất để tra lại."
+},
+{
+"key": "bb9fbc2897c4",
+"start": 1920.0,
+"end": 1939.9,
+"vi": "Trang Kho cho thấy giá trị tồn theo giá vốn bình quân, và cảnh báo ngay nguyên liệu dưới mức tối thiểu, bán thành phẩm sắp hết, hay đã lâu chưa kiểm kê."
+},
+{
+"key": "acf06875f4b5",
+"start": 1940.0,
+"end": 1959.9,
+"vi": "Tồn kho chạy theo sổ. Lọc theo mặt hàng, nghiệp vụ, người thực hiện hay khoảng ngày, rồi xuất Ếch xeo khi cần."
+},
+{
+"key": "26ded0dc68ea",
+"start": 1960.0,
+"end": 1979.9,
+"vi": "Bán một ly, hệ thống tự trừ từng nguyên liệu theo công thức. Nấu một mẻ, nguyên liệu xuất ra và thành phẩm nhập vào, kèm số chứng từ để đối chiếu."
+},
+{
+"key": "cb86d226872f",
+"start": 1980.0,
+"end": 1999.9,
+"vi": "Để kiểm kê, chọn một nhóm như nhóm Trà, hoặc bán thành phẩm cuối ca, rồi bấm Bắt đầu đếm."
+},
+{
+"key": "dc0df1cb0fd8",
+"start": 2000.0,
+"end": 2019.9,
+"vi": "Số trên máy được ẩn cho đến khi nhập số đếm thực tế, để nhân viên đếm thật chứ không chép theo máy. Nhập theo túi, hộp và phần lẻ."
+},
+{
+"key": "f38d6f367147",
+"start": 2020.0,
+"end": 2039.9,
+"vi": "Hệ thống tự quy đổi về gam hoặc gói, hiện chênh lệch từng món và tổng giá trị. Bấm Cân kho theo số đếm."
+},
+{
+"key": "a2b1b09cb966",
+"start": 2040.0,
+"end": 2059.9,
+"vi": "Mỗi lần kiểm kê có phiếu riêng, ghi rõ ai đếm, món nào thiếu, dư hay khớp, để chủ quán xem lại bất cứ lúc nào."
+},
+{
+"key": "72508a87d47a",
+"start": 2060.0,
+"end": 2079.9,
+"vi": "Trang Nhập hàng cho thấy tiền nhập trong tháng và số đang nợ nhà cung cấp. Có thể tạo phiếu từ ảnh hoá đơn, hoặc tạo phiếu thủ công."
+},
+{
+"key": "f320f8a2d349",
+"start": 2080.0,
+"end": 2099.9,
+"vi": "Chọn nhà cung cấp, chụp kèm ảnh hoá đơn nếu muốn. Hệ thống gợi ý sẵn những mặt hàng đang dưới mức tối thiểu."
+},
+{
+"key": "4190df5ff2fc",
+"start": 2100.0,
+"end": 2119.9,
+"vi": "Nhập theo hũ, thùng, bao như lúc mua. Hệ thống tự quy đổi ra gam, mililit để trừ kho cho đúng."
+},
+{
+"key": "1298416d6079",
+"start": 2120.0,
+"end": 2139.9,
+"vi": "Giá nhập tăng hay giảm so với lần trước là thấy ngay. Chọn ghi nợ, trả đủ hoặc trả một phần."
+},
+{
+"key": "8a4047c0613a",
+"start": 2140.0,
+"end": 2159.9,
+"vi": "Bấm Nhập kho, tồn kho và giá vốn bình quân cập nhật tức thì, kể cả giá vốn của những món dùng nguyên liệu đó."
+},
+{
+"key": "0cab9a22dd87",
+"start": 2160.0,
+"end": 2179.9,
+"vi": "Mỗi nhà cung cấp có người liên hệ, hạn thanh toán và số tiền đang nợ, rõ ràng từng đồng."
+},
+{
+"key": "a02e840e66a1",
+"start": 2180.0,
+"end": 2199.9,
+"vi": "Sổ quỹ cho thấy số dư đầu kỳ, tổng thu, tổng chi và số dư hiện tại của từng quỹ: két tiền mặt, tài khoản ngân hàng, ví điện tử."
+},
+{
+"key": "799dda2563bc",
+"start": 2200.0,
+"end": 2219.9,
+"vi": "Tiền bán hàng, nhập hàng hay trả nợ được ghi tự động. Các khoản khác, bấm Lập phiếu để tạo phiếu chi, phiếu thu hoặc chuyển quỹ."
+},
+{
+"key": "05c6fb13bf47",
+"start": 2220.0,
+"end": 2239.9,
+"vi": "Nhập số tiền, chọn quỹ chi và danh mục, ví dụ sửa chữa, rồi ghi người nhận."
+},
+{
+"key": "fa85faaa3c6b",
+"start": 2240.0,
+"end": 2259.9,
+"vi": "Ghi nội dung, đính kèm ảnh hoá đơn nếu có, và chọn có tính vào báo cáo lãi lỗ hay không."
+},
+{
+"key": "8de8b485dc8f",
+"start": 2260.0,
+"end": 2279.9,
+"vi": "Mỗi phiếu có mã riêng, ghi rõ ai lập, ai sửa, lúc nào. In phiếu ngay khi cần."
+},
+{
+"key": "c45693abe5aa",
+"start": 2280.0,
+"end": 2299.9,
+"vi": "Số dư các quỹ cập nhật tức thì. Lọc theo thu, chi, tìm theo mã hay nội dung, và xuất Ếch xeo gửi kế toán."
+},
+{
+"key": "ceda6f68a511",
+"start": 2300.0,
+"end": 2319.9,
+"vi": "Tạo chương trình chỉ trong vài giây. Đặt tên hiện cho khách, chọn ưu đãi: giảm phần trăm, giảm tiền, đồng giá, mua X tặng Y hay miễn phí giao. Ở đây giảm hai mươi phần trăm, tối đa mười lăm nghìn."
+},
+{
+"key": "50e003cce333",
+"start": 2320.0,
+"end": 2339.9,
+"vi": "Chọn nhóm món áp dụng, kênh bán gồm máy P O S, Q R tại bàn và oép sai, chi nhánh và ngày trong tuần."
+},
+{
+"key": "9ad810fcb85b",
+"start": 2340.0,
+"end": 2359.9,
+"vi": "Giới hạn theo khung giờ, đơn tối thiểu, khoảng ngày, hạng thành viên hoặc đúng ngày sinh nhật khách."
+},
+{
+"key": "e1a6ba3afb70",
+"start": 2360.0,
+"end": 2379.9,
+"vi": "Chọn có cộng dồn với chương trình khác hay không. Hệ thống tự kiểm tra để không món nào bị bán dưới giá vốn."
+},
+{
+"key": "281886debaed",
+"start": 2380.0,
+"end": 2399.9,
+"vi": "Lưu là chương trình tự chạy ở mọi kênh, đúng giờ vàng trà sữa, không cần dặn nhân viên."
+},
+{
+"key": "1d3620ecc5d7",
+"start": 2400.0,
+"end": 2419.9,
+"vi": "Để làm marketing, tạo mã khuyến mãi có đơn tối thiểu, giới hạn lượt dùng, và theo dõi số lượt đã dùng."
+},
+{
+"key": "dba296e9eed4",
+"start": 2420.0,
+"end": 2439.9,
+"vi": "Tạo chương trình Mua X tặng Y. Chọn khách cần mua gì, ví dụ hai ly trà sữa bất kỳ."
+},
+{
+"key": "638a7017e8ad",
+"start": 2440.0,
+"end": 2459.9,
+"vi": "Rồi chọn quà: cùng nhóm, hoặc một món cụ thể như trân châu hoàng kim, miễn phí hay giảm giá. Bật áp dụng lặp lại để mua bốn được hai."
+},
+{
+"key": "fd4d454cff9a",
+"start": 2460.0,
+"end": 2479.9,
+"vi": "Lưu là chương trình chạy ngay, song song với các khuyến mãi khác, theo đúng thứ tự cộng dồn."
+},
+{
+"key": "fb6f5bb36c8e",
+"start": 2480.0,
+"end": 2499.9,
+"vi": "Giờ khách vào oép sai của quán, thấy trà sữa đang giảm giá giờ vàng, và chọn hai ly."
+},
+{
+"key": "51c5c390e271",
+"start": 2500.0,
+"end": 2519.9,
+"vi": "Trân châu hoàng kim được tự thêm vào giỏ, gắn nhãn quà tặng. Khách không cần nhớ, nhân viên không cần nhắc."
+},
+{
+"key": "ae415ebbdcec",
+"start": 2520.0,
+"end": 2539.9,
+"vi": "Ở bước đặt hàng, từng chương trình được liệt kê rõ số tiền giảm, rồi mới cộng thuế ra tổng tiền."
+},
+{
+"key": "d9f18b4a9082",
+"start": 2540.0,
+"end": 2559.9,
+"vi": "Bật tích điểm theo chi tiêu, ví dụ mỗi mười nghìn đồng được một điểm, tính trên số tiền khách trả sau giảm giá. Hoặc tích theo số ly, mỗi món một số điểm riêng."
+},
+{
+"key": "e05030fc3ce1",
+"start": 2560.0,
+"end": 2579.9,
+"vi": "Rồi quyết định cách dùng điểm: trừ thẳng vào hoá đơn, mỗi điểm trị giá bao nhiêu, và tối đa bao nhiêu phần trăm giá trị đơn."
+},
+{
+"key": "989777ed3ec7",
+"start": 2580.0,
+"end": 2599.9,
+"vi": "Khách đặt món ở quầy, Q R hay oép sai chỉ cần để lại số điện thoại là được cộng điểm. Không cần thẻ giấy, không cần cài app."
+},
+{
+"key": "dffd37bc8c48",
+"start": 2600.0,
+"end": 2619.9,
+"vi": "Khách nào đặt món, đặt bàn hay đăng ký trên oép sai đều thành hồ sơ khách hàng. Có thể thêm tay, kèm ngày sinh và ghi chú như thích ít đá, ít ngọt."
+},
+{
+"key": "620aff2db045",
+"start": 2620.0,
+"end": 2639.9,
+"vi": "Tìm theo tên hay số điện thoại, lọc khách lâu chưa quay lại, có sinh nhật trong tháng, hoặc chưa có số điện thoại."
+},
+{
+"key": "8d630ee72421",
+"start": 2640.0,
+"end": 2659.9,
+"vi": "Mở hồ sơ để xem hạng, điểm hiện có, tổng chi tiêu, số lần mua, đơn chưa thu và địa chỉ giao hàng quen."
+},
+{
+"key": "a7e9450c5638",
+"start": 2660.0,
+"end": 2679.9,
+"vi": "Tạo các hạng thành viên. Khách tự lên hạng khi chi tiêu đủ, được nhân điểm và hưởng quyền lợi riêng."
+},
+{
+"key": "fb1dac5e01af",
+"start": 2680.0,
+"end": 2699.9,
+"vi": "I meo được gửi từ chính địa chỉ i meo của quán, tới mọi khách đã để lại i meo. Chỉ cần cài SMTP một lần trong phần I meo gửi đi."
+},
+{
+"key": "51baba0c8c23",
+"start": 2700.0,
+"end": 2719.9,
+"vi": "Tạo chiến dịch, gửi cho tất cả khách hoặc một nhóm khách, và tự bỏ qua người vừa nhận i meo trong ba ngày."
+},
+{
+"key": "4688913abe33",
+"start": 2720.0,
+"end": 2739.9,
+"vi": "Soạn i meo bằng các khối đơn giản: tiêu đề, đoạn văn, nút bấm, món nổi bật hay mã giảm giá. Chèn tên khách để i meo thân mật hơn."
+},
+{
+"key": "63a641f7d573",
+"start": 2740.0,
+"end": 2759.9,
+"vi": "Xem trước ngay trên máy tính và điện thoại, rồi gửi thử cho chính mình."
+},
+{
+"key": "8a8829cce043",
+"start": 2760.0,
+"end": 2779.9,
+"vi": "Gửi ngay, hoặc hẹn giờ gửi vào lúc khách hay đọc i meo nhất."
+},
+{
+"key": "efb7bce82af6",
+"start": 2780.0,
+"end": 2799.9,
+"vi": "I meo tự động tự gửi khi có sự kiện: xác nhận đơn, đơn hoàn tất, nhận đặt bàn, nhắc lịch, xếp bàn."
+},
+{
+"key": "df87dce7eca2",
+"start": 2800.0,
+"end": 2819.9,
+"vi": "Kết nối fanpage Phây búc, In xta gram và Za lô O A một lần. Tin nhắn từ mọi kênh đổ về một hộp thư chung, kèm đơn hàng của khách."
+},
+{
+"key": "ddb044576087",
+"start": 2820.0,
+"end": 2839.9,
+"vi": "Cài tin chào cho hội thoại mới, tin ngoài giờ làm việc, và trả lời theo từ khoá như giá, mê nu, địa chỉ."
+},
+{
+"key": "f3ab3a0b25f4",
+"start": 2840.0,
+"end": 2859.9,
+"vi": "Đăng bài hay livestream có mã món? Khách bình luận mã, món được giữ tự động, hệ thống trả lời bình luận và nhắn riêng kèm link đặt hàng."
+},
+{
+"key": "a1a062faacbf",
+"start": 2860.0,
+"end": 2879.9,
+"vi": "Báo cáo cho thấy doanh thu thuần, lãi gộp, số đơn và giá trị trung bình mỗi đơn, so với kỳ trước cùng độ dài."
+},
+{
+"key": "328f5e7483d0",
+"start": 2880.0,
+"end": 2899.9,
+"vi": "Bảng lãi lỗ đi từ doanh thu gộp, trừ giảm giá, phí giao, thuế, giá vốn, hao hụt và chi phí, ra đến lãi ròng. Kèm mức doanh thu mỗi ngày để hoà vốn."
+},
+{
+"key": "e6d515cfd500",
+"start": 2900.0,
+"end": 2919.9,
+"vi": "Xem giờ đông khách theo từng thứ trong tuần để xếp ca cho hợp lý, và danh sách việc nên làm rút ra từ chính số liệu của quán."
+},
+{
+"key": "3abf5a35a270",
+"start": 2920.0,
+"end": 2939.9,
+"vi": "Ma trận thực đơn chia món thành ngôi sao, món lãi cao nhưng bán chậm, và món nên cân nhắc bỏ. Mọi báo cáo đều xuất được ra Ếch xeo."
+},
+{
+"key": "0c649ef218c7",
+"start": 2940.0,
+"end": 2959.9,
+"vi": "Thêm nhân viên trong phần Nhân viên và phân quyền. Chủ quán và quản lý dùng trang quản lý trên web."
+},
+{
+"key": "0abef269ab62",
+"start": 2960.0,
+"end": 2979.9,
+"vi": "Thu ngân, bồi bàn, pha chế đăng nhập máy tại quán bằng mã pin riêng, nên mọi thao tác đều ghi rõ tên người làm."
+},
+{
+"key": "d229c96c0ac3",
+"start": 2980.0,
+"end": 2999.9,
+"vi": "Mỗi vai trò có sẵn bộ quyền hợp lý và chỉnh được từng quyền như hoàn tiền, giảm giá tay hay cho trả sau. Thao tác không có quyền sẽ cần quản lý nhập pin."
+},
+{
+"key": "3b77806c2a2c",
+"start": 3000.0,
+"end": 3019.9,
+"vi": "Có nhiều hơn một quán? Thêm chi nhánh vào cùng tài khoản. Mỗi chi nhánh có địa chỉ, số điện thoại, và có thể tạm đóng khi cần."
+},
+{
+"key": "ec70496ee963",
+"start": 3020.0,
+"end": 3039.9,
+"vi": "Chuyển qua lại giữa các chi nhánh chỉ với một chạm, hoặc chọn tất cả chi nhánh,"
+},
+{
+"key": "e713d23ffb80",
+"start": 3040.0,
+"end": 3059.9,
+"vi": "để xem doanh thu, đơn hàng và lãi gộp của toàn bộ chuỗi. Thực đơn, nhân viên và khuyến mãi đều cài được theo từng chi nhánh."
+}
+]
+}
