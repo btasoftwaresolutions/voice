@@ -26,7 +26,8 @@ for req in jobs/*/req.json; do
   voice=$("$PY" -c "import json;print(json.load(open('$req'))['voice'])" 2>/dev/null) || continue
   lang=$("$PY"  -c "import json;print(json.load(open('$req')).get('lang','vi'))" 2>/dev/null)
   out="$dir/vo_${lang}.m4a"
-  [ -f "$out" ] && continue
+  [ -f "$out" ] && [ ! -s "$out" ] && rm -f "$out"   # dọn file 0-byte của lần hỏng trước
+  [ -s "$out" ] && continue                          # đã có file hợp lệ (khác rỗng) -> bỏ qua
   [ -f "$dir/script.json" ] || continue
   echo "$(date '+%F %T') gen $dir voice=$voice lang=$lang"
   if ENGINE=vieneu VOICE="$voice" LANG="$lang" "$PY" vo_gen.py "$dir/script.json" "$out"; then

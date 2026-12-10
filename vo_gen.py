@@ -55,5 +55,16 @@ for i,(ds,f) in enumerate(clips):
     ins+=["-i",f]; ms=int(ds*1000); fc+=f"[{i+1}:a]aresample=48000,adelay={ms}|{ms}[c{i}];"; lab.append(f"[c{i}]")
 fc+=f"[0:a]{''.join(lab)}amix=inputs={len(clips)+1}:normalize=0:dropout_transition=0,alimiter=limit=0.95[vo]"
 ext=os.path.splitext(out)[1].lower(); enc=["-c:a","aac","-b:a","128k"] if ext==".m4a" else ["-ar","48000"]
-subprocess.run(["ffmpeg","-v","error","-y"]+ins+["-filter_complex",fc,"-map","[vo]","-t",str(T)]+enc+[out],check=False)
+tmpout=out+".part"+ext
+r=subprocess.run(["ffmpeg","-v","error","-y"]+ins+["-filter_complex",fc,"-map","[vo]","-t",str(T)]+enc+[tmpout])
+ok = r.returncode==0 and os.path.exists(tmpout) and os.path.getsize(tmpout)>0
+if not ok:
+    for p in (tmpout, out):
+        try:
+            if os.path.exists(p) and os.path.getsize(p)==0: os.remove(p)
+        except OSError: pass
+    try: os.path.exists(tmpout) and os.remove(tmpout)
+    except OSError: pass
+    print("LỖI ffmpeg: không tạo được track (rc=%s)"%r.returncode); sys.exit(4)
+os.replace(tmpout,out)
 print("XONG ->",out,round(os.path.getsize(out)/1e6,2),"MB")

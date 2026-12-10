@@ -1,0 +1,8 @@
+.venv/
+vo/
+vo_tmp/
+watch.log
+gen.out
+gen_all.log
+*.part.m4a
+__pycache__/
