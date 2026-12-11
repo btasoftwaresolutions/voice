@@ -1,0 +1,89 @@
+{
+ "total": 70,
+ "lines": [
+  {
+   "key": "hA1",
+   "start": 0.15,
+   "end": 1.95,
+   "vi": "Khách chạm một lần."
+  },
+  {
+   "key": "hA2",
+   "start": 1.85,
+   "end": 4.55,
+   "vi": "Bếp biết. Phục vụ biết. Bạn cũng biết."
+  },
+  {
+   "key": "hA3",
+   "start": 4.45,
+   "end": 6.15,
+   "vi": "Ngay lập tức."
+  },
+  {
+   "key": "hB1",
+   "start": 15.15,
+   "end": 17.35,
+   "vi": "Cùng một đơn. Hai nhà hàng."
+  },
+  {
+   "key": "hB2",
+   "start": 17.25,
+   "end": 19.55,
+   "vi": "Một quán vẫn còn hò hét vào bếp."
+  },
+  {
+   "key": "hB3",
+   "start": 19.45,
+   "end": 21.55,
+   "vi": "Quán của bạn là quán nào?"
+  },
+  {
+   "key": "hC1",
+   "start": 30.15,
+   "end": 33.55,
+   "vi": "Tối nay quán bạn thực sự lời bao nhiêu?"
+  },
+  {
+   "key": "hC2",
+   "start": 33.45,
+   "end": 36.15,
+   "vi": "Đa số chủ quán tuần sau mới biết."
+  },
+  {
+   "key": "hD1",
+   "start": 45.15,
+   "end": 46.95,
+   "vi": "Tối thứ Sáu, tám giờ."
+  },
+  {
+   "key": "hD2",
+   "start": 46.85,
+   "end": 49.55,
+   "vi": "Bàn năm đã chờ mười tám phút."
+  },
+  {
+   "key": "hD3",
+   "start": 49.45,
+   "end": 51.85,
+   "vi": "Bếp làm thất lạc phiếu."
+  },
+  {
+   "key": "hD4",
+   "start": 51.75,
+   "end": 54.15,
+   "vi": "Nếu mọi màn hình đều nói chuyện với nhau thì sao?"
+  },
+  {
+   "key": "hE1",
+   "start": 60.15,
+   "end": 62.95,
+   "vi": "Vận hành quán không cần năm ứng dụng."
+  },
+  {
+   "key": "hE2",
+   "start": 62.85,
+   "end": 64.95,
+   "vi": "Chỉ cần một."
+  }
+ ]
+}

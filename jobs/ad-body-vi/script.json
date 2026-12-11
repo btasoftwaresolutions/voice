@@ -1,0 +1,95 @@
+{
+ "total": 81.8,
+ "lines": [
+  {
+   "key": "b0",
+   "start": 0.35,
+   "end": 2.85,
+   "vi": "Đây là Bi Ti Ây Ép and Bi."
+  },
+  {
+   "key": "web",
+   "start": 2.75,
+   "end": 11.75,
+   "vi": "Khách gọi món và đặt bàn ngay trên oép sai của quán, gửi thẳng đến bạn."
+  },
+  {
+   "key": "pos",
+   "start": 11.65,
+   "end": 16.95,
+   "vi": "Đơn về tới quầy. Chạm một lần để xác nhận."
+  },
+  {
+   "key": "qr",
+   "start": 16.85,
+   "end": 25.55,
+   "vi": "Tại bàn, khách tự quét mã Q R, gọi món và gọi nhân viên."
+  },
+  {
+   "key": "call",
+   "start": 25.45,
+   "end": 29.15,
+   "vi": "Điện thoại phục vụ đổ chuông ngay."
+  },
+  {
+   "key": "wt",
+   "start": 29.05,
+   "end": 34.55,
+   "vi": "Hoặc phục vụ gọi món tại bàn, ngay trên điện thoại."
+  },
+  {
+   "key": "k1",
+   "start": 34.45,
+   "end": 40.05,
+   "vi": "Mọi đơn, từ mọi kênh, về chung một màn hình bếp."
+  },
+  {
+   "key": "done",
+   "start": 39.95,
+   "end": 43.65,
+   "vi": "Bấm xong,"
+  },
+  {
+   "key": "rings",
+   "start": 43.55,
+   "end": 49.15,
+   "vi": "điện thoại phục vụ đổ chuông. Không giấy tờ. Không nhầm lẫn."
+  },
+  {
+   "key": "bill",
+   "start": 49.05,
+   "end": 54.75,
+   "vi": "Mỗi bàn một hóa đơn mở. Trả hết, hoặc chia tiền."
+  },
+  {
+   "key": "cfd",
+   "start": 54.65,
+   "end": 60.65,
+   "vi": "Khách thấy từng món, tổng tiền, và tích điểm để quay lại."
+  },
+  {
+   "key": "menu",
+   "start": 60.55,
+   "end": 64.45,
+   "vi": "Món nào cũng hiện lãi thật."
+  },
+  {
+   "key": "stock",
+   "start": 64.35,
+   "end": 68.15,
+   "vi": "Kho báo trước khi hết hàng."
+  },
+  {
+   "key": "live",
+   "start": 68.05,
+   "end": 73.05,
+   "vi": "Và bạn theo dõi tất cả, trực tiếp, ở bất cứ đâu."
+  },
+  {
+   "key": "cta",
+   "start": 72.95,
+   "end": 81.55,
+   "vi": "Một hệ thống cho cả nhà hàng. Quét mã Q R để trải nghiệm thử ngay bây giờ."
+  }
+ ]
+}
