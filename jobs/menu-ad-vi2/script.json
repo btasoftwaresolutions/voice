@@ -1,0 +1,263 @@
+{
+ "total": 155.87,
+ "lines": [
+  {
+   "key": "s00",
+   "start": 0.15,
+   "end": 5.72,
+   "vi": "Từ một tờ menu giấy, tới đơn online, bán hàng tại quầy, và website riêng của quán."
+  },
+  {
+   "key": "s01",
+   "start": 5.92,
+   "end": 8.11,
+   "vi": "Bắt đầu bằng ảnh chụp menu."
+  },
+  {
+   "key": "s02",
+   "start": 8.31,
+   "end": 10.44,
+   "vi": "AI đọc từng món giúp bạn."
+  },
+  {
+   "key": "s03",
+   "start": 10.64,
+   "end": 14.41,
+   "vi": "Tên món, giá, danh mục. Xem lại, sửa, xác nhận."
+  },
+  {
+   "key": "s04",
+   "start": 14.61,
+   "end": 19.13,
+   "vi": "Nhập tên quán, đặt mật khẩu. Email đăng nhập, chúng tôi tạo luôn."
+  },
+  {
+   "key": "s05",
+   "start": 19.33,
+   "end": 20.73,
+   "vi": "Vậy là xong."
+  },
+  {
+   "key": "s06",
+   "start": 20.93,
+   "end": 23.54,
+   "vi": "Website của quán đã chạy sẵn."
+  },
+  {
+   "key": "s07",
+   "start": 23.74,
+   "end": 26.13,
+   "vi": "Menu, hình ảnh, thương hiệu, đều là của bạn."
+  },
+  {
+   "key": "s08",
+   "start": 26.33,
+   "end": 29.13,
+   "vi": "Khách đặt bàn bất cứ lúc nào."
+  },
+  {
+   "key": "s09",
+   "start": 29.33,
+   "end": 32.88,
+   "vi": "Hoặc đặt món online, tự đến lấy hay giao tận nơi."
+  },
+  {
+   "key": "s10",
+   "start": 33.08,
+   "end": 35.9,
+   "vi": "Trả bằng thẻ, Pây pồ, hoặc trả khi nhận."
+  },
+  {
+   "key": "s11",
+   "start": 36.1,
+   "end": 37.2,
+   "vi": "Có đơn."
+  },
+  {
+   "key": "w1",
+   "start": 37.4,
+   "end": 40.02,
+   "vi": "Khách đến, tự check-in."
+  },
+  {
+   "key": "w2",
+   "start": 40.22,
+   "end": 44.19,
+   "vi": "Nhập mã đặt bàn, nhân viên được báo ngay."
+  },
+  {
+   "key": "w3",
+   "start": 44.38,
+   "end": 47.34,
+   "vi": "Chưa đặt bàn? Xếp hàng chờ."
+  },
+  {
+   "key": "w4",
+   "start": 47.54,
+   "end": 50.09,
+   "vi": "Cần gì? Chạm một lần gọi phục vụ."
+  },
+  {
+   "key": "s12",
+   "start": 50.29,
+   "end": 52.63,
+   "vi": "Tại quầy, mở ca làm việc."
+  },
+  {
+   "key": "s13",
+   "start": 52.83,
+   "end": 55.54,
+   "vi": "Đơn online đã chờ sẵn."
+  },
+  {
+   "key": "s14",
+   "start": 55.74,
+   "end": 59.85,
+   "vi": "Tại chỗ, mang đi, tự lấy, giao hàng. Tất cả trên một màn hình."
+  },
+  {
+   "key": "s15",
+   "start": 60.05,
+   "end": 64.35,
+   "vi": "Lên đơn chỉ vài lần chạm."
+  },
+  {
+   "key": "s16a",
+   "start": 64.55,
+   "end": 65.9,
+   "vi": "Hoặc chỉ cần nói."
+  },
+  {
+   "key": "s17",
+   "start": 71.69,
+   "end": 74.73,
+   "vi": "Xong. Hoá đơn và phiếu bếp sẵn sàng để in."
+  },
+  {
+   "key": "k1",
+   "start": 74.93,
+   "end": 80.51,
+   "vi": "Ở bếp và quầy bar, mọi phiếu hiện ngay, chia theo từng khu."
+  },
+  {
+   "key": "k2",
+   "start": 80.71,
+   "end": 82.76,
+   "vi": "Đầu bếp chạm bắt đầu, rồi xong."
+  },
+  {
+   "key": "v1",
+   "start": 82.96,
+   "end": 85.76,
+   "vi": "Phục vụ được báo để mang món ra."
+  },
+  {
+   "key": "v2",
+   "start": 85.96,
+   "end": 90.39,
+   "vi": "Phục vụ thấy cả sơ đồ bàn, gọi món ngay tại bàn."
+  },
+  {
+   "key": "v3",
+   "start": 90.59,
+   "end": 93.04,
+   "vi": "Và biết ngay khi khách cần."
+  },
+  {
+   "key": "s18",
+   "start": 93.24,
+   "end": 97.69,
+   "vi": "Mọi đơn, online hay tại quầy, về chung một báo cáo."
+  },
+  {
+   "key": "s19",
+   "start": 97.89,
+   "end": 99.23,
+   "vi": "Nhưng chưa hết."
+  },
+  {
+   "key": "g1",
+   "start": 99.43,
+   "end": 104.1,
+   "vi": "Quản lý kho. Bán món nào, tự trừ nguyên liệu."
+  },
+  {
+   "key": "g2",
+   "start": 104.3,
+   "end": 108.52,
+   "vi": "Sơ chế nước sốt, nước dùng theo mẻ, đúng công thức."
+  },
+  {
+   "key": "g3",
+   "start": 108.72,
+   "end": 111.75,
+   "vi": "Biết giá vốn và lãi thật từng món."
+  },
+  {
+   "key": "g4",
+   "start": 111.95,
+   "end": 116.75,
+   "vi": "Nhập hàng, và theo dõi công nợ nhà cung cấp."
+  },
+  {
+   "key": "g5",
+   "start": 116.95,
+   "end": 120.75,
+   "vi": "Mọi khoản thu chi, ghi vào sổ quỹ."
+  },
+  {
+   "key": "g6",
+   "start": 120.95,
+   "end": 123.75,
+   "vi": "Khuyến mãi và mã giảm giá."
+  },
+  {
+   "key": "g7",
+   "start": 123.95,
+   "end": 127.34,
+   "vi": "Hiểu khách hàng, có tích điểm và thẻ trả trước."
+  },
+  {
+   "key": "g8",
+   "start": 127.54,
+   "end": 130.74,
+   "vi": "Email tự động cho mọi đơn và đặt bàn."
+  },
+  {
+   "key": "g9",
+   "start": 130.94,
+   "end": 134.41,
+   "vi": "Đăng Phây búc và In-xta-gram ngay trong app."
+  },
+  {
+   "key": "g10",
+   "start": 134.61,
+   "end": 138.58,
+   "vi": "Xem đặt bàn theo giờ, khoá khung giờ bất kỳ."
+  },
+  {
+   "key": "g11",
+   "start": 138.78,
+   "end": 141.58,
+   "vi": "In mã Q R cho từng bàn."
+  },
+  {
+   "key": "g12",
+   "start": 141.78,
+   "end": 144.53,
+   "vi": "Và còn nhiều nữa. Tất cả trong một app."
+  },
+  {
+   "key": "s21",
+   "start": 144.73,
+   "end": 151.22,
+   "vi": "Một tấm ảnh menu. Cả một hệ thống quản lý quán. Sức mạnh của Bi Ti Ây Ép and Bi."
+  },
+  {
+   "key": "s22",
+   "start": 151.42,
+   "end": 155.82,
+   "vi": "Dùng thử miễn phí ngay hôm nay. Không cần thẻ tín dụng."
+  }
+ ]
+}
