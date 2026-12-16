@@ -1,0 +1,161 @@
+{
+ "total": 136.1,
+ "lines": [
+  {
+   "key": "s1",
+   "start": 0.3,
+   "end": 6.0,
+   "vi": "Bạn đang bán hàng qua cộng tác viên và phải vật lộn với hàng tá công việc thủ công mỗi ngày?"
+  },
+  {
+   "key": "s2",
+   "start": 6.0,
+   "end": 12.2,
+   "vi": "Quản lý danh sách cộng tác viên trên Ếch xeo. Gửi ảnh sản phẩm, bảng giá, chính sách qua Da lô."
+  },
+  {
+   "key": "s3",
+   "start": 12.2,
+   "end": 18.2,
+   "vi": "Liên tục cập nhật giá bán, tồn kho. Nhận tin nhắn, xác định cộng tác viên, nhập từng đơn hàng."
+  },
+  {
+   "key": "s4",
+   "start": 18.2,
+   "end": 21.6,
+   "vi": "Theo dõi giao hàng, thu tiền, đổi trả."
+  },
+  {
+   "key": "s5",
+   "start": 21.6,
+   "end": 27.4,
+   "vi": "Tổng hợp doanh số của từng cộng tác viên. Tính hoa hồng, thưởng doanh số, điều chỉnh sai sót."
+  },
+  {
+   "key": "s6",
+   "start": 27.4,
+   "end": 30.9,
+   "vi": "Đối soát đơn hàng, giải quyết khiếu nại về hoa hồng."
+  },
+  {
+   "key": "s7",
+   "start": 30.9,
+   "end": 36.1,
+   "vi": "Càng nhiều cộng tác viên, càng nhiều đơn hàng, công việc quản lý càng trở nên quá tải!"
+  },
+  {
+   "key": "s8",
+   "start": 36.1,
+   "end": 45.1,
+   "vi": "Nếu tất cả những công việc này được quản lý trên một hệ thống duy nhất thì sao? Bi Ti Ây Seo lơ, giải pháp quản lý cộng tác viên toàn diện!"
+  },
+  {
+   "key": "s9",
+   "start": 45.1,
+   "end": 50.1,
+   "vi": "Khách quen tự đăng ký làm cộng tác viên ngay trên Website, sóp không phải đi tuyển."
+  },
+  {
+   "key": "s10",
+   "start": 50.1,
+   "end": 56.6,
+   "vi": "Mỗi cộng tác viên có linh và mã Q R riêng cho từng sản phẩm. Hết gửi bảng giá qua Da lô."
+  },
+  {
+   "key": "s11",
+   "start": 56.6,
+   "end": 60.8,
+   "vi": "Cộng tác viên thấy linh nào ra đơn để dồn sức vào kênh đó."
+  },
+  {
+   "key": "s12",
+   "start": 60.8,
+   "end": 66.0,
+   "vi": "Khách qua linh của cộng tác viên là khách của người đó, mua lại vẫn có hoa hồng."
+  },
+  {
+   "key": "s13",
+   "start": 66.0,
+   "end": 71.0,
+   "vi": "Khách nhắn tin? Cộng tác viên tự đặt hộ trên Website, sóp khỏi nhập từng đơn."
+  },
+  {
+   "key": "s14",
+   "start": 71.0,
+   "end": 76.3,
+   "vi": "Hoa hồng từng đơn hiện rõ: tạm tính, đã duyệt, đã nhận. Sóp bớt khiếu nại."
+  },
+  {
+   "key": "s15",
+   "start": 76.3,
+   "end": 81.0,
+   "vi": "Cộng tác viên rủ thêm người, nhận hoa hồng quản lý theo doanh số cả nhánh."
+  },
+  {
+   "key": "s16",
+   "start": 81.0,
+   "end": 85.5,
+   "vi": "Được duyệt, có thành viên mới, đã nhận hoa hồng, đều có i meo báo."
+  },
+  {
+   "key": "s17",
+   "start": 85.5,
+   "end": 89.7,
+   "vi": "Chủ sóp bật chương trình, bật tự duyệt, chọn mức hoa hồng mặc định."
+  },
+  {
+   "key": "s18",
+   "start": 89.7,
+   "end": 94.5,
+   "vi": "Danh sách cộng tác viên gọn một chỗ: duyệt, thêm, khoá, đổi người quản lý."
+  },
+  {
+   "key": "s19",
+   "start": 94.5,
+   "end": 99.7,
+   "vi": "Đặt hoa hồng chung, theo danh mục, theo từng sản phẩm, có hạn ngày cho đợt giảm giá."
+  },
+  {
+   "key": "s20",
+   "start": 99.7,
+   "end": 105.9,
+   "vi": "Và điểm hay nhất? Hoa hồng tự tính theo từng đơn, giao xong mới duyệt, khách trả hàng thì tự trừ."
+  },
+  {
+   "key": "s21",
+   "start": 105.9,
+   "end": 110.9,
+   "vi": "Mỗi đơn có dòng hoa hồng riêng. Cộng tác viên khiếu nại là tra ra ngay."
+  },
+  {
+   "key": "s22",
+   "start": 110.9,
+   "end": 114.9,
+   "vi": "Cuối tháng: chốt kỳ, xuất phai chuyển khoản, đánh dấu đã trả."
+  },
+  {
+   "key": "s23",
+   "start": 114.9,
+   "end": 119.7,
+   "vi": "Báo cáo có sẵn: ai bán tốt, kênh nào ra đơn, sản phẩm nào chạy."
+  },
+  {
+   "key": "s24",
+   "start": 119.7,
+   "end": 123.9,
+   "vi": "Cộng tác viên lâu không ra đơn? Chọn và bấm nhắc một lần."
+  },
+  {
+   "key": "s25",
+   "start": 123.9,
+   "end": 128.1,
+   "vi": "Không còn Ếch xeo, không còn tính tay, không còn khiếu nại hoa hồng."
+  },
+  {
+   "key": "s26",
+   "start": 128.1,
+   "end": 136.1,
+   "vi": "Bán hàng hai tư trên bảy, không cần quản lý cộng tác viên hai tư trên bảy. Còm men xê tê vê, mình bật thử cho sóp bạn."
+  }
+ ]
+}

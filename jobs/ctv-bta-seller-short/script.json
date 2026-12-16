@@ -1,0 +1,65 @@
+{
+ "total": 60.2,
+ "lines": [
+  {
+   "key": "s1",
+   "start": 0.3,
+   "end": 6.0,
+   "vi": "Bạn đang bán hàng qua cộng tác viên và phải vật lộn với hàng tá công việc thủ công mỗi ngày?"
+  },
+  {
+   "key": "s7",
+   "start": 6.0,
+   "end": 11.2,
+   "vi": "Càng nhiều cộng tác viên, càng nhiều đơn hàng, công việc quản lý càng trở nên quá tải!"
+  },
+  {
+   "key": "s8",
+   "start": 11.2,
+   "end": 20.2,
+   "vi": "Nếu tất cả những công việc này được quản lý trên một hệ thống duy nhất thì sao? Bi Ti Ây Seo lơ, giải pháp quản lý cộng tác viên toàn diện!"
+  },
+  {
+   "key": "s9",
+   "start": 20.2,
+   "end": 25.2,
+   "vi": "Khách quen tự đăng ký làm cộng tác viên ngay trên Website, sóp không phải đi tuyển."
+  },
+  {
+   "key": "s10",
+   "start": 25.2,
+   "end": 31.7,
+   "vi": "Mỗi cộng tác viên có linh và mã Q R riêng cho từng sản phẩm. Hết gửi bảng giá qua Da lô."
+  },
+  {
+   "key": "s13",
+   "start": 31.7,
+   "end": 36.7,
+   "vi": "Khách nhắn tin? Cộng tác viên tự đặt hộ trên Website, sóp khỏi nhập từng đơn."
+  },
+  {
+   "key": "s14",
+   "start": 36.7,
+   "end": 42.0,
+   "vi": "Hoa hồng từng đơn hiện rõ: tạm tính, đã duyệt, đã nhận. Sóp bớt khiếu nại."
+  },
+  {
+   "key": "s20",
+   "start": 42.0,
+   "end": 48.2,
+   "vi": "Và điểm hay nhất? Hoa hồng tự tính theo từng đơn, giao xong mới duyệt, khách trả hàng thì tự trừ."
+  },
+  {
+   "key": "s22",
+   "start": 48.2,
+   "end": 52.2,
+   "vi": "Cuối tháng: chốt kỳ, xuất phai chuyển khoản, đánh dấu đã trả."
+  },
+  {
+   "key": "s26",
+   "start": 52.2,
+   "end": 60.2,
+   "vi": "Bán hàng hai tư trên bảy, không cần quản lý cộng tác viên hai tư trên bảy. Còm men xê tê vê, mình bật thử cho sóp bạn."
+  }
+ ]
+}
