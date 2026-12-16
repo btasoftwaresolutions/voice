@@ -1,0 +1,29 @@
+{
+ "total": 80.0,
+ "lines": [
+  {
+   "key": "h1",
+   "start": 0.0,
+   "end": 20.0,
+   "vi": "Bán hàng qua cộng tác viên mà ngày nào cũng vật lộn với việc thủ công?"
+  },
+  {
+   "key": "h2",
+   "start": 20.0,
+   "end": 40.0,
+   "vi": "Ếch xeo, Da lô, nhập từng đơn, cuối tháng ngồi tính hoa hồng."
+  },
+  {
+   "key": "h3",
+   "start": 40.0,
+   "end": 60.0,
+   "vi": "Càng đông cộng tác viên, càng quá tải!"
+  },
+  {
+   "key": "h4",
+   "start": 60.0,
+   "end": 80.0,
+   "vi": "Bi Ti Ây Seo lơ, quản lý cộng tác viên trên một hệ thống duy nhất."
+  }
+ ]
+}
