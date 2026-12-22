@@ -1,0 +1,137 @@
+{
+ "total": 270.9,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 16.52,
+   "vi": "Xin chào! Video này hướng dẫn quản lý sản phẩm hàng loạt trên Bi Ti Ây Seo lơ: tìm và lọc, sửa tồn nhanh, thao tác nhiều sản phẩm cùng lúc, in tem mã vạch, và nhập xuất Excel."
+  },
+  {
+   "key": "01_p1",
+   "start": 17.42,
+   "end": 21.0,
+   "vi": "Phần một. Tìm, lọc và sửa nhanh."
+  },
+  {
+   "key": "02_a1",
+   "start": 21.9,
+   "end": 33.74,
+   "vi": "Trang Hàng hoá, Sản phẩm liệt kê mọi sản phẩm, mới nhất trước. Mỗi dòng có giá bán, số có thể bán, kênh đang bán và trạng thái."
+  },
+  {
+   "key": "03_a2",
+   "start": 34.64,
+   "end": 41.7,
+   "vi": "Ô tìm nhận tên sản phẩm, gõ không dấu cũng được, hoặc mã SKU và mã vạch."
+  },
+  {
+   "key": "04_a3",
+   "start": 42.6,
+   "end": 52.1,
+   "vi": "Lọc theo danh mục. Chọn danh mục cha sẽ lấy cả danh mục con. Bên cạnh là lọc trạng thái và lọc kênh."
+  },
+  {
+   "key": "05_a4",
+   "start": 53.0,
+   "end": 61.02,
+   "vi": "Lọc tồn kho để chỉ xem hàng sắp hết hoặc đã hết hàng, tiện cho việc nhập thêm hàng."
+  },
+  {
+   "key": "06_a5",
+   "start": 61.92,
+   "end": 70.02,
+   "vi": "Bấm chữ biến thể ở cột SKU để xem bảng tên biến thể, mã SKU và mã vạch của sản phẩm."
+  },
+  {
+   "key": "07_a6",
+   "start": 70.92,
+   "end": 83.63,
+   "vi": "Bấm số ở cột Có thể bán để mở Sửa tồn kho nhanh. Chọn biến thể, nhập tồn kho mới theo từng chi nhánh, ghi lý do, rồi bấm Lưu và cân bằng."
+  },
+  {
+   "key": "08_p2",
+   "start": 84.53,
+   "end": 88.73,
+   "vi": "Phần hai. Thao tác hàng loạt và in tem."
+  },
+  {
+   "key": "09_b1",
+   "start": 89.63,
+   "end": 104.43,
+   "vi": "Tick ô đầu dòng để chọn nhiều sản phẩm. Thanh thao tác hiện ra: Ngừng bán hoặc Bán lại để ẩn hiện trên mọi kênh, Chuyển danh mục, Gắn nhãn, In tem và Xuất Excel."
+  },
+  {
+   "key": "10_b2",
+   "start": 105.33,
+   "end": 112.91,
+   "vi": "Muốn chuyển danh mục, chọn danh mục đích trong ô này, rồi bấm Chuyển danh mục."
+  },
+  {
+   "key": "11_b3",
+   "start": 113.81,
+   "end": 129.39,
+   "vi": "Nút Xoá chỉ xoá hẳn sản phẩm chưa có phát sinh. Sản phẩm đã có đơn, tồn kho hoặc lịch sử thì được bỏ khỏi danh sách và mọi kênh bán, còn đơn và báo cáo cũ vẫn giữ nguyên."
+  },
+  {
+   "key": "12_b4",
+   "start": 130.29,
+   "end": 145.87,
+   "vi": "Bấm In tem để mở trang In tem mã vạch, tối đa năm mươi sản phẩm mỗi lần. Mỗi biến thể là một dòng, bấm cộng trừ để chọn số tem. Bật tắt tên sản phẩm, giá và SKU trên tem."
+  },
+  {
+   "key": "13_b5",
+   "start": 146.77,
+   "end": 163.66,
+   "vi": "Chọn khổ tem: tem cuộn năm mươi nhân ba mươi, bốn mươi nhân hai mươi lăm, ba mươi lăm nhân hai mươi hai mi li mét, hoặc giấy A4. Bấm In rồi chọn máy in tem trong hộp in của trình duyệt."
+  },
+  {
+   "key": "14_p3",
+   "start": 164.56,
+   "end": 167.8,
+   "vi": "Phần ba. Nhập và xuất Excel."
+  },
+  {
+   "key": "15_c1",
+   "start": 168.7,
+   "end": 177.41,
+   "vi": "Có nhiều sản phẩm thì nhập bằng Excel. Bấm Nhập Excel, đọc hướng dẫn, rồi bấm Tải file mẫu."
+  },
+  {
+   "key": "16_c2",
+   "start": 178.31,
+   "end": 195.54,
+   "vi": "Trang Sản phẩm: mỗi dòng là một biến thể, các dòng cùng tên được gộp thành một sản phẩm. Bắt buộc có tên, SKU và giá bán. Danh mục ghi dạng cha, dấu lớn hơn, con. Cột Hình ảnh dán link ảnh."
+  },
+  {
+   "key": "17_c3",
+   "start": 196.44,
+   "end": 207.24,
+   "vi": "Trang Đơn vị không bắt buộc: mỗi dòng là một đơn vị quy đổi của một biến thể, ví dụ lốc ba cái, hay thùng mười lốc."
+  },
+  {
+   "key": "18_c4",
+   "start": 208.14,
+   "end": 226.77,
+   "vi": "Chọn file rồi bấm Kiểm tra file. Hệ thống chạy thử, chưa lưu gì, và báo số sản phẩm mới, biến thể mới, biến thể cập nhật và lỗi từng dòng. Hết lỗi thì bấm Nhập ngay. Việc nhập chạy nền, xong có chuông báo."
+  },
+  {
+   "key": "19_c5",
+   "start": 227.67,
+   "end": 242.82,
+   "vi": "Bấm Xuất Excel để tải danh sách đang lọc kèm tồn từng chi nhánh. Muốn sửa giá hàng loạt: xuất ra, sửa, rồi nhập lại. SKU đã có thì được cập nhật, ô trống giữ nguyên."
+  },
+  {
+   "key": "20_c6",
+   "start": 243.72,
+   "end": 255.82,
+   "vi": "Bấm vào một dòng để mở trang sửa sản phẩm. Cuối trang có Lịch sử thay đổi: thời gian, người sửa, thông tin đổi, giá trị cũ và mới."
+  },
+  {
+   "key": "21_end",
+   "start": 256.72,
+   "end": 268.04,
+   "vi": "Vậy là xong hướng dẫn quản lý sản phẩm hàng loạt. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
