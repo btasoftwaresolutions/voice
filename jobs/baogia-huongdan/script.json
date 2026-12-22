@@ -1,0 +1,269 @@
+{
+ "total": 441.5,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 15.91,
+   "vi": "Xin chào! Video này hướng dẫn tính năng Báo giá trên Bi Ti Ây Seo lơ, với hai trường hợp: shop tự tạo báo giá cho khách, và shop ẩn giá để khách tự gửi yêu cầu báo giá."
+  },
+  {
+   "key": "01_intro",
+   "start": 16.81,
+   "end": 20.91,
+   "vi": "Chúng ta dùng shop mẫu M và M Fashion."
+  },
+  {
+   "key": "02_p1",
+   "start": 21.81,
+   "end": 25.83,
+   "vi": "Phần một. Shop tạo báo giá cho khách."
+  },
+  {
+   "key": "03_q1",
+   "start": 26.73,
+   "end": 32.14,
+   "vi": "Trong trang quản trị, mở menu Bán hàng, chọn Báo giá."
+  },
+  {
+   "key": "04_q2",
+   "start": 33.04,
+   "end": 44.8,
+   "vi": "Đầu trang là thống kê: số báo giá, tỉ lệ thành đơn, giá trị báo và giá trị thành đơn. Bên dưới là các tab lọc theo trạng thái."
+  },
+  {
+   "key": "05_q3",
+   "start": 45.7,
+   "end": 49.28,
+   "vi": "Trước tiên, bấm Cài đặt báo giá."
+  },
+  {
+   "key": "06_q4",
+   "start": 50.18,
+   "end": 61.07,
+   "vi": "Đặt số ngày hiệu lực mặc định và điều khoản mặc định. Bật Cho phép yêu cầu đặt cọc, nhập phần trăm cọc, rồi bấm Lưu."
+  },
+  {
+   "key": "07_q5",
+   "start": 61.97,
+   "end": 72.16,
+   "vi": "Bấm Tạo báo giá. Bước một, chọn khách: gõ tên hoặc số điện thoại để tìm khách có sẵn, hoặc nhập liên hệ mới."
+  },
+  {
+   "key": "08_q6",
+   "start": 73.06,
+   "end": 83.86,
+   "vi": "Thông tin khách được điền sẵn. Bạn có thể thêm tên công ty và mã số thuế. Điều khoản cũng được điền sẵn từ cài đặt."
+  },
+  {
+   "key": "09_q7",
+   "start": 84.76,
+   "end": 91.3,
+   "vi": "Tiếp theo, thêm sản phẩm. Gõ tên hoặc mã, rồi chọn đúng phân loại."
+  },
+  {
+   "key": "10_q8",
+   "start": 92.2,
+   "end": 103.78,
+   "vi": "Ô đơn giá để trống thì tự lấy giá bán, hoặc giá sỉ của khách. Khách này thuộc nhóm Khách sỉ, nên túi và áo được giá sỉ ngay."
+  },
+  {
+   "key": "11_q9",
+   "start": 104.68,
+   "end": 117.57,
+   "vi": "Muốn báo giá riêng, nhập thẳng đơn giá, giá gốc sẽ hiện gạch ngang. Cột chiết khấu nhập năm phần trăm để giảm theo dòng, hoặc nhập số tiền."
+  },
+  {
+   "key": "12_q10",
+   "start": 118.47,
+   "end": 130.83,
+   "vi": "Chọn cách giao: báo phí theo địa chỉ với các hãng vận chuyển, nhận tại quầy, hoặc tự nhập phí. Chọn giao hàng thì phải có đủ địa chỉ."
+  },
+  {
+   "key": "13_q11",
+   "start": 131.73,
+   "end": 140.62,
+   "vi": "Nhập giảm giá cả phiếu nếu có, rồi bật Yêu cầu đặt cọc. Tổng tiền và tiền cọc được tính ngay."
+  },
+  {
+   "key": "14_q12",
+   "start": 141.52,
+   "end": 154.58,
+   "vi": "Bấm Lưu báo giá. Báo giá có mã riêng, trạng thái Nháp. Trên cùng là các nút In P D F, Sao chép link, Gửi, Nhân bản, Sửa, và Chuyển thành đơn."
+  },
+  {
+   "key": "15_q13",
+   "start": 155.48,
+   "end": 166.54,
+   "vi": "Bấm Gửi. Bạn có thể gửi email có nút xem báo giá, hoặc sao chép link gửi qua Zalo, Messenger, rồi bấm Đánh dấu đã gửi."
+  },
+  {
+   "key": "16_q14",
+   "start": 167.44,
+   "end": 178.93,
+   "vi": "Báo giá chuyển sang Đã gửi. Khung đặt cọc hiện số tiền cọc và nội dung chuyển khoản. Nhận tiền xong, bấm Ghi nhận tiền cọc."
+  },
+  {
+   "key": "17_p2",
+   "start": 179.83,
+   "end": 183.42,
+   "vi": "Phần hai. Khách trả lời báo giá."
+  },
+  {
+   "key": "18_r1",
+   "start": 184.32,
+   "end": 193.73,
+   "vi": "Khách mở link, thấy báo giá ngay trên website của shop, gồm sản phẩm, giá, và thông tin người nhận."
+  },
+  {
+   "key": "19_r2",
+   "start": 194.63,
+   "end": 200.3,
+   "vi": "Khách có ba lựa chọn: Từ chối, Yêu cầu sửa, hoặc Đồng ý."
+  },
+  {
+   "key": "20_r3",
+   "start": 201.2,
+   "end": 211.56,
+   "vi": "Bấm Yêu cầu sửa, khách đổi số lượng, thêm sản phẩm, sửa địa chỉ, hoặc ghi lời nhắn. Dòng thay đổi được tô màu."
+  },
+  {
+   "key": "21_r4",
+   "start": 212.46,
+   "end": 221.61,
+   "vi": "Bấm Gửi yêu cầu sửa. Báo giá chuyển sang Chờ shop báo lại, và lịch sử trao đổi ghi lại lời nhắn."
+  },
+  {
+   "key": "22_r5",
+   "start": 222.51,
+   "end": 230.61,
+   "vi": "Bên quản trị, báo giá hiện trạng thái Khách yêu cầu sửa, và menu Báo giá có số nhắc."
+  },
+  {
+   "key": "23_r6",
+   "start": 231.51,
+   "end": 243.97,
+   "vi": "Mở báo giá: khung Khách yêu cầu sửa liệt kê thay đổi, dòng bị đổi có nhãn số lượng trước đó. Sửa giá nếu cần, rồi bấm Gửi lại báo giá."
+  },
+  {
+   "key": "24_r7",
+   "start": 244.87,
+   "end": 253.06,
+   "vi": "Mọi lần trao đổi được ghi ở Lịch sử trao đổi, và bản cũ được giữ ở mục Các bản trước."
+  },
+  {
+   "key": "25_r8",
+   "start": 253.96,
+   "end": 261.63,
+   "vi": "Khách bấm Đồng ý. Hộp xác nhận hiện tổng tiền, tiền cọc, nơi giao và cách giao."
+  },
+  {
+   "key": "26_r9",
+   "start": 262.53,
+   "end": 271.33,
+   "vi": "Bấm Có, tôi đồng ý. Hệ thống tự tạo đơn Chờ xác nhận, đúng giá, phí và địa chỉ trên báo giá."
+  },
+  {
+   "key": "27_r10",
+   "start": 272.23,
+   "end": 285.9,
+   "vi": "Báo giá chuyển sang Đã thành đơn, kèm link mở đơn. Nếu khách chốt qua điện thoại, shop tự bấm Chuyển thành đơn, giá và phí được giữ đúng như đã báo."
+  },
+  {
+   "key": "28_p3",
+   "start": 286.8,
+   "end": 291.6,
+   "vi": "Phần ba. Ẩn giá, khách tự gửi yêu cầu báo giá."
+  },
+  {
+   "key": "29_h1",
+   "start": 292.5,
+   "end": 301.21,
+   "vi": "Trường hợp thứ hai: shop bán sỉ muốn ẩn giá. Vào Cài đặt, mục Bán hàng online, chọn Ẩn giá."
+  },
+  {
+   "key": "30_h2",
+   "start": 302.11,
+   "end": 313.34,
+   "vi": "Bật Ẩn giá sản phẩm trên website. Chọn ẩn giá toàn bộ sản phẩm, hoặc theo danh mục. Ở đây chọn Túi đeo chéo và Khăn lụa."
+  },
+  {
+   "key": "31_h3",
+   "start": 314.24,
+   "end": 325.74,
+   "vi": "Ai được xem giá: mọi thành viên đã đăng nhập, hoặc chọn nhóm khách. Ở đây chỉ nhóm Khách sỉ và Đại lý cấp một mới thấy giá."
+  },
+  {
+   "key": "32_h4",
+   "start": 326.64,
+   "end": 338.48,
+   "vi": "Chọn nút thay cho giá: Liên hệ, Thêm vào báo giá, Chat với shop. Có thể đặt chữ thay cho giá và thông tin liên hệ, rồi bấm Lưu."
+  },
+  {
+   "key": "33_h5",
+   "start": 339.38,
+   "end": 348.44,
+   "vi": "Khách lạ vào website chỉ thấy dòng Đăng nhập để xem giá, cùng các nút Liên hệ, Báo giá và Chat."
+  },
+  {
+   "key": "34_h6",
+   "start": 349.34,
+   "end": 356.67,
+   "vi": "Khách bấm Báo giá, chọn phân loại, nhập số lượng, rồi bấm Thêm vào báo giá."
+  },
+  {
+   "key": "35_h7",
+   "start": 357.57,
+   "end": 363.58,
+   "vi": "Sản phẩm vào giỏ báo giá, biểu tượng nằm ngay cạnh giỏ hàng."
+  },
+  {
+   "key": "36_h8",
+   "start": 364.48,
+   "end": 373.89,
+   "vi": "Mở giỏ báo giá: sửa số lượng, ghi chú cho từng sản phẩm, rồi điền họ tên, số điện thoại và công ty."
+  },
+  {
+   "key": "37_h9",
+   "start": 374.79,
+   "end": 380.03,
+   "vi": "Ghi lời nhắn cho shop, rồi bấm Gửi yêu cầu báo giá."
+  },
+  {
+   "key": "38_h10",
+   "start": 380.93,
+   "end": 387.03,
+   "vi": "Khách nhận mã báo giá, và có thể xem chi tiết bất cứ lúc nào."
+  },
+  {
+   "key": "39_h11",
+   "start": 387.93,
+   "end": 397.95,
+   "vi": "Shop nhận thông báo. Trong trang Báo giá, tab Yêu cầu từ khách liệt kê các yêu cầu mới, kèm nguồn Website."
+  },
+  {
+   "key": "40_h12",
+   "start": 398.85,
+   "end": 407.56,
+   "vi": "Mở yêu cầu: giá đã điền sẵn theo bảng giá của khách, kèm lời nhắn và ghi chú từng sản phẩm."
+  },
+  {
+   "key": "41_h13",
+   "start": 408.46,
+   "end": 414.65,
+   "vi": "Bấm Sửa để báo giá sỉ riêng, chọn cách giao hàng, rồi lưu lại."
+  },
+  {
+   "key": "42_h14",
+   "start": 415.55,
+   "end": 427.13,
+   "vi": "Bấm Gửi như báo giá thường. Khách mở link, thấy giá shop vừa báo, và trả lời Đồng ý, Từ chối, hoặc Yêu cầu sửa như phần hai."
+  },
+  {
+   "key": "43_end",
+   "start": 428.03,
+   "end": 438.57,
+   "vi": "Vậy là xong hướng dẫn tính năng Báo giá. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
