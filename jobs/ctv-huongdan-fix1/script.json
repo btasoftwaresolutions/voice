@@ -1,0 +1,17 @@
+{
+ "total": 26,
+ "lines": [
+  {
+   "key": "a_reg2",
+   "start": 0.5,
+   "end": 12.5,
+   "vi": "Tạo tài khoản bằng email hoặc số điện thoại. Sau đó điền tài khoản ngân hàng nhận hoa hồng, rồi bấm Gửi đăng ký. Shop bật duyệt tự động thì bạn thành cộng tác viên ngay."
+  },
+  {
+   "key": "b_ord4",
+   "start": 13.5,
+   "end": 24.5,
+   "vi": "Mở giỏ đặt hộ, kiểm tra giá, bấm Thanh toán. Nhập tên, số điện thoại và địa chỉ của khách, rồi bấm Đặt hàng là xong, shop nhận đơn ngay."
+  }
+ ]
+}
