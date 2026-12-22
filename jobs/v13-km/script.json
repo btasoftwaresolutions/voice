@@ -1,0 +1,119 @@
+{
+ "total": 226.0,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 14.17,
+   "vi": "Xin chào! Video này hướng dẫn tạo khuyến mãi trên Bi Ti Ây Seo lơ: mã giảm giá, chương trình tự động như mua X tặng Y, và flash sale theo khung giờ."
+  },
+  {
+   "key": "01_p1",
+   "start": 15.07,
+   "end": 17.78,
+   "vi": "Phần một. Mã giảm giá."
+  },
+  {
+   "key": "02_a1",
+   "start": 18.68,
+   "end": 35.22,
+   "vi": "Vào Bán hàng, Khuyến mãi. Tab Chương trình liệt kê mọi mã giảm giá và chương trình tự động, quy tắc, lịch chạy, số lượt đã dùng và trạng thái. Có nút Tạm dừng và Kết thúc từng dòng."
+  },
+  {
+   "key": "03_a2",
+   "start": 36.12,
+   "end": 50.14,
+   "vi": "Bấm Tạo mã giảm giá. Nhập tên chương trình hiện cho khách và mã, hoặc bấm Tạo mã ngẫu nhiên. Bật hiện mã trong ví voucher để khách đủ điều kiện thấy mã."
+  },
+  {
+   "key": "04_a3",
+   "start": 51.04,
+   "end": 63.23,
+   "vi": "Cột Điều kiện áp dụng: đơn tối thiểu, đối tượng khách theo phân nhóm hoặc hạng, kênh bán và chi nhánh. Không chọn là áp cho tất cả."
+  },
+  {
+   "key": "05_a4",
+   "start": 64.13,
+   "end": 82.93,
+   "vi": "Chọn loại khuyến mãi: giảm phần trăm, giảm tiền, mua X tặng Y, đồng giá hoặc giảm phí vận chuyển. Ở đây giảm mười phần trăm, tối đa năm trăm nghìn mỗi đơn. Đặt lịch chạy, giờ vàng và ngày trong tuần nếu cần."
+  },
+  {
+   "key": "06_a5",
+   "start": 83.83,
+   "end": 94.98,
+   "vi": "Giới hạn: tổng số lượt, số lượt mỗi khách, độ ưu tiên và cho phép cộng dồn với chương trình khác. Bấm Lưu và kích hoạt."
+  },
+  {
+   "key": "07_a6",
+   "start": 95.88,
+   "end": 104.07,
+   "vi": "Mã mới hiện đầu danh sách với trạng thái Đang chạy và số lượt đã dùng trên tổng lượt."
+  },
+  {
+   "key": "08_p2",
+   "start": 104.97,
+   "end": 108.47,
+   "vi": "Phần hai. Chương trình tự động."
+  },
+  {
+   "key": "09_b1",
+   "start": 109.37,
+   "end": 122.77,
+   "vi": "Chương trình tự động áp ngay khi giỏ đủ điều kiện, khách không cần nhập mã. Ví dụ mua hai tặng một: loại Mua X tặng Y, mua hai sản phẩm tặng một."
+  },
+  {
+   "key": "10_b2",
+   "start": 123.67,
+   "end": 136.73,
+   "vi": "Chọn sản phẩm tặng, để trống thì tặng sản phẩm rẻ nhất. Phạm vi sản phẩm: chọn danh mục áp dụng, ở đây là Áo sơ mi và áo kiểu, kèm lịch chạy."
+  },
+  {
+   "key": "11_p3",
+   "start": 137.63,
+   "end": 140.17,
+   "vi": "Phần ba. Flash sale."
+  },
+  {
+   "key": "12_c1",
+   "start": 141.07,
+   "end": 157.18,
+   "vi": "Tab Flash sale liệt kê các chương trình theo khung giờ: thời gian, đã bán trên số suất, doanh thu flash và trạng thái. Lọc đang diễn ra, sắp diễn ra, bản nháp hoặc đã kết thúc."
+  },
+  {
+   "key": "13_c2",
+   "start": 158.08,
+   "end": 174.01,
+   "vi": "Bấm Tạo flash sale. Đặt tên, chọn từ ngày đến ngày, kênh áp dụng như website, app và tại quầy. Chọn khi hết suất thì vẫn bán giá thường hay báo hết suất, và bật nút Nhắc tôi."
+  },
+  {
+   "key": "14_c3",
+   "start": 174.91,
+   "end": 183.71,
+   "vi": "Mỗi ngày thêm một hoặc nhiều khung giờ. Bấm Thêm khung giờ rồi chọn giờ bắt đầu và kết thúc."
+  },
+  {
+   "key": "15_c4",
+   "start": 184.61,
+   "end": 192.19,
+   "vi": "Trong khung giờ, tìm và thêm sản phẩm theo tên hoặc mã, hoặc thêm cả danh mục."
+  },
+  {
+   "key": "16_c5",
+   "start": 193.09,
+   "end": 200.85,
+   "vi": "Nhập giá flash sale, máy tính phần trăm giảm. Đặt số suất và giới hạn mỗi khách."
+  },
+  {
+   "key": "17_c6",
+   "start": 201.75,
+   "end": 211.33,
+   "vi": "Bấm Lưu và bật. Chương trình chuyển sang Sắp diễn ra và tự chạy đúng khung giờ trên các kênh đã chọn."
+  },
+  {
+   "key": "18_end",
+   "start": 212.23,
+   "end": 223.12,
+   "vi": "Vậy là xong phần khuyến mãi. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
