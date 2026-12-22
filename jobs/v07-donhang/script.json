@@ -1,0 +1,137 @@
+{
+ "total": 260.9,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 15.56,
+   "vi": "Xin chào! Video này hướng dẫn tạo và xử lý đơn hàng trên Bi Ti Ây Seo lơ: danh sách đơn, tạo đơn trên trang quản trị, xác nhận, xử lý nhanh, và soạn hàng trong kho."
+  },
+  {
+   "key": "01_p1",
+   "start": 16.46,
+   "end": 19.78,
+   "vi": "Phần một. Danh sách đơn hàng."
+  },
+  {
+   "key": "02_a1",
+   "start": 20.68,
+   "end": 39.57,
+   "vi": "Mọi đơn từ website, app, mạng xã hội, sàn, tại quầy và cộng tác viên về chung trang Đơn hàng. Thanh trạng thái chia đơn theo Chờ xác nhận, Chờ giao hàng, Đang giao, Đã giao, Hoàn trả, Đã huỷ và Cần hoàn tiền."
+  },
+  {
+   "key": "03_a2",
+   "start": 40.47,
+   "end": 50.4,
+   "vi": "Tìm theo mã đơn, tên hoặc số điện thoại. Lọc theo chi nhánh, thanh toán, kênh bán, ngày đặt và ngày giao."
+  },
+  {
+   "key": "04_a3",
+   "start": 51.3,
+   "end": 59.32,
+   "vi": "Tick nhiều đơn để Xác nhận, Xử lý nhanh, hoặc Gộp các đơn cùng khách trong một lần."
+  },
+  {
+   "key": "05_p2",
+   "start": 60.22,
+   "end": 63.02,
+   "vi": "Phần hai. Tạo đơn hàng."
+  },
+  {
+   "key": "06_b1",
+   "start": 63.92,
+   "end": 76.37,
+   "vi": "Bấm Tạo đơn. Chọn chi nhánh xử lý, rồi bấm ô khách hàng để chọn khách có sẵn. Khách mới thì để trống, người nhận sẽ thành hồ sơ khách."
+  },
+  {
+   "key": "07_b2",
+   "start": 77.27,
+   "end": 89.03,
+   "vi": "Ở mục Sản phẩm, gõ tên hoặc quét mã vạch. Danh sách hiện số còn của chi nhánh. Mỗi dòng có ô số lượng cộng trừ và đơn vị tính."
+  },
+  {
+   "key": "08_b3",
+   "start": 89.93,
+   "end": 100.12,
+   "vi": "Người nhận được điền sẵn theo khách. Chọn tỉnh, phường xã, nhập số nhà, ghi chú của khách và ghi chú nội bộ."
+  },
+  {
+   "key": "09_b4",
+   "start": 101.02,
+   "end": 114.86,
+   "vi": "Có địa chỉ là mục Giao hàng báo phí ngay: shop tự giao và các hãng đã kết nối. Cách rẻ nhất được chọn sẵn. Có thể chọn Nhận tại quầy hoặc Tự nhập phí."
+  },
+  {
+   "key": "10_b5",
+   "start": 115.76,
+   "end": 132.82,
+   "vi": "Giảm giá cho cả đơn theo số tiền hoặc phần trăm, hoặc chọn mã giảm giá. Chọn cách thanh toán, bật hoá đơn điện tử nếu khách cần. Tắt Xác nhận đơn luôn nếu muốn duyệt sau, rồi bấm Tạo đơn."
+  },
+  {
+   "key": "11_p3",
+   "start": 133.72,
+   "end": 137.22,
+   "vi": "Phần ba. Xác nhận và xử lý đơn."
+  },
+  {
+   "key": "12_c1",
+   "start": 138.12,
+   "end": 147.35,
+   "vi": "Chi tiết đơn hiện trạng thái cạnh mã đơn, cùng các nút Xác nhận, Xử lý nhanh, Sửa đơn và Huỷ đơn."
+  },
+  {
+   "key": "13_c2",
+   "start": 148.25,
+   "end": 159.31,
+   "vi": "Xử lý nhanh dành cho shop ít người: một lần bấm là xác nhận đơn, tạo và hoàn tất phiếu soạn, rồi mở trang tạo vận đơn."
+  },
+  {
+   "key": "14_c3",
+   "start": 160.21,
+   "end": 170.67,
+   "vi": "Bấm Xác nhận, hộp thoại báo đơn sẽ được gửi tới kho. Đơn chuyển sang Chờ giao hàng và có thêm nút Mở xử lý đơn."
+  },
+  {
+   "key": "15_c4",
+   "start": 171.57,
+   "end": 186.54,
+   "vi": "Bấm Ghi nhận thanh toán khi khách đã chuyển khoản hoặc trả tiền mặt. Nhập số tiền, phương thức và mã giao dịch. Chuyển khoản qua SePay hoặc PayOS được ghi tự động."
+  },
+  {
+   "key": "16_c5",
+   "start": 187.44,
+   "end": 198.15,
+   "vi": "Cuối trang là khối Vận đơn, ghi chú nội bộ chỉ nhân viên thấy, và Lịch sử đơn ghi mọi sự kiện, mới nhất trên cùng."
+  },
+  {
+   "key": "17_p4",
+   "start": 199.05,
+   "end": 202.46,
+   "vi": "Phần bốn. Soạn hàng trong kho."
+  },
+  {
+   "key": "18_d1",
+   "start": 203.36,
+   "end": 218.42,
+   "vi": "Trang Xử lý đơn là nơi kho nhận đơn đã xác nhận. Chọn chi nhánh, tìm mã đơn. Các thẻ gồm Chờ soạn, Đang soạn, Chờ đóng gói, Chờ bàn giao, Thiếu hàng và Đã bàn giao."
+  },
+  {
+   "key": "19_d2",
+   "start": 219.32,
+   "end": 232.3,
+   "vi": "Chi nhánh chế độ Tiêu chuẩn thì bấm Tạo phiếu soạn. Phiếu chỉ đường theo thứ tự ô kệ. Quét mã hoặc tick từng dòng. Thiếu hàng thì bấm Thiếu."
+  },
+  {
+   "key": "20_d3",
+   "start": 233.2,
+   "end": 246.26,
+   "vi": "Lấy đủ thì bấm Hoàn tất soạn. Đơn sang Chờ đóng gói, sẵn sàng đóng gói và tạo vận đơn. Phần tạo vận đơn và bàn giao có trong video tiếp theo."
+  },
+  {
+   "key": "21_end",
+   "start": 247.16,
+   "end": 258.04,
+   "vi": "Vậy là xong hướng dẫn tạo và xử lý đơn hàng. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
