@@ -1,0 +1,209 @@
+{
+ "total": 360.0,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 14.78,
+   "vi": "Xin chào! Video này hướng dẫn bán hàng giá sỉ trên Bi Ti Ây Seo lơ: tạo nhóm khách hàng, đặt bậc giá sỉ cho sản phẩm, và xem khách mua giá sỉ trên website."
+  },
+  {
+   "key": "01_intro",
+   "start": 15.68,
+   "end": 25.09,
+   "vi": "Chúng ta dùng shop mẫu M và M Fashion. Giá sỉ gắn với nhóm khách hàng, nên ta tạo nhóm khách trước."
+  },
+  {
+   "key": "02_p1",
+   "start": 25.99,
+   "end": 29.4,
+   "vi": "Phần một. Tạo nhóm khách hàng."
+  },
+  {
+   "key": "03_seg1",
+   "start": 30.3,
+   "end": 36.05,
+   "vi": "Trong trang quản trị, mở menu Khách hàng, chọn Phân nhóm."
+  },
+  {
+   "key": "04_seg2",
+   "start": 36.95,
+   "end": 46.97,
+   "vi": "Đây là danh sách các nhóm khách, kèm số khách của từng nhóm. Bấm nút Phân khúc ở góc phải để tạo nhóm mới."
+  },
+  {
+   "key": "05_seg3",
+   "start": 47.87,
+   "end": 60.32,
+   "vi": "Màn hình chia làm hai bên. Bên trái là tên, mô tả và điều kiện. Bên phải là danh sách khách khớp, cập nhật ngay khi bạn đổi điều kiện."
+  },
+  {
+   "key": "06_seg4",
+   "start": 61.22,
+   "end": 71.93,
+   "vi": "Đặt tên nhóm là Khách sỉ. Điều kiện đầu tiên: chi tiêu năm nay từ mười triệu đồng trở lên. Hiện có tám khách khớp."
+  },
+  {
+   "key": "07_seg5",
+   "start": 72.83,
+   "end": 85.55,
+   "vi": "Điều kiện có ba loại: thông tin khách như nhãn, tỉnh, điểm, tháng sinh; mua hàng như số đơn, chi tiêu; và thành viên như hạng, số dư thẻ."
+  },
+  {
+   "key": "08_seg6",
+   "start": 86.45,
+   "end": 98.99,
+   "vi": "Một cách khác là dùng nhãn. Ví dụ nhóm Đại lý cấp một lấy mọi khách có nhãn Đại lý cấp một. Shop tự thêm, bớt khách bằng cách gắn nhãn."
+  },
+  {
+   "key": "09_seg7",
+   "start": 99.89,
+   "end": 109.12,
+   "vi": "Để gắn nhãn, mở khách hàng, bấm Sửa thông tin, gõ nhãn vào ô Nhãn rồi nhấn Enter, sau đó bấm Lưu."
+  },
+  {
+   "key": "10_seg8",
+   "start": 110.02,
+   "end": 122.82,
+   "vi": "Quay lại nhóm Khách sỉ, bấm Thêm nhóm điều kiện, chọn Nhãn là Khách sỉ. Giữa các nhóm chọn Hoặc, nghĩa là khách chỉ cần đạt một trong hai."
+  },
+  {
+   "key": "11_seg9",
+   "start": 123.72,
+   "end": 134.17,
+   "vi": "Trong một nhóm điều kiện, khách phải khớp tất cả. Khách vừa gắn nhãn, Trần Mai Anh, đã có trong danh sách khớp."
+  },
+  {
+   "key": "12_seg10",
+   "start": 135.07,
+   "end": 146.92,
+   "vi": "Bấm Lưu. Nhóm Khách sỉ giờ có hai mươi hai khách. Nhóm khách còn dùng được cho khuyến mãi, công nợ, ẩn giá, email và thông báo."
+  },
+  {
+   "key": "13_p2",
+   "start": 147.82,
+   "end": 151.57,
+   "vi": "Phần hai. Đặt giá sỉ cho sản phẩm."
+  },
+  {
+   "key": "14_ws1",
+   "start": 152.47,
+   "end": 160.49,
+   "vi": "Vào Hàng hoá, Sản phẩm, rồi mở sản phẩm cần đặt giá. Ở đây là Túi đeo chéo da Noir."
+  },
+  {
+   "key": "15_ws2",
+   "start": 161.39,
+   "end": 170.37,
+   "vi": "Kéo xuống mục Giá sỉ, nằm dưới phần Đơn vị. Sản phẩm này chưa có giá sỉ. Bấm Thêm nhóm giá sỉ."
+  },
+  {
+   "key": "16_ws3",
+   "start": 171.27,
+   "end": 181.46,
+   "vi": "Một nhóm giá sỉ gồm tên nhóm, các biến thể áp dụng, và các bậc giá. Mặc định chọn tất cả biến thể còn trống."
+  },
+  {
+   "key": "17_ws4",
+   "start": 182.36,
+   "end": 192.81,
+   "vi": "Các biến thể trong cùng nhóm được cộng dồn số lượng. Khách mua ba túi đen và hai túi trắng thì tính là năm cái."
+  },
+  {
+   "key": "18_ws5",
+   "start": 193.71,
+   "end": 207.12,
+   "vi": "Bậc đầu tiên: từ ba cái, giá mười một triệu chín trăm nghìn, cho Mọi khách. Cột So với giá lẻ cho biết mức giảm, ở đây là bảy phẩy tám phần trăm."
+  },
+  {
+   "key": "19_ws6",
+   "start": 208.02,
+   "end": 217.25,
+   "vi": "Bấm Thêm bậc. Bậc hai: từ năm cái, giá mười triệu chín trăm nghìn, chỉ cho nhóm Khách sỉ vừa tạo."
+  },
+  {
+   "key": "20_ws7",
+   "start": 218.15,
+   "end": 229.82,
+   "vi": "Bậc ba: từ mười cái, giá chín triệu chín trăm nghìn, cho cả Khách sỉ và Đại lý cấp một. Một bậc có thể chọn nhiều nhóm khách."
+  },
+  {
+   "key": "21_ws8",
+   "start": 230.72,
+   "end": 236.22,
+   "vi": "Mỗi nhóm có tối đa mười bậc. Xong bấm Lưu ở trên cùng."
+  },
+  {
+   "key": "22_ws9",
+   "start": 237.12,
+   "end": 247.31,
+   "vi": "Lưu ý: khách thuộc nhiều nhóm sẽ được giá thấp nhất. Khuyến mãi và mã giảm giá vẫn áp dụng thêm trên giá sỉ."
+  },
+  {
+   "key": "23_ws10",
+   "start": 248.21,
+   "end": 261.7,
+   "vi": "Giá sỉ dùng cho website, app, bán tại quầy, đơn tạo trong quản trị, cộng tác viên và mạng xã hội. Đơn từ sàn thương mại điện tử thì không áp dụng."
+  },
+  {
+   "key": "24_xl1",
+   "start": 262.6,
+   "end": 269.67,
+   "vi": "Nếu có nhiều sản phẩm, bạn dùng Excel. Ở trang Sản phẩm, bấm nút Giá sỉ."
+  },
+  {
+   "key": "25_xl2",
+   "start": 270.57,
+   "end": 284.41,
+   "vi": "Xuất mọi sản phẩm, hoặc chỉ sản phẩm đã có giá sỉ. Mỗi dòng là một biến thể, một đơn vị, một bậc giá. Các nhóm khách ghi cách nhau bằng dấu chấm phẩy."
+  },
+  {
+   "key": "26_xl3",
+   "start": 285.31,
+   "end": 292.28,
+   "vi": "Sửa xong, chọn file, bấm Kiểm tra file để xem trước, rồi xác nhận nhập."
+  },
+  {
+   "key": "27_p3",
+   "start": 293.18,
+   "end": 297.37,
+   "vi": "Phần ba. Khách mua giá sỉ trên website."
+  },
+  {
+   "key": "28_web1",
+   "start": 298.27,
+   "end": 308.12,
+   "vi": "Khách chưa đăng nhập chỉ thấy bậc dành cho Mọi khách: mua từ ba cái, giá mười một triệu chín trăm nghìn."
+  },
+  {
+   "key": "29_web2",
+   "start": 309.02,
+   "end": 316.34,
+   "vi": "Khách thuộc nhóm Khách sỉ, khi đăng nhập, sẽ thấy đủ các bậc dành cho mình."
+  },
+  {
+   "key": "30_web3",
+   "start": 317.24,
+   "end": 322.73,
+   "vi": "Chọn đủ số lượng, trang sản phẩm báo Đang được giá sỉ."
+  },
+  {
+   "key": "31_web4",
+   "start": 323.63,
+   "end": 334.35,
+   "vi": "Trong giỏ hàng, ba túi đen cộng hai túi trắng là năm cái, nên cả hai dòng đều được giá mười triệu chín trăm nghìn."
+  },
+  {
+   "key": "32_web5",
+   "start": 335.25,
+   "end": 345.79,
+   "vi": "Tăng lên mười cái, giá tự chuyển sang bậc ba, chín triệu chín trăm nghìn mỗi cái. Khách không cần nhập mã gì cả."
+  },
+  {
+   "key": "33_end",
+   "start": 346.69,
+   "end": 357.05,
+   "vi": "Vậy là xong hướng dẫn bán hàng giá sỉ. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
