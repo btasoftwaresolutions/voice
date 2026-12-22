@@ -1,0 +1,71 @@
+{
+ "total": 148.9,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 10.43,
+   "vi": "Xin chào! Video này hướng dẫn các cài đặt chung của cửa hàng và quản lý gói dịch vụ trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_p1",
+   "start": 11.33,
+   "end": 14.48,
+   "vi": "Phần một. Cài đặt cửa hàng."
+  },
+  {
+   "key": "02_a1",
+   "start": 15.38,
+   "end": 34.87,
+   "vi": "Vào Cài đặt. Mọi cấu hình chung cho website, ứng dụng và máy POS nằm ở đây: nhân viên, chi nhánh, thông tin cửa hàng, gói dịch vụ, tín dụng AI, ngôn ngữ, thiết bị và máy in, hoá đơn, thuế, email gửi đi và thông báo."
+  },
+  {
+   "key": "03_a2",
+   "start": 35.77,
+   "end": 51.27,
+   "vi": "Thông tin cửa hàng: logo, tên, giới thiệu ngắn hiện trên website, mã số thuế in trên hoá đơn, số điện thoại, email liên hệ, và địa chỉ trụ sở theo đơn vị hành chính mới."
+  },
+  {
+   "key": "04_p2",
+   "start": 52.17,
+   "end": 54.88,
+   "vi": "Phần hai. Gói dịch vụ."
+  },
+  {
+   "key": "05_b1",
+   "start": 55.78,
+   "end": 69.8,
+   "vi": "Gói dịch vụ cho thấy gói đang dùng, hạn sử dụng và số ngày còn lại, số nhân viên, chi nhánh và kết nối mạng xã hội đã mua thêm, cùng lịch sử thanh toán."
+  },
+  {
+   "key": "06_b2",
+   "start": 70.7,
+   "end": 96.72,
+   "vi": "Bấm Gia hạn hoặc đổi gói. Chọn các phần Website, Ứng dụng, POS; chọn thời hạn ba, sáu, mười hai hoặc hai mươi bốn tháng, gói dài được tặng thêm tháng. Mua thêm nhân viên và chi nhánh theo hạn gói chính. Tóm tắt bên phải tính tổng thanh toán và hạn mới, cộng nối tiếp không mất ngày còn lại."
+  },
+  {
+   "key": "07_b3",
+   "start": 97.62,
+   "end": 109.46,
+   "vi": "Tín dụng AI dùng cho dịch AI và các tính năng AI. Mỗi tháng được tặng một ít credit, dùng trước; credit mua thêm không hết hạn."
+  },
+  {
+   "key": "08_p3",
+   "start": 110.36,
+   "end": 113.51,
+   "vi": "Phần ba. Giới thiệu bạn bè."
+  },
+  {
+   "key": "09_c1",
+   "start": 114.41,
+   "end": 132.34,
+   "vi": "Vào Giới thiệu bạn bè để lấy link hoặc mã QR. Mỗi shop bạn giới thiệu thanh toán gói đầu tiên, bạn được cộng ba mươi ngày sử dụng. Theo dõi lượt bấm, số shop đăng ký, đã mua gói và số ngày đã nhận."
+  },
+  {
+   "key": "10_end",
+   "start": 133.24,
+   "end": 145.95,
+   "vi": "Vậy là xong phần gói dịch vụ và cài đặt cửa hàng. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
