@@ -1,0 +1,89 @@
+{
+ "total": 167.3,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 11.91,
+   "vi": "Xin chào! Video này hướng dẫn thiết lập thuế và hoá đơn điện tử trên Bi Ti Ây Seo lơ, kết nối SePay eInvoice hoặc Mắt Bão."
+  },
+  {
+   "key": "01_p1",
+   "start": 12.81,
+   "end": 14.91,
+   "vi": "Phần một. Thuế."
+  },
+  {
+   "key": "02_a1",
+   "start": 15.81,
+   "end": 34.09,
+   "vi": "Vào Cài đặt, mục Hoá đơn và thuế. Chọn người nộp thuế: hộ kinh doanh tính theo phần trăm doanh thu, hay doanh nghiệp khấu trừ thuế giá trị gia tăng. Bật Giá bán đã gồm thuế nếu giá niêm yết đã có thuế."
+  },
+  {
+   "key": "03_a2",
+   "start": 34.99,
+   "end": 53.18,
+   "vi": "Bảng mức thuế gồm tám, mười, năm, không phần trăm, không chịu thuế và không kê khai. Mức có ngày hết hạn sẽ tự chuyển sản phẩm sang mức ở cột Sau khi hết hạn. Có thể thêm mức mới và chọn mức mặc định."
+  },
+  {
+   "key": "04_p2",
+   "start": 54.08,
+   "end": 57.84,
+   "vi": "Phần hai. Kết nối hoá đơn điện tử."
+  },
+  {
+   "key": "05_b1",
+   "start": 58.74,
+   "end": 64.67,
+   "vi": "Ở phần Kết nối, chọn SePay eInvoice hoặc Mắt Bão trực tiếp."
+  },
+  {
+   "key": "06_b2",
+   "start": 65.57,
+   "end": 79.59,
+   "vi": "Với SePay: lấy Client ID và Client Secret ở trang quản trị SePay, mục Hoá đơn điện tử, API. Bật chế độ Sandbox để xuất hoá đơn thử. Bấm Lưu và kiểm tra."
+  },
+  {
+   "key": "07_b3",
+   "start": 80.49,
+   "end": 94.77,
+   "vi": "Với Mắt Bão: nhập mã số thuế, tên đăng nhập và mật khẩu API do Mắt Bão cấp. Gửi đường dẫn webhook cho Mắt Bão để số hoá đơn và mã cơ quan thuế tự cập nhật."
+  },
+  {
+   "key": "08_b4",
+   "start": 95.67,
+   "end": 109.86,
+   "vi": "Ký hiệu hoá đơn: đặt ký hiệu chung, rồi tuỳ chọn ký hiệu riêng cho từng nguồn đơn như tại quầy, website, mạng xã hội, sàn, hoặc khách lấy hoá đơn công ty."
+  },
+  {
+   "key": "09_p3",
+   "start": 110.76,
+   "end": 113.47,
+   "vi": "Phần ba. Xuất hoá đơn."
+  },
+  {
+   "key": "10_c1",
+   "start": 114.37,
+   "end": 127.08,
+   "vi": "Khi tạo đơn, bật Khách lấy hoá đơn điện tử, chọn cá nhân, hộ kinh doanh hoặc công ty, rồi điền thông tin người mua và email nhận hoá đơn."
+  },
+  {
+   "key": "11_c2",
+   "start": 127.98,
+   "end": 135.65,
+   "vi": "Với công ty, nhập mã số thuế rồi bấm Tra cứu để tự điền tên và địa chỉ công ty."
+  },
+  {
+   "key": "12_c3",
+   "start": 136.55,
+   "end": 151.44,
+   "vi": "Vào menu Hoá đơn điện tử để xem mọi hoá đơn theo trạng thái nháp, đang xử lý, đã phát hành, lỗi, điều chỉnh thay thế và hoá đơn thử, tìm theo mã và lọc theo ngày."
+  },
+  {
+   "key": "13_end",
+   "start": 152.34,
+   "end": 164.36,
+   "vi": "Vậy là xong phần thuế và hoá đơn điện tử. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
