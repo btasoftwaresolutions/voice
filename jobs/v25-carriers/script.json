@@ -1,0 +1,89 @@
+{
+ "total": 179.8,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 13.82,
+   "vi": "Xin chào! Video này hướng dẫn kết nối hãng vận chuyển GHN, GHTK, Viettel Post và VNPost trên Bi Ti Ây Seo lơ để tính phí và tạo vận đơn tự động."
+  },
+  {
+   "key": "01_p1",
+   "start": 14.72,
+   "end": 17.87,
+   "vi": "Phần một. Trang Vận chuyển."
+  },
+  {
+   "key": "02_a1",
+   "start": 18.77,
+   "end": 31.05,
+   "vi": "Vào Cài đặt, mục Vận chuyển. Đặt khối lượng mặc định cho sản phẩm chưa nhập cân nặng. Bên dưới là Shop tự giao và Nhận tại cửa hàng."
+  },
+  {
+   "key": "03_a2",
+   "start": 31.95,
+   "end": 44.66,
+   "vi": "Tiếp theo là bốn hãng: GHN, GHTK, Viettel Post và VNPost. Bật công tắc của hãng để mở form kết nối. Hãng đã kết nối hiện nhãn Đã kết nối."
+  },
+  {
+   "key": "04_p2",
+   "start": 45.56,
+   "end": 48.8,
+   "vi": "Phần hai. Kết nối từng hãng."
+  },
+  {
+   "key": "05_b1",
+   "start": 49.7,
+   "end": 71.19,
+   "vi": "Với GHTK: chọn môi trường chính thức hoặc thử nghiệm, dán API token và mã shop lấy từ trang quản lý của GHTK. Token đã lưu được che, để trống là giữ nguyên. Phí cộng thêm theo phần trăm hoặc số tiền sẽ cộng vào phí hãng khi báo cho khách."
+  },
+  {
+   "key": "06_b2",
+   "start": 72.09,
+   "end": 87.41,
+   "vi": "Tuỳ chọn mặc định điền sẵn cho mọi kiện: hình thức và ca lấy hàng, ngày giao, phương thức vận chuyển, số kiện, khai giá bảo hiểm. Nhân viên vẫn sửa được cho từng kiện."
+  },
+  {
+   "key": "07_b3",
+   "start": 88.31,
+   "end": 105.11,
+   "vi": "Cuối form là webhook trạng thái vận đơn. Chép đường dẫn này dán vào phần cấu hình webhook của hãng để trạng thái tự cập nhật về đơn. Bấm Lưu và kiểm tra để Bi Ti Ây Seo lơ thử kết nối."
+  },
+  {
+   "key": "08_b4",
+   "start": 106.01,
+   "end": 115.07,
+   "vi": "GHN chỉ cần API token. Có thể chọn cho xem hàng, loại dịch vụ, hoặc để tự chọn dịch vụ rẻ nhất."
+  },
+  {
+   "key": "09_b5",
+   "start": 115.97,
+   "end": 128.6,
+   "vi": "Viettel Post kết nối bằng tài khoản Viettel Post của shop, tên đăng nhập và mật khẩu, hoặc bằng token. Hệ thống tự lấy và gia hạn token."
+  },
+  {
+   "key": "10_b6",
+   "start": 129.5,
+   "end": 143.26,
+   "vi": "VNPost cần tên đăng nhập, mật khẩu, mã khách hàng và mã hợp đồng nếu có, cùng dịch vụ mặc định. Khi lưu, hệ thống tính thử phí để kiểm tra tài khoản."
+  },
+  {
+   "key": "11_p3",
+   "start": 144.16,
+   "end": 147.22,
+   "vi": "Phần ba. Theo dõi vận đơn."
+  },
+  {
+   "key": "12_c1",
+   "start": 148.12,
+   "end": 163.96,
+   "vi": "Vào Vận đơn và COD để xem mọi kiện hàng: tiền thu hộ chờ thu, đã thu chưa đối soát, lọc theo trạng thái, hãng, COD và ngày. Trạng thái từ hãng được đồng bộ tự động mỗi ngày."
+  },
+  {
+   "key": "13_end",
+   "start": 164.86,
+   "end": 176.88,
+   "vi": "Vậy là xong phần kết nối hãng vận chuyển. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
