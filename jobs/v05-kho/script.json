@@ -1,0 +1,155 @@
+{
+ "total": 292.5,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 14.87,
+   "vi": "Xin chào! Video này hướng dẫn quản lý kho trên Bi Ti Ây Seo lơ: xem tồn kho, thẻ kho, chi nhánh, vị trí kho theo khu kệ ô, và chuyển kho giữa các chi nhánh."
+  },
+  {
+   "key": "01_p1",
+   "start": 15.77,
+   "end": 19.09,
+   "vi": "Phần một. Tồn kho và thẻ kho."
+  },
+  {
+   "key": "02_a1",
+   "start": 19.99,
+   "end": 34.96,
+   "vi": "Vào Hàng hoá, Kho hàng. Chọn chi nhánh muốn xem. Các ô tổng cho biết giá trị tồn theo giá vốn, hàng đang giữ cho đơn, số mặt hàng sắp hết, và hàng đang chuyển tới."
+  },
+  {
+   "key": "03_a2",
+   "start": 35.86,
+   "end": 49.97,
+   "vi": "Mỗi dòng có tồn kho, đang giữ, đã đặt, có thể bán, mức tồn thấp và giá vốn bình quân. Có thể bán là số website và máy bán tại quầy dùng để cho khách mua."
+  },
+  {
+   "key": "04_a3",
+   "start": 50.87,
+   "end": 64.53,
+   "vi": "Bật Chỉ hàng sắp hết để lọc hàng có tồn bằng hoặc dưới mức tồn thấp. Mỗi sáng, các mặt hàng sắp hết được gom thành một thông báo cho từng chi nhánh."
+  },
+  {
+   "key": "05_a4",
+   "start": 65.43,
+   "end": 76.76,
+   "vi": "Bấm Thẻ kho để xem lịch sử xuất nhập của riêng sản phẩm đó: thời gian, loại, chứng từ, số thay đổi, tồn sau và người làm."
+  },
+  {
+   "key": "06_p2",
+   "start": 77.66,
+   "end": 81.41,
+   "vi": "Phần hai. Chi nhánh và vị trí kho."
+  },
+  {
+   "key": "07_b1",
+   "start": 82.31,
+   "end": 96.24,
+   "vi": "Mỗi chi nhánh có tồn kho, sổ quỹ và máy bán tại quầy riêng. Vào Cài đặt, Chi nhánh, bấm Thêm chi nhánh, nhập tên, số điện thoại, địa chỉ và giờ mở cửa."
+  },
+  {
+   "key": "08_b2",
+   "start": 97.14,
+   "end": 112.29,
+   "vi": "Kho lớn, nhiều kệ thì vào Hàng hoá, Vị trí kho, chọn chi nhánh. Chế độ Đơn giản để mọi hàng ở một chỗ là Kho chung. Bấm Bật quản lý vị trí để chuyển sang Tiêu chuẩn."
+  },
+  {
+   "key": "09_b3",
+   "start": 113.19,
+   "end": 123.12,
+   "vi": "Ở chế độ Tiêu chuẩn, hàng được cất theo ô. Bấm Thêm khu, nhập mã khu bằng chữ và số, ví dụ A, và tên khu."
+  },
+  {
+   "key": "10_b4",
+   "start": 124.02,
+   "end": 135.17,
+   "vi": "Ở mỗi khu, nhập số ô rồi bấm Thêm kệ. Mã ô có dạng chi nhánh, khu, kệ, ô, ví dụ CN2 A 01 02. Thêm ô lẻ bằng nút cộng ô."
+  },
+  {
+   "key": "11_p3",
+   "start": 136.07,
+   "end": 139.91,
+   "vi": "Phần ba. Chuyển kho giữa chi nhánh."
+  },
+  {
+   "key": "12_c1",
+   "start": 140.81,
+   "end": 149.18,
+   "vi": "Ở trang Kho hàng, bấm Tạo phiếu chuyển. Chọn chi nhánh gửi, chi nhánh nhận, và ghi chú."
+  },
+  {
+   "key": "13_c2",
+   "start": 150.08,
+   "end": 166.18,
+   "vi": "Tìm hoặc quét sản phẩm, nhập số lượng từng dòng và chọn đơn vị. Chọn bộ thì máy quy về cái và hiện bằng sáu cái bên dưới. Không chuyển được quá số có thể bán của chi nhánh gửi."
+  },
+  {
+   "key": "14_c3",
+   "start": 167.08,
+   "end": 175.36,
+   "vi": "Bấm Xuất kho và xác nhận. Tồn chi nhánh gửi bị trừ ngay. Chưa chuyển thì bấm Lưu nháp."
+  },
+  {
+   "key": "15_c4",
+   "start": 176.26,
+   "end": 187.5,
+   "vi": "Phiếu chuyển sang Đang chuyển. Ở chi nhánh nhận, mỗi dòng có ô Số thực nhận và ô Cất vào ô, chọn ô kệ cho từng sản phẩm."
+  },
+  {
+   "key": "16_c5",
+   "start": 188.4,
+   "end": 204.33,
+   "vi": "Ghi chú nhận hàng rồi bấm Xác nhận đã nhận. Tồn chi nhánh nhận được cộng. Nhận ít hơn số chuyển thì phải ghi lý do. Phiếu đang chuyển vẫn huỷ được, hàng trả về chi nhánh gửi."
+  },
+  {
+   "key": "17_c6",
+   "start": 205.23,
+   "end": 212.98,
+   "vi": "Thẻ Chuyển kho liệt kê mọi phiếu, lọc theo Nháp, Đang chuyển, Đã nhận và Đã huỷ."
+  },
+  {
+   "key": "18_p4",
+   "start": 213.88,
+   "end": 217.12,
+   "vi": "Phần bốn. Làm việc với ô kệ."
+  },
+  {
+   "key": "19_d1",
+   "start": 218.02,
+   "end": 231.34,
+   "vi": "Trên sơ đồ vị trí kho, ô có hàng được tô màu và ghi số mặt hàng. Các ô tổng cho biết số ô, ô đang dùng, ô trống, và sản phẩm chưa có ô mặc định."
+  },
+  {
+   "key": "20_d2",
+   "start": 232.24,
+   "end": 244.08,
+   "vi": "Bấm một ô để xem hàng trong ô, sửa tên, sức chứa và ghi chú. Bấm Đặt mặc định để ô này được chọn sẵn khi nhập hàng sản phẩm đó."
+  },
+  {
+   "key": "21_d3",
+   "start": 244.98,
+   "end": 256.22,
+   "vi": "Bấm biểu tượng chuyển ở dòng hàng, chọn ô đích và số lượng, rồi bấm Chuyển hàng. Nút In tem để in tem vị trí dán lên kệ."
+  },
+  {
+   "key": "22_d4",
+   "start": 257.12,
+   "end": 265.05,
+   "vi": "Trang Tồn kho của chi nhánh có thêm cột Vị trí, ghi rõ từng ô và số lượng trong ô."
+  },
+  {
+   "key": "23_d5",
+   "start": 265.95,
+   "end": 278.66,
+   "vi": "Thẻ Lịch sử ghi mọi lần tồn thay đổi: chuyển đi, nhận chuyển, chuyển vị trí, kèm ô kệ, chứng từ và người làm. Lọc theo loại và chi nhánh."
+  },
+  {
+   "key": "24_end",
+   "start": 279.56,
+   "end": 289.58,
+   "vi": "Vậy là xong hướng dẫn quản lý kho. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
