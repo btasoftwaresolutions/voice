@@ -1,0 +1,89 @@
+{
+ "total": 176.9,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 10.78,
+   "vi": "Xin chào! Video này hướng dẫn quản lý menu, trang nội dung và blog cho website bán hàng trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_p1",
+   "start": 11.68,
+   "end": 13.78,
+   "vi": "Phần một. Menu."
+  },
+  {
+   "key": "02_a1",
+   "start": 14.68,
+   "end": 30.79,
+   "vi": "Vào Cửa hàng online, tab Menu. Shop tạo được tối đa hai mươi menu, mỗi menu tối đa ba cấp. Nhãn bên cạnh cho biết menu đang gắn ở đầu trang máy tính, điện thoại hay chân trang."
+  },
+  {
+   "key": "03_a2",
+   "start": 31.69,
+   "end": 41.01,
+   "vi": "Bấm Sửa để mở menu. Đổi tên menu, kéo các mục để sắp xếp, sửa hoặc xoá từng mục, rồi bấm Lưu menu."
+  },
+  {
+   "key": "04_a3",
+   "start": 41.91,
+   "end": 63.67,
+   "vi": "Mỗi mục có tên hiển thị và liên kết tới: trang chủ, tất cả sản phẩm, danh mục, trang nội dung, blog, trang flash sale, trang liên hệ, cổng cộng tác viên hoặc liên kết ngoài. Chọn mục cha để tạo menu con, và xem trước đường dẫn ngay bên dưới."
+  },
+  {
+   "key": "05_p2",
+   "start": 64.57,
+   "end": 67.54,
+   "vi": "Phần hai. Trang nội dung."
+  },
+  {
+   "key": "06_b1",
+   "start": 68.44,
+   "end": 89.93,
+   "vi": "Tab Trang dùng cho các trang như giới thiệu, chính sách đổi trả, hướng dẫn mua hàng. Bấm Thêm trang, nhập tiêu đề, đường dẫn tự tạo theo tiêu đề, chọn loại và soạn nội dung. Cột phải bật hiển thị, ảnh đại diện và cách trình bày đầu trang."
+  },
+  {
+   "key": "07_b2",
+   "start": 90.83,
+   "end": 103.46,
+   "vi": "Bấm Lưu. Trang xuất hiện trong danh sách với đường dẫn, trạng thái, người tạo và lần cập nhật cuối. Thêm trang vào menu để khách dễ tìm."
+  },
+  {
+   "key": "08_p3",
+   "start": 104.36,
+   "end": 106.38,
+   "vi": "Phần ba. Blog."
+  },
+  {
+   "key": "09_c1",
+   "start": 107.28,
+   "end": 118.6,
+   "vi": "Tab Blog có ba phần: bài viết, danh mục và bình luận. Lọc bài theo danh mục và trạng thái đã xuất bản, hẹn giờ hoặc nháp."
+  },
+  {
+   "key": "10_c2",
+   "start": 119.5,
+   "end": 130.21,
+   "vi": "Bấm Viết bài. Nhập tên bài, đường dẫn tự tạo, mô tả ngắn. Chọn xuất bản ngay, hẹn ngày giờ xuất bản hoặc lưu nháp."
+  },
+  {
+   "key": "11_c3",
+   "start": 131.11,
+   "end": 148.17,
+   "vi": "Soạn nội dung bài trong trình soạn thảo: định dạng chữ, danh sách, liên kết, chèn ảnh. Khung SEO xem trước cách bài hiện trên Google. Cột phải chọn ảnh đại diện, danh mục, thẻ và tác giả."
+  },
+  {
+   "key": "12_c4",
+   "start": 149.07,
+   "end": 161.44,
+   "vi": "Bài nháp không hiện trên website. Tab Danh mục tạo nhóm bài, mỗi danh mục có trang riêng; tab Bình luận để duyệt bình luận của khách."
+  },
+  {
+   "key": "13_end",
+   "start": 162.34,
+   "end": 174.01,
+   "vi": "Vậy là xong phần menu, trang và blog. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
