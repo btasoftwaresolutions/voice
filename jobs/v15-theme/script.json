@@ -1,0 +1,95 @@
+{
+ "total": 165.7,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 9.65,
+   "vi": "Xin chào! Video này hướng dẫn chọn và tuỳ chỉnh giao diện website bán hàng trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_p1",
+   "start": 10.55,
+   "end": 13.52,
+   "vi": "Phần một. Chọn giao diện."
+  },
+  {
+   "key": "02_a1",
+   "start": 14.42,
+   "end": 26.0,
+   "vi": "Vào Cửa hàng online, tab Giao diện. Khung trên cùng là theme đang dùng, kèm lần xuất bản cuối, nút Tuỳ chỉnh và Xem website."
+  },
+  {
+   "key": "03_a2",
+   "start": 26.9,
+   "end": 36.49,
+   "vi": "Thư viện giao diện có ba mươi ba theme theo ngành. Mỗi theme hiển thị trang chủ thật với dữ liệu mẫu."
+  },
+  {
+   "key": "04_a3",
+   "start": 37.39,
+   "end": 48.97,
+   "vi": "Bấm Xem thử để xem theme với sản phẩm thật của shop, trên máy tính và điện thoại, chưa lưu gì. Ưng ý thì bấm Dùng theme này."
+  },
+  {
+   "key": "05_p2",
+   "start": 49.87,
+   "end": 53.1,
+   "vi": "Phần hai. Trình chỉnh theme."
+  },
+  {
+   "key": "06_b1",
+   "start": 54.0,
+   "end": 70.54,
+   "vi": "Bấm Tuỳ chỉnh để mở trình chỉnh. Cột trái là các khối: thanh thông báo, đầu trang, chân trang dùng chung mọi trang, và các khối của trang đang chọn. Kéo lên xuống hoặc ẩn từng khối."
+  },
+  {
+   "key": "07_b2",
+   "start": 71.44,
+   "end": 88.24,
+   "vi": "Bấm vào một khối, bên trái hoặc ngay trong khung xem trước. Cột phải hiện nội dung của khối: ảnh, chữ, nút, đường dẫn. Thanh công cụ nhỏ trên khối cho di chuyển, nhân bản, ẩn hoặc xoá."
+  },
+  {
+   "key": "08_b3",
+   "start": 89.14,
+   "end": 99.94,
+   "vi": "Tab Kiểu đổi mẫu của khối và bố cục: chiều cao, cách hiển thị ảnh, hiệu ứng chuyển, thời gian chuyển, màu nền khối."
+  },
+  {
+   "key": "09_b4",
+   "start": 100.84,
+   "end": 109.64,
+   "vi": "Bấm Chèn khối trên hoặc dưới để thêm khối mới. Chọn loại khối, chọn mẫu, rồi Thêm vào trang."
+  },
+  {
+   "key": "10_p3",
+   "start": 110.54,
+   "end": 114.13,
+   "vi": "Phần ba. Phong cách và xuất bản."
+  },
+  {
+   "key": "11_c1",
+   "start": 115.03,
+   "end": 126.09,
+   "vi": "Mục Phong cách đặt lớp da, chế độ sáng tối, màu chính, màu nhấn, phông chữ, cỡ chữ, bo góc và kiểu nút cho cả website."
+  },
+  {
+   "key": "12_c2",
+   "start": 126.99,
+   "end": 133.96,
+   "vi": "Chuyển sang Điện thoại để xem và chỉnh riêng giao diện trên điện thoại."
+  },
+  {
+   "key": "13_c3",
+   "start": 134.86,
+   "end": 150.44,
+   "vi": "Mục Theme cho đổi theme hoặc Khởi tạo nhanh theo ngành: logo, tên shop, sản phẩm và danh mục thật tự điền vào. Mọi thay đổi tự lưu nháp, chỉ lên website khi bấm Xuất bản."
+  },
+  {
+   "key": "14_end",
+   "start": 151.34,
+   "end": 162.84,
+   "vi": "Vậy là xong phần giao diện website. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
