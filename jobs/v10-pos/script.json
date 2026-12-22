@@ -1,0 +1,185 @@
+{
+ "total": 305.8,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 16.69,
+   "vi": "Xin chào! Video này hướng dẫn bán hàng tại quầy trên Bi Ti Ây Seo lơ: thêm máy POS, nhân viên đăng nhập bằng PIN, bán hàng, áp mã giảm giá, thanh toán, rồi chốt ca và mở ca mới."
+  },
+  {
+   "key": "01_p1",
+   "start": 17.59,
+   "end": 21.09,
+   "vi": "Phần một. Máy POS và đăng nhập."
+  },
+  {
+   "key": "02_a1",
+   "start": 21.99,
+   "end": 36.18,
+   "vi": "Vào Cài đặt, Thiết bị và máy in. Thẻ Thiết bị tại cửa hàng liệt kê mọi máy POS và màn hình khách, kèm két, chi nhánh và trạng thái. Không giới hạn số máy."
+  },
+  {
+   "key": "03_a2",
+   "start": 37.08,
+   "end": 45.62,
+   "vi": "Bấm Thêm máy POS, chọn chi nhánh và đặt tên, ví dụ POS 02, Quầy 2, rồi bấm Tạo và lấy mã."
+  },
+  {
+   "key": "04_a3",
+   "start": 46.52,
+   "end": 57.23,
+   "vi": "Màn hình hiện mã kích hoạt sáu số, hiệu lực năm phút, dùng một lần. Bấm Sao chép để gửi Zalo cho nhân viên ở quầy."
+  },
+  {
+   "key": "05_a4",
+   "start": 58.13,
+   "end": 65.97,
+   "vi": "Trên máy ở quầy, mở pos chấm Bi Ti Ây Seo lơ chấm com, nhập mã rồi bấm Kích hoạt."
+  },
+  {
+   "key": "06_a5",
+   "start": 66.87,
+   "end": 77.67,
+   "vi": "Từ máy POS thứ hai của chi nhánh, chọn Két riêng để chốt ca riêng, hoặc Két chung để bán chung một ca với máy khác."
+  },
+  {
+   "key": "07_a6",
+   "start": 78.57,
+   "end": 89.46,
+   "vi": "Nhân viên bấm tên mình rồi nhập mã PIN sáu số. PIN đặt ở trang Nhân viên. Sai năm lần thì PIN bị khoá mười lăm phút."
+  },
+  {
+   "key": "08_a7",
+   "start": 90.36,
+   "end": 102.64,
+   "vi": "Không cần máy riêng cũng bán được: ở Kênh bán, Tại quầy, bấm Bán hàng. Trình duyệt này trở thành một máy POS của chi nhánh bạn chọn."
+  },
+  {
+   "key": "09_p2",
+   "start": 103.54,
+   "end": 105.99,
+   "vi": "Phần hai. Bán hàng."
+  },
+  {
+   "key": "10_b1",
+   "start": 106.89,
+   "end": 121.08,
+   "vi": "Màn bán chia hai phần: lưới sản phẩm bên trái có ô tìm, quét mã vạch và dải danh mục; giỏ hàng bên phải có khách hàng và các mã khuyến mãi đang dùng được."
+  },
+  {
+   "key": "11_b2",
+   "start": 121.98,
+   "end": 129.91,
+   "vi": "Bấm sản phẩm có phân loại, chọn màu và size, thấy tồn từng loại, rồi Thêm vào giỏ."
+  },
+  {
+   "key": "12_b3",
+   "start": 130.81,
+   "end": 139.79,
+   "vi": "Giỏ hiện từng dòng với ô số lượng trừ cộng, đơn giá có thể sửa, và nút Thanh toán dính ở cuối."
+  },
+  {
+   "key": "13_b4",
+   "start": 140.69,
+   "end": 150.1,
+   "vi": "Gõ tên hoặc mã ở ô tìm để lọc sản phẩm. Máy quét mã vạch thì gõ mã và Enter, sản phẩm vào giỏ ngay."
+  },
+  {
+   "key": "14_b5",
+   "start": 151.0,
+   "end": 159.71,
+   "vi": "Bấm ô Tìm khách để chọn khách theo tên hoặc số điện thoại, hoặc dấu cộng để thêm khách mới."
+  },
+  {
+   "key": "15_b6",
+   "start": 160.61,
+   "end": 168.1,
+   "vi": "Chọn khách thì thấy điểm, số dư thẻ, nút Nạp thẻ, và số điểm đơn này sẽ cộng."
+  },
+  {
+   "key": "16_p3",
+   "start": 169.0,
+   "end": 172.85,
+   "vi": "Phần ba. Mã giảm giá và thanh toán."
+  },
+  {
+   "key": "17_c1",
+   "start": 173.75,
+   "end": 185.07,
+   "vi": "Bấm Chọn mã. Tab Dùng được ghi số tiền giảm theo giỏ và khách đang chọn; tab Chưa đủ điều kiện ghi thiếu gì. Bấm Áp dụng."
+  },
+  {
+   "key": "18_c2",
+   "start": 185.97,
+   "end": 193.55,
+   "vi": "Mã đã áp hiện trong giỏ, tiền hàng trừ phần giảm, Khách cần trả cập nhật ngay."
+  },
+  {
+   "key": "19_c3",
+   "start": 194.45,
+   "end": 204.99,
+   "vi": "Bấm Thanh toán hoặc phím F9. Chọn cách thanh toán, nhập tiền khách đưa hoặc bấm số gợi ý, máy tính tiền trả lại."
+  },
+  {
+   "key": "20_c4",
+   "start": 205.89,
+   "end": 214.08,
+   "vi": "Bấm Hoàn tất. Màn hình báo xong đơn và tiền trả lại. Bấm Khách tiếp theo để bán tiếp."
+  },
+  {
+   "key": "21_c5",
+   "start": 214.98,
+   "end": 222.65,
+   "vi": "Đơn trong ca liệt kê các đơn của ca hiện tại, kèm khách, số tiền và trạng thái."
+  },
+  {
+   "key": "22_p4",
+   "start": 223.55,
+   "end": 226.7,
+   "vi": "Phần bốn. Chốt ca và mở ca."
+  },
+  {
+   "key": "23_d1",
+   "start": 227.6,
+   "end": 241.97,
+   "vi": "Bấm vào tên ca ở thanh trên. Thẻ ca cho thấy tiền đầu ca, bán tiền mặt, thu chi trong ca và số hệ thống tính. Có nút Nộp thêm, Chi và Rút tiền. Bấm Chốt ca."
+  },
+  {
+   "key": "24_d2",
+   "start": 242.87,
+   "end": 250.27,
+   "vi": "Bước một, đếm tiền trong két theo từng mệnh giá, hoặc chuyển sang Nhập tổng."
+  },
+  {
+   "key": "25_d3",
+   "start": 251.17,
+   "end": 257.97,
+   "vi": "Bước hai, đối chiếu: hệ thống tính so với thực đếm, ra số chênh lệch."
+  },
+  {
+   "key": "26_d4",
+   "start": 258.87,
+   "end": 268.2,
+   "vi": "Bước ba, bàn giao: nhập số tiền để lại két cho ca sau, phần còn lại nộp về quỹ tiền mặt chi nhánh."
+  },
+  {
+   "key": "27_d5",
+   "start": 269.1,
+   "end": 278.68,
+   "vi": "Bước bốn, xác nhận. Chốt ca tạo phiếu sổ quỹ cho tiền bán và chênh lệch. Có thể bật In phiếu chốt ca."
+  },
+  {
+   "key": "28_d6",
+   "start": 279.58,
+   "end": 290.55,
+   "vi": "Ca mới: chọn két rồi Mở ca. Tiền đầu ca điền sẵn số ca trước để lại; có thể đếm theo mệnh giá. Bấm Mở ca là bán tiếp."
+  },
+  {
+   "key": "29_end",
+   "start": 291.45,
+   "end": 302.95,
+   "vi": "Vậy là xong phần bán hàng tại quầy. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
