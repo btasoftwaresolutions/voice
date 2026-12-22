@@ -1,0 +1,125 @@
+{
+ "total": 261.5,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 13.56,
+   "vi": "Xin chào! Video này hướng dẫn công cụ marketing trên Bi Ti Ây Seo lơ: email marketing, thông báo đẩy và popup vòng quay may mắn trên website."
+  },
+  {
+   "key": "01_p1",
+   "start": 14.46,
+   "end": 17.52,
+   "vi": "Phần một. Email marketing."
+  },
+  {
+   "key": "02_a1",
+   "start": 18.42,
+   "end": 42.79,
+   "vi": "Vào Email marketing. Email gửi từ chính email của shop, nên trước tiên bấm Email gửi đi, nhập SMTP như Gmail hoặc email công ty và gửi thư thử thành công. Danh sách chia ba tab: gửi một lần, đã lên lịch và tự động theo sự kiện, kèm số đã gửi, tỉ lệ mở, nhấp và doanh thu."
+  },
+  {
+   "key": "03_a2",
+   "start": 43.69,
+   "end": 62.4,
+   "vi": "Bấm Tạo chiến dịch. Đặt tên rồi chọn người nhận: mọi khách có email hoặc một phân khúc, ví dụ Khách VIP. Hệ thống tự bỏ qua khách vừa nhận chiến dịch và email bị trả về, và cho biết bao nhiêu người sẽ nhận."
+  },
+  {
+   "key": "04_a3",
+   "start": 63.3,
+   "end": 78.62,
+   "vi": "Soạn tiêu đề, dòng xem trước và các khối nội dung: tiêu đề, đoạn văn, ảnh, nút, sản phẩm, mã giảm giá. Chèn biến như tên khách hoặc tên shop để cá nhân hoá từng email."
+  },
+  {
+   "key": "05_a4",
+   "start": 79.52,
+   "end": 86.93,
+   "vi": "Khung bên phải xem trước email với dữ liệu mẫu, trên máy tính và điện thoại."
+  },
+  {
+   "key": "06_a5",
+   "start": 87.83,
+   "end": 96.54,
+   "vi": "Bấm Gửi thử để kiểm tra, Hẹn giờ để gửi sau, hoặc Gửi ngay. Lưu nháp để soạn tiếp lúc khác."
+  },
+  {
+   "key": "07_a6",
+   "start": 97.44,
+   "end": 110.77,
+   "vi": "Tab Tự động gửi email theo sự kiện: đặt đơn, thăng hạng thành viên, mã giảm giá sắp hết hạn, gói hàng đã giao. Bật tắt và sửa nội dung từng mẫu."
+  },
+  {
+   "key": "08_p2",
+   "start": 111.67,
+   "end": 114.55,
+   "vi": "Phần hai. Thông báo đẩy."
+  },
+  {
+   "key": "09_b1",
+   "start": 115.45,
+   "end": 131.3,
+   "vi": "Gửi thông báo đẩy tới app khách hàng và trình duyệt web của khách. Thanh trên cùng cho biết số người nhận từng kênh và tỉ lệ mở. Chưa có app riêng thì chỉ gửi được web push."
+  },
+  {
+   "key": "10_b2",
+   "start": 132.2,
+   "end": 143.95,
+   "vi": "Bấm Tạo thông báo và làm theo năm bước. Bước một chọn người nhận: tất cả khách, phân khúc hoặc thành viên cụ thể, và kênh gửi."
+  },
+  {
+   "key": "11_b3",
+   "start": 144.85,
+   "end": 154.7,
+   "vi": "Bước hai soạn tiêu đề, nội dung, ảnh và liên kết khi khách chạm vào. Khung bên phải xem trước thông báo."
+  },
+  {
+   "key": "12_b4",
+   "start": 155.6,
+   "end": 172.05,
+   "vi": "Bước bốn chọn lịch gửi: gửi ngay, hẹn giờ, hoặc theo sự kiện như khách đăng ký tài khoản, sinh nhật, lâu không mua hay giỏ hàng bị bỏ quên. Hệ thống tôn trọng giờ yên lặng ban đêm."
+  },
+  {
+   "key": "13_p3",
+   "start": 172.95,
+   "end": 176.88,
+   "vi": "Phần ba. Popup và vòng quay may mắn."
+  },
+  {
+   "key": "14_c1",
+   "start": 177.78,
+   "end": 193.62,
+   "vi": "Vào Cửa hàng online, tab Popup, bấm Thêm popup. Có bảy mẫu: mã giảm giá, đăng ký nhận mã, ảnh banner, sản phẩm flash sale, thông báo, theo dõi nhắn tin và vòng quay may mắn."
+  },
+  {
+   "key": "15_c2",
+   "start": 194.52,
+   "end": 208.63,
+   "vi": "Chọn Vòng quay may mắn. Đặt tên, sửa dòng chữ; khung bên phải xem trước trên máy tính và điện thoại. Chọn ô khách cần nhập, ví dụ bắt buộc số điện thoại."
+  },
+  {
+   "key": "16_c3",
+   "start": 209.53,
+   "end": 222.85,
+   "vi": "Mỗi ô vòng quay có tên, màu, phần thưởng là mã giảm giá hoặc không trúng, và trọng số trúng. Máy chủ chọn kết quả nên khách không gian lận được."
+  },
+  {
+   "key": "17_c4",
+   "start": 223.75,
+   "end": 235.59,
+   "vi": "Tab Hiển thị: khi nào hiện, hiện ở trang nào, ai thấy, trên máy tính hay điện thoại, và có hiện trong app khách hàng hay không."
+  },
+  {
+   "key": "18_c5",
+   "start": 236.49,
+   "end": 246.94,
+   "vi": "Bấm Lưu và bật để chạy. Danh sách popup thống kê lượt hiện, tỉ lệ bấm, khách đăng ký, đơn dùng mã và doanh thu."
+  },
+  {
+   "key": "19_end",
+   "start": 247.84,
+   "end": 258.64,
+   "vi": "Vậy là xong phần marketing. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
