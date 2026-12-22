@@ -1,0 +1,119 @@
+{
+ "total": 250.1,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 17.91,
+   "vi": "Xin chào! Video này hướng dẫn quản lý khách hàng và thành viên trên Bi Ti Ây Seo lơ: danh sách và hồ sơ khách, phân nhóm, hạng thành viên, tích điểm và quà đổi điểm, thẻ thành viên trả trước."
+  },
+  {
+   "key": "01_p1",
+   "start": 18.81,
+   "end": 22.65,
+   "vi": "Phần một. Danh sách và hồ sơ khách."
+  },
+  {
+   "key": "02_a1",
+   "start": 23.55,
+   "end": 37.74,
+   "vi": "Vào Khách hàng, Danh sách. Lọc theo thành viên, vãng lai, đang nợ, theo phân nhóm hoặc nhãn. Mỗi dòng có số đơn, chi tiêu, điểm, công nợ và ngày mua cuối."
+  },
+  {
+   "key": "03_a2",
+   "start": 38.64,
+   "end": 55.88,
+   "vi": "Bấm Thêm khách để tạo khách mới: tên, số điện thoại, email. Nhập mật khẩu thì khách thành thành viên, đăng nhập được website và app. Có thể chỉ định cộng tác viên và thêm địa chỉ giao hàng."
+  },
+  {
+   "key": "04_a3",
+   "start": 56.78,
+   "end": 73.75,
+   "vi": "Bấm tên khách để mở hồ sơ: số đơn, chi tiêu, điểm, hạng, số dư thẻ, hạn mức nợ. Các tab đơn hàng, địa chỉ, điểm, hạng và thẻ, công nợ, báo giá, ghi chú. Nút Tạo đơn cho khách ở góc trên."
+  },
+  {
+   "key": "05_a4",
+   "start": 74.65,
+   "end": 84.5,
+   "vi": "Tab Điểm cho xem lịch sử tích điểm. Nhập số điểm cộng hoặc trừ kèm lý do rồi Ghi nhận để điều chỉnh tay."
+  },
+  {
+   "key": "06_a5",
+   "start": 85.4,
+   "end": 98.37,
+   "vi": "Tab Hạng và thẻ cho biết hạng hiện tại, hệ số nhân điểm, còn bao nhiêu để lên hạng, số dư thẻ và các nút Nạp tiền thẻ, Điều chỉnh, Khoá thẻ."
+  },
+  {
+   "key": "07_a6",
+   "start": 99.27,
+   "end": 106.16,
+   "vi": "Tab Công nợ có số đang nợ, danh sách đơn nợ, nút Thu nợ và sổ công nợ."
+  },
+  {
+   "key": "08_p2",
+   "start": 107.06,
+   "end": 111.25,
+   "vi": "Phần hai. Phân nhóm và hạng thành viên."
+  },
+  {
+   "key": "09_b1",
+   "start": 112.15,
+   "end": 123.3,
+   "vi": "Khách hàng, Phân nhóm: mỗi nhóm có điều kiện và số khách khớp. Phân nhóm dùng cho khuyến mãi, giá sỉ, công nợ và email."
+  },
+  {
+   "key": "10_b2",
+   "start": 124.2,
+   "end": 138.82,
+   "vi": "Mở một phân nhóm: đặt tên, mô tả, ghép các nhóm điều kiện bằng VÀ hoặc HOẶC, như nhãn, khu vực, điểm, chi tiêu, số đơn. Cột bên phải xem trước khách khớp ngay."
+  },
+  {
+   "key": "11_b3",
+   "start": 139.72,
+   "end": 156.7,
+   "vi": "Hạng thành viên: bật hạng, chọn xét theo tổng chi tiêu hay mười hai tháng gần nhất. Mỗi hạng có mức chi tiêu, có thể gán phân nhóm vào thẳng, hệ số nhân điểm và quyền lợi hiện cho khách."
+  },
+  {
+   "key": "12_p3",
+   "start": 157.6,
+   "end": 161.44,
+   "vi": "Phần ba. Tích điểm và quà đổi điểm."
+  },
+  {
+   "key": "13_c1",
+   "start": 162.34,
+   "end": 176.36,
+   "vi": "Khuyến mãi, tab Tích điểm: bật tích điểm theo số tiền chi tiêu hoặc theo sản phẩm, chọn tính trên tiền khách trả sau giảm giá, và số tháng điểm hết hạn."
+  },
+  {
+   "key": "14_c2",
+   "start": 177.26,
+   "end": 192.4,
+   "vi": "Dùng điểm: giá trị một điểm, tối đa bao nhiêu phần trăm đơn trả bằng điểm. Quà đổi điểm: mỗi quà có số điểm, giới hạn mỗi khách, số suất, hạng được đổi và thời gian."
+  },
+  {
+   "key": "15_p4",
+   "start": 193.3,
+   "end": 197.15,
+   "vi": "Phần bốn. Thẻ thành viên trả trước."
+  },
+  {
+   "key": "16_d1",
+   "start": 198.05,
+   "end": 214.67,
+   "vi": "Khách hàng, Thẻ thành viên: tổng số dư thẻ, số khách có số dư, lệnh nạp chờ xác nhận. Đặt các mệnh giá nạp kèm khuyến mãi, ví dụ nạp một triệu nhận một triệu một trăm hai mươi nghìn."
+  },
+  {
+   "key": "17_d2",
+   "start": 215.57,
+   "end": 234.2,
+   "vi": "Cho nạp số tiền khác, chọn cách nạp tại quầy, trên website bằng chuyển khoản tự xác nhận hoặc nhân viên xác nhận. Bật trả đơn bằng thẻ và cách xác minh chủ thẻ tại quầy: QR thành viên, mã OTP hoặc PIN thẻ."
+  },
+  {
+   "key": "18_end",
+   "start": 235.1,
+   "end": 247.2,
+   "vi": "Vậy là xong phần khách hàng và thành viên. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
