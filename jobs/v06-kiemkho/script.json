@@ -1,0 +1,155 @@
+{
+ "total": 298.2,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 13.65,
+   "vi": "Xin chào! Video này hướng dẫn kiểm kho trên Bi Ti Ây Seo lơ: tạo phiếu kiểm, đếm hàng, cân bằng kho, đếm mù, gửi duyệt và xem báo cáo hao hụt."
+  },
+  {
+   "key": "01_p1",
+   "start": 14.55,
+   "end": 17.52,
+   "vi": "Phần một. Tạo phiếu kiểm."
+  },
+  {
+   "key": "02_a1",
+   "start": 18.42,
+   "end": 30.61,
+   "vi": "Vào Hàng hoá, Kho hàng, chọn thẻ Kiểm kê. Danh sách phiếu lọc theo Đang kiểm, Chờ duyệt, Đã cân bằng và Đã huỷ. Bấm Tạo phiếu kiểm."
+  },
+  {
+   "key": "03_a2",
+   "start": 31.51,
+   "end": 43.27,
+   "vi": "Chọn chi nhánh và danh mục cần kiểm. Để Mọi danh mục là kiểm cả chi nhánh. Kiểm từng danh mục giúp phiếu gọn và đếm nhanh hơn."
+  },
+  {
+   "key": "04_a3",
+   "start": 44.17,
+   "end": 62.62,
+   "vi": "Chọn cách kiểm. Vẫn bán, tự bù trừ: shop vẫn bán bình thường, hàng bán hoặc nhập sau giờ đếm được tính bù khi cân bằng. Tạm ngưng bán: hàng trong phiếu không bán được cho tới khi cân bằng hoặc huỷ phiếu."
+  },
+  {
+   "key": "05_a4",
+   "start": 63.52,
+   "end": 79.19,
+   "vi": "Muốn chia việc, bấm Thêm người đếm, chọn nhân viên và giao phần theo danh mục hoặc vị trí. Mỗi người đếm phần mình trên điện thoại, máy tự gộp về một phiếu. Bấm Tạo phiếu."
+  },
+  {
+   "key": "06_p2",
+   "start": 80.09,
+   "end": 82.54,
+   "vi": "Phần hai. Đếm hàng."
+  },
+  {
+   "key": "07_b1",
+   "start": 83.44,
+   "end": 97.72,
+   "vi": "Phiếu mới ở trạng thái Đang kiểm. Các ô tổng cho biết số dòng đã đếm, số dòng lệch, giá trị thừa và thiếu. Khung Người đếm cho biết tiến độ của từng người."
+  },
+  {
+   "key": "08_b2",
+   "start": 98.62,
+   "end": 112.99,
+   "vi": "Mỗi dòng có tồn hệ thống và ô Thực tế. Gõ số đếm được, hoặc bấm cộng trừ. Cột Lệch hiện ngay: Khớp, thiếu màu đỏ, thừa màu xanh. Số đếm tự lưu sau vài giây."
+  },
+  {
+   "key": "09_b3",
+   "start": 113.89,
+   "end": 127.9,
+   "vi": "Dùng máy quét thì đặt con trỏ vào ô Quét barcode. Mỗi lần quét cộng một. Quét mã thùng thì cộng cả thùng. Sản phẩm chưa có trong phiếu sẽ được thêm vào."
+  },
+  {
+   "key": "10_b4",
+   "start": 128.8,
+   "end": 140.13,
+   "vi": "Ở dòng lệch, chọn lý do: hư hỏng, mất, nhập sai, tìm thấy hoặc khác. Bấm biểu tượng ảnh để ghi chú và chụp tối đa ba ảnh."
+  },
+  {
+   "key": "11_b5",
+   "start": 141.03,
+   "end": 154.78,
+   "vi": "Muốn đếm trên giấy thì bấm In phiếu. Muốn điền trên máy tính thì bấm Excel để tải phiếu, điền cột Số đếm, rồi bấm Nhập số đếm, kiểm tra file và nhập."
+  },
+  {
+   "key": "12_p3",
+   "start": 155.68,
+   "end": 158.4,
+   "vi": "Phần ba. Cân bằng kho."
+  },
+  {
+   "key": "13_c1",
+   "start": 159.3,
+   "end": 167.83,
+   "vi": "Đếm xong, bấm Cân bằng kho. Dòng lệch chưa có lý do sẽ được tô đỏ và máy nhắc chọn lý do."
+  },
+  {
+   "key": "14_c2",
+   "start": 168.73,
+   "end": 178.67,
+   "vi": "Hộp xác nhận cho biết số dòng lệch và giá trị thừa thiếu. Dòng chưa đếm giữ nguyên tồn. Bấm Cân bằng kho."
+  },
+  {
+   "key": "15_c3",
+   "start": 179.57,
+   "end": 191.23,
+   "vi": "Phiếu chuyển sang Đã cân bằng, ghi rõ ai cân bằng và lúc nào. Tồn mới bằng số đếm, cộng phần xuất nhập phát sinh sau giờ đếm."
+  },
+  {
+   "key": "16_p4",
+   "start": 192.13,
+   "end": 195.54,
+   "vi": "Phần bốn. Đếm mù và gửi duyệt."
+  },
+  {
+   "key": "17_d1",
+   "start": 196.44,
+   "end": 210.03,
+   "vi": "Bật Đếm mù khi tạo phiếu nếu không muốn người đếm nhìn thấy tồn máy. Phiếu đếm mù không có cột Hệ thống và cột Lệch, người đếm chỉ nhập số thực tế."
+  },
+  {
+   "key": "18_d2",
+   "start": 210.93,
+   "end": 223.55,
+   "vi": "Đếm xong, bấm Gửi duyệt. Không có lệch thì phiếu hoàn tất luôn. Có lệch thì phiếu sang Chờ duyệt và người có quyền duyệt nhận thông báo."
+  },
+  {
+   "key": "19_d3",
+   "start": 224.45,
+   "end": 238.47,
+   "vi": "Người duyệt thấy tồn hệ thống và số lệch, chọn lý do rồi bấm Cân bằng kho. Hoặc bấm Trả lại đếm lại, ghi lời nhắn và đánh dấu các dòng lệch cần đếm lại."
+  },
+  {
+   "key": "20_d4",
+   "start": 239.37,
+   "end": 252.43,
+   "vi": "Nhân viên kho chỉ đếm và gửi duyệt. Chủ shop, quản lý chi nhánh và thủ kho có sẵn quyền duyệt cân bằng kho. Phiếu chưa cân bằng vẫn huỷ được."
+  },
+  {
+   "key": "21_p5",
+   "start": 253.33,
+   "end": 256.39,
+   "vi": "Phần năm. Báo cáo hao hụt."
+  },
+  {
+   "key": "22_e1",
+   "start": 257.29,
+   "end": 269.57,
+   "vi": "Bấm Báo cáo hao hụt, chọn khoảng ngày, chi nhánh và danh mục. Các ô tổng cho biết số thiếu, số thừa và chênh lệch ròng theo giá vốn."
+  },
+  {
+   "key": "23_e2",
+   "start": 270.47,
+   "end": 284.66,
+   "vi": "Bảng Tổng hợp nhóm theo lý do, danh mục, chi nhánh hoặc sản phẩm. Bảng Chi tiết liệt kê từng dòng lệch kèm phiếu và ghi chú. Bấm Excel để tải đủ mọi dòng."
+  },
+  {
+   "key": "24_end",
+   "start": 285.56,
+   "end": 295.32,
+   "vi": "Vậy là xong hướng dẫn kiểm kho. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
