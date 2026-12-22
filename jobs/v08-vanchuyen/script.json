@@ -1,0 +1,143 @@
+{
+ "total": 291.5,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 18.52,
+   "vi": "Xin chào! Video này hướng dẫn vận chuyển và giao hàng trên Bi Ti Ây Seo lơ: cài đặt shop tự giao và hãng vận chuyển, tạo vận đơn nhiều gói, bàn giao cho người giao, và theo dõi vận đơn, tiền thu hộ."
+  },
+  {
+   "key": "01_p1",
+   "start": 19.42,
+   "end": 22.74,
+   "vi": "Phần một. Cài đặt vận chuyển."
+  },
+  {
+   "key": "02_a1",
+   "start": 23.64,
+   "end": 40.61,
+   "vi": "Vào Cài đặt, Vận chuyển. Khối lượng mặc định dùng khi sản phẩm chưa nhập cân nặng. Bật Shop tự giao nếu shop giao bằng nhân viên hoặc xe ôm. Khung tóm tắt báo chi nhánh nào chưa cài đặt."
+  },
+  {
+   "key": "03_a2",
+   "start": 41.51,
+   "end": 55.97,
+   "vi": "Bên dưới là Nhận tại cửa hàng và các hãng GHN, GHTK, Viettel Post, VNPost. Bật hãng, nhập token hoặc tài khoản của hãng, chọn môi trường thử nghiệm hay thật."
+  },
+  {
+   "key": "04_a3",
+   "start": 56.87,
+   "end": 69.58,
+   "vi": "Bấm Cài đặt ở Shop tự giao. Cài theo nhóm: nhóm chi nhánh, nhóm quốc gia, nhóm tỉnh, rồi nhóm phường xã. Nhóm nào cũng có bảng phí riêng."
+  },
+  {
+   "key": "05_a4",
+   "start": 70.48,
+   "end": 87.97,
+   "vi": "Mỗi mức phí có tên, điều kiện theo trọng lượng hoặc giá trị đơn, khoảng từ đến, phí và thời gian giao. Phí bằng không là miễn phí giao. Để trống phí cho nơi không liệt kê là không giao tới đó."
+  },
+  {
+   "key": "06_a5",
+   "start": 88.87,
+   "end": 102.46,
+   "vi": "Có chi nhánh mới thì bấm Sửa chi nhánh, bật chi nhánh đó vào nhóm để dùng chung khu vực và phí, rồi bấm Lưu. Hoặc bấm Nhân bản sang chi nhánh khác."
+  },
+  {
+   "key": "07_p2",
+   "start": 103.36,
+   "end": 106.07,
+   "vi": "Phần hai. Tạo vận đơn."
+  },
+  {
+   "key": "08_b1",
+   "start": 106.97,
+   "end": 120.99,
+   "vi": "Ở Xử lý đơn, thẻ Chờ đóng gói, bấm Đóng gói để mở trang Tạo vận đơn. Bảng trên cùng cho biết số trong đơn, đã giao, đang trong gói và còn đóng gói được."
+  },
+  {
+   "key": "09_b2",
+   "start": 121.89,
+   "end": 135.56,
+   "vi": "Mỗi gói có đơn vị vận chuyển, khối lượng và kích thước tự tính. Chọn hãng đã kết nối thì phí hãng tự cập nhật, kèm phần khai báo lấy hàng theo hãng."
+  },
+  {
+   "key": "10_b3",
+   "start": 136.46,
+   "end": 149.34,
+   "vi": "Chọn Shop tự giao hoặc Khác thì nhập mã vận chuyển, phí trả người giao và đường dẫn tra cứu. Phí này vào báo cáo, không thu thêm của khách."
+  },
+  {
+   "key": "11_b4",
+   "start": 150.24,
+   "end": 165.74,
+   "vi": "Muốn chia gói, giảm số lượng ở gói một rồi bấm Thêm gói. Mỗi gói có số lượng từng sản phẩm và tiền thu hộ riêng. Tổng không được vượt phần còn phải giao và còn phải thu."
+  },
+  {
+   "key": "12_b5",
+   "start": 166.64,
+   "end": 174.66,
+   "vi": "Bấm Tạo vận đơn. Mỗi gói có một mã vận đơn. Bấm In phiếu vận chuyển để dán lên gói."
+  },
+  {
+   "key": "13_p3",
+   "start": 175.56,
+   "end": 177.92,
+   "vi": "Phần ba. Bàn giao."
+  },
+  {
+   "key": "14_c1",
+   "start": 178.82,
+   "end": 189.53,
+   "vi": "Gói đã tạo nằm ở thẻ Chờ bàn giao. Tick các gói, thanh nút hiện In phiếu vận chuyển và Bàn giao đơn vị vận chuyển."
+  },
+  {
+   "key": "15_c2",
+   "start": 190.43,
+   "end": 198.1,
+   "vi": "Trang bàn giao chọn hãng, rồi quét mã vận đơn trên từng kiện, hoặc chọn tất cả."
+  },
+  {
+   "key": "16_c3",
+   "start": 199.0,
+   "end": 213.72,
+   "vi": "Shop tự giao thì chọn nhân viên giao. Hãng khác thì nhập tên và số điện thoại shipper. Bấm Xác nhận bàn giao, hệ thống tạo biên bản và trừ tồn kho tại bước này."
+  },
+  {
+   "key": "17_p4",
+   "start": 214.62,
+   "end": 219.07,
+   "vi": "Phần bốn. Theo dõi vận đơn và tiền thu hộ."
+  },
+  {
+   "key": "18_d1",
+   "start": 219.97,
+   "end": 233.64,
+   "vi": "Trang Vận đơn và COD liệt kê mọi gói, tiền thu hộ chờ thu và đã thu chưa đối soát. Lọc theo trạng thái, hãng, COD, ngày tạo và ngày giao thành công."
+  },
+  {
+   "key": "19_d2",
+   "start": 234.54,
+   "end": 248.03,
+   "vi": "Gói của hãng tự cập nhật trạng thái. Gói shop tự giao thì bấm Đổi trạng thái để chọn: đang giao, đã giao, không giao được, và các trạng thái khác."
+  },
+  {
+   "key": "20_d3",
+   "start": 248.93,
+   "end": 261.3,
+   "vi": "Bấm một gói để xem chi tiết vận đơn: hàng trong gói, thu hộ, người đóng gói, biên bản bàn giao, bên gửi, bên nhận và lịch sử của gói."
+  },
+  {
+   "key": "21_d4",
+   "start": 262.2,
+   "end": 276.65,
+   "vi": "Mẫu phiếu giao hàng cho shop tự giao chỉnh ở Cài đặt, Hoá đơn và Phiếu giao hàng: khổ A5 hoặc A4, dòng đầu, ghi chú và các mục hiện trên phiếu, có xem trước."
+  },
+  {
+   "key": "22_end",
+   "start": 277.55,
+   "end": 288.61,
+   "vi": "Vậy là xong hướng dẫn vận chuyển và giao hàng. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
