@@ -1,0 +1,131 @@
+{
+ "total": 69,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.1,
+   "end": 2.9,
+   "vi": "Báo giá cho khách, mà vẫn làm tay?"
+  },
+  {
+   "key": "l01",
+   "start": 3.1,
+   "end": 5.4,
+   "vi": "Gõ bảng tính, xuất file, gửi Zalo."
+  },
+  {
+   "key": "l02",
+   "start": 5.6,
+   "end": 7.9,
+   "vi": "Khách đòi sửa, lại làm từ đầu."
+  },
+  {
+   "key": "l03",
+   "start": 8.1,
+   "end": 9.9,
+   "vi": "Bản nào mới là giá cuối?"
+  },
+  {
+   "key": "l04",
+   "start": 10.1,
+   "end": 11.9,
+   "vi": "Khách chốt, lại gõ đơn, nhập sai giá."
+  },
+  {
+   "key": "l05",
+   "start": 12.1,
+   "end": 14.9,
+   "vi": "Gửi xong, khách xem rồi im luôn."
+  },
+  {
+   "key": "l06",
+   "start": 15.1,
+   "end": 15.95,
+   "vi": "Bỏ ngay!"
+  },
+  {
+   "key": "l07",
+   "start": 16.05,
+   "end": 17.9,
+   "vi": "Cách báo giá thủ công!"
+  },
+  {
+   "key": "l08",
+   "start": 18.1,
+   "end": 20.9,
+   "vi": "Báo giá Bi Ti Ây Seo lơ: khách đồng ý là thành đơn!"
+  },
+  {
+   "key": "l09",
+   "start": 21.1,
+   "end": 24.9,
+   "vi": "Chọn khách, thêm sản phẩm, giá sỉ tự điền."
+  },
+  {
+   "key": "l10",
+   "start": 25.1,
+   "end": 28.9,
+   "vi": "Giá riêng, chiết khấu từng dòng, phí giao, tiền cọc, tính ngay."
+  },
+  {
+   "key": "l11",
+   "start": 29.1,
+   "end": 32.9,
+   "vi": "Gửi một link qua email, Zalo, hoặc in P D F."
+  },
+  {
+   "key": "l12",
+   "start": 33.1,
+   "end": 36.9,
+   "vi": "Khách xem báo giá ngay trên website của shop."
+  },
+  {
+   "key": "l13",
+   "start": 37.1,
+   "end": 40.9,
+   "vi": "Muốn sửa? Khách tự sửa, shop gửi lại một nút."
+  },
+  {
+   "key": "l14",
+   "start": 41.1,
+   "end": 44.9,
+   "vi": "Khách bấm đồng ý, đơn tự tạo, đúng giá, đúng phí."
+  },
+  {
+   "key": "l15",
+   "start": 45.1,
+   "end": 48.9,
+   "vi": "Cần đặt cọc? Khách quét mã Q R là xong."
+  },
+  {
+   "key": "l16",
+   "start": 49.1,
+   "end": 52.9,
+   "vi": "Mỗi lần sửa đều được lưu, không lo nhầm giá."
+  },
+  {
+   "key": "l17",
+   "start": 53.1,
+   "end": 56.9,
+   "vi": "Bán sỉ? Ẩn giá, khách tự gửi yêu cầu báo giá."
+  },
+  {
+   "key": "l18",
+   "start": 57.1,
+   "end": 60.9,
+   "vi": "Bao nhiêu báo giá thành đơn, nhìn là biết."
+  },
+  {
+   "key": "l19",
+   "start": 61.1,
+   "end": 63.9,
+   "vi": "Báo giá chuyên nghiệp, chốt đơn nhanh hơn!"
+  },
+  {
+   "key": "l20",
+   "start": 64.1,
+   "end": 67.9,
+   "vi": "Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com."
+  }
+ ]
+}
