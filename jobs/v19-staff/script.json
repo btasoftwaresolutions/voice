@@ -1,0 +1,83 @@
+{
+ "total": 162.1,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 8.52,
+   "vi": "Xin chào! Video này hướng dẫn quản lý nhân viên và phân quyền trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_p1",
+   "start": 9.42,
+   "end": 11.96,
+   "vi": "Phần một. Nhân viên."
+  },
+  {
+   "key": "02_a1",
+   "start": 12.86,
+   "end": 31.74,
+   "vi": "Vào Cài đặt, Nhân viên và phân quyền. Thanh trên cho biết số suất nhân viên đang dùng; chủ cửa hàng không tính vào suất. Danh sách cho thấy vai trò, chi nhánh, lần đăng nhập cuối và trạng thái của từng người."
+  },
+  {
+   "key": "03_a2",
+   "start": 32.64,
+   "end": 47.01,
+   "vi": "Bấm Sửa để mở hồ sơ nhân viên: họ tên, chức danh in trên hoá đơn, số điện thoại để đăng nhập, email nhận thông báo, mã nhân viên và ngôn ngữ trang quản trị."
+  },
+  {
+   "key": "04_a3",
+   "start": 47.91,
+   "end": 60.97,
+   "vi": "Khung Đăng nhập và bảo mật: cho phép đăng nhập trang quản trị, đặt lại mật khẩu, và mã PIN sáu số để mở ca, đổi người bán nhanh trên máy POS."
+  },
+  {
+   "key": "05_a4",
+   "start": 61.87,
+   "end": 75.89,
+   "vi": "Khung Vai trò và chi nhánh: chọn vai trò, chi nhánh được truy cập, và khoá tài khoản khi nhân viên nghỉ; tài khoản bị khoá sẽ bị đăng xuất khỏi mọi máy."
+  },
+  {
+   "key": "06_p2",
+   "start": 76.79,
+   "end": 80.37,
+   "vi": "Phần hai. Vai trò và phân quyền."
+  },
+  {
+   "key": "07_b1",
+   "start": 81.27,
+   "end": 91.98,
+   "vi": "Tab Vai trò liệt kê các vai trò có sẵn và vai trò bạn tạo, kèm phạm vi dữ liệu, số nhân viên và số quyền đang bật."
+  },
+  {
+   "key": "08_b2",
+   "start": 92.88,
+   "end": 105.6,
+   "vi": "Mở một vai trò để sửa tên, mô tả, phạm vi dữ liệu là tất cả chi nhánh hay chỉ chi nhánh được giao. Có thể sao chép quyền từ vai trò khác."
+  },
+  {
+   "key": "09_b3",
+   "start": 106.5,
+   "end": 126.95,
+   "vi": "Ma trận quyền chia theo nhóm menu: tổng quan, bán hàng, hàng hoá, khách hàng và các nhóm khác. Bật tắt từng quyền như xem danh sách, tạo đơn, sửa giá, xem doanh thu, hoặc chọn tất cả một nhóm. Máy chủ kiểm quyền từng thao tác."
+  },
+  {
+   "key": "10_p3",
+   "start": 127.85,
+   "end": 130.65,
+   "vi": "Phần ba. Mua thêm suất."
+  },
+  {
+   "key": "11_c1",
+   "start": 131.55,
+   "end": 146.26,
+   "vi": "Khi đã dùng hết suất, bấm Thêm nhân viên sẽ mở hộp mua thêm suất nhân viên hoặc chi nhánh. Suất mua thêm hết hạn cùng gói chính, tính tiền theo số ngày còn lại."
+  },
+  {
+   "key": "12_end",
+   "start": 147.16,
+   "end": 159.18,
+   "vi": "Vậy là xong phần nhân viên và phân quyền. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
