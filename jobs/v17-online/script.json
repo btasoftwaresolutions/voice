@@ -1,0 +1,113 @@
+{
+ "total": 219.2,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 16.87,
+   "vi": "Xin chào! Video này hướng dẫn thiết lập bán hàng online trên website của shop với Bi Ti Ây Seo lơ: thanh toán, đăng ký thành viên, trải nghiệm mua hàng của khách và chat với shop."
+  },
+  {
+   "key": "01_p1",
+   "start": 17.77,
+   "end": 20.91,
+   "vi": "Phần một. Cài đặt bán hàng."
+  },
+  {
+   "key": "02_a1",
+   "start": 21.81,
+   "end": 33.48,
+   "vi": "Vào Cửa hàng online, tab Cài đặt bán hàng. Có năm nhóm: thanh toán, vận chuyển, đăng ký thành viên, thanh toán đơn và ẩn giá."
+  },
+  {
+   "key": "03_a2",
+   "start": 34.38,
+   "end": 51.62,
+   "vi": "Thanh toán: bật tắt từng cách và chọn kênh áp dụng. Tiền mặt chỉ dùng tại quầy, giao hàng thu tiền cho website, app, mạng xã hội và cộng tác viên, chuyển khoản qua mã QR vào tài khoản shop."
+  },
+  {
+   "key": "04_a3",
+   "start": 52.52,
+   "end": 64.8,
+   "vi": "Có thể bật PayPal. Shop bán bằng tiền Việt thì khách trả bằng đô la theo tỉ giá tự động hoặc tự nhập, cộng thêm phần trăm để bù phí."
+  },
+  {
+   "key": "05_a4",
+   "start": 65.7,
+   "end": 79.89,
+   "vi": "Đăng ký thành viên: khách đăng ký bằng email, mã gửi về email không cần cấu hình; hoặc bằng số điện thoại, mã gửi qua Zalo OA hoặc SMS brandname của shop."
+  },
+  {
+   "key": "06_a5",
+   "start": 80.79,
+   "end": 94.11,
+   "vi": "Thanh toán đơn: số phút giữ hàng khi khách vào thanh toán, cho mua không cần tài khoản, và số ngày khách được gửi yêu cầu trả hàng trên website."
+  },
+  {
+   "key": "07_p2",
+   "start": 95.01,
+   "end": 99.11,
+   "vi": "Phần hai. Khách mua hàng trên website."
+  },
+  {
+   "key": "08_b1",
+   "start": 100.01,
+   "end": 116.38,
+   "vi": "Đây là website của shop. Khách đăng nhập để xem trang cá nhân: đơn đang xử lý, điểm tích luỹ, số dư thẻ, hạng thành viên, đơn mua theo trạng thái, sổ địa chỉ và thông tin cá nhân."
+  },
+  {
+   "key": "09_b2",
+   "start": 117.28,
+   "end": 125.47,
+   "vi": "Khách tìm sản phẩm, chọn phân loại và chi nhánh giao, rồi thêm vào giỏ hoặc mua ngay."
+  },
+  {
+   "key": "10_b3",
+   "start": 126.37,
+   "end": 138.47,
+   "vi": "Giỏ hàng chia theo chi nhánh giao, cho sửa số lượng và xem tóm tắt đơn. Hàng được giữ mười lăm phút khi khách vào bước thanh toán."
+  },
+  {
+   "key": "11_b4",
+   "start": 139.37,
+   "end": 152.78,
+   "vi": "Trang thanh toán đếm ngược thời gian giữ hàng. Khách chọn giao tận nơi hoặc nhận tại cửa hàng, nhập địa chỉ, áp mã giảm giá và đổi quà bằng điểm."
+  },
+  {
+   "key": "12_b5",
+   "start": 153.68,
+   "end": 164.22,
+   "vi": "Khách chọn cách giao hàng với phí báo sẵn, nhập email nhận thông báo đơn, chọn cách thanh toán rồi bấm Đặt hàng."
+  },
+  {
+   "key": "13_p3",
+   "start": 165.12,
+   "end": 167.92,
+   "vi": "Phần ba. Chat với shop."
+  },
+  {
+   "key": "14_c1",
+   "start": 168.82,
+   "end": 176.23,
+   "vi": "Khách bấm bong bóng chat để nhắn cho shop ngay trên website. Có thể gửi ảnh."
+  },
+  {
+   "key": "15_c2",
+   "start": 177.13,
+   "end": 187.76,
+   "vi": "Tin nhắn về chung hộp Tin nhắn của quản trị, cùng Facebook, Instagram và Zalo OA. Lọc chưa đọc, của tôi, đã xong."
+  },
+  {
+   "key": "16_c3",
+   "start": 188.66,
+   "end": 204.07,
+   "vi": "Bánh răng mở Cài đặt chat: ai được chat, nhắc nhân viên khi chưa ai trả lời, bắt buộc tên hoặc số điện thoại, lời chào, giờ trả lời, và cách báo khách khi shop trả lời."
+  },
+  {
+   "key": "17_end",
+   "start": 204.97,
+   "end": 216.29,
+   "vi": "Vậy là xong phần bán hàng online. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
