@@ -1,0 +1,161 @@
+{
+ "total": 304.4,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 14.6,
+   "vi": "Xin chào! Video này hướng dẫn thêm sản phẩm trên Bi Ti Ây Seo lơ: thông tin, ảnh, giá, biến thể màu và size, đơn vị quy đổi, cùng danh mục và thuộc tính."
+  },
+  {
+   "key": "01_p1",
+   "start": 15.5,
+   "end": 19.78,
+   "vi": "Phần một. Thông tin cơ bản của sản phẩm."
+  },
+  {
+   "key": "02_a1",
+   "start": 20.68,
+   "end": 34.09,
+   "vi": "Vào Hàng hoá, Sản phẩm, rồi bấm Thêm sản phẩm. Mỗi sản phẩm dùng chung cho website, app, máy bán tại quầy, mạng xã hội và sàn thương mại điện tử."
+  },
+  {
+   "key": "03_a2",
+   "start": 34.99,
+   "end": 49.1,
+   "vi": "Nhập tên sản phẩm, là tên khách thấy trên website và hoá đơn. Bấm Thêm ảnh để tải ảnh lên, ảnh được tự nén trước khi tải. Có thể dán link video sản phẩm."
+  },
+  {
+   "key": "04_a3",
+   "start": 50.0,
+   "end": 58.27,
+   "vi": "Ảnh đầu tiên là ảnh bìa. Bấm mũi tên trên ảnh để đổi thứ tự, hoặc thùng rác để bỏ ảnh."
+  },
+  {
+   "key": "05_a4",
+   "start": 59.17,
+   "end": 71.89,
+   "vi": "Ở cột bên phải, chọn danh mục chính. Danh mục chính hiện trên đường dẫn website và trong báo cáo. Có thể chọn thêm danh mục phụ bên dưới."
+  },
+  {
+   "key": "06_a5",
+   "start": 72.79,
+   "end": 83.5,
+   "vi": "Nhập mô tả ngắn và mô tả chi tiết. Ô mô tả chi tiết có tiêu đề, chữ đậm, màu chữ, danh sách, liên kết và chèn ảnh."
+  },
+  {
+   "key": "07_a6",
+   "start": 84.4,
+   "end": 99.98,
+   "vi": "Khung Bán hàng bật hoặc tắt từng kênh: website, app, máy bán tại quầy. Ở đây còn có cho bán khi hết hàng, ẩn khi hết hàng, quản lý lô và hạn dùng, và trạng thái sản phẩm."
+  },
+  {
+   "key": "08_a7",
+   "start": 100.88,
+   "end": 113.42,
+   "vi": "Sản phẩm không có biến thể thì điền ở mục Giá và mã: giá niêm yết là giá gạch ngang, giá bán là giá khách trả, giá vốn để tính lãi gộp."
+  },
+  {
+   "key": "09_a8",
+   "start": 114.32,
+   "end": 126.69,
+   "vi": "Bấm Gợi ý SKU để máy tự đặt mã. Nhập mức tồn thấp để nhận cảnh báo kho, cân nặng để báo phí giao hàng, và tồn đầu là số hàng đang có."
+  },
+  {
+   "key": "10_p2",
+   "start": 127.59,
+   "end": 131.6,
+   "vi": "Phần hai. Biến thể và đơn vị quy đổi."
+  },
+  {
+   "key": "11_b1",
+   "start": 132.5,
+   "end": 145.22,
+   "vi": "Sản phẩm có nhiều màu hoặc nhiều size, ở mục Biến thể, bấm Thêm thuộc tính rồi chọn thuộc tính, ví dụ Màu sắc. Mọi giá trị được chọn sẵn."
+  },
+  {
+   "key": "12_b2",
+   "start": 146.12,
+   "end": 157.09,
+   "vi": "Bỏ chọn những màu shop không bán. Ở đây giữ ba màu: Trắng, Xanh navy và Vàng. Mỗi sản phẩm dùng tối đa ba thuộc tính."
+  },
+  {
+   "key": "13_b3",
+   "start": 157.99,
+   "end": 170.18,
+   "vi": "Mỗi màu là một dòng biến thể, có giá, mã và tồn kho riêng. Chọn cột, nhập số, rồi bấm Áp dụng tất cả để điền cùng lúc cho mọi dòng."
+  },
+  {
+   "key": "14_b4",
+   "start": 171.08,
+   "end": 178.84,
+   "vi": "Bấm ô ảnh ở dòng biến thể để chọn ảnh riêng cho màu đó, lấy từ ảnh của sản phẩm."
+  },
+  {
+   "key": "15_b5",
+   "start": 179.74,
+   "end": 191.58,
+   "vi": "Muốn bán theo bộ, hộp hay thùng, kéo xuống mục Đơn vị tính. Đơn vị cơ bản là đơn vị giữ tồn kho, ở đây là cái. Bấm Thêm đơn vị."
+  },
+  {
+   "key": "16_b6",
+   "start": 192.48,
+   "end": 205.63,
+   "vi": "Chọn đơn vị bộ, nhập quy đổi một bộ bằng ba cái. Mỗi đơn vị có giá bán, mã và mã vạch riêng. Nhập giá bộ, bấm Áp dụng tất cả, rồi bấm Áp dụng."
+  },
+  {
+   "key": "17_b7",
+   "start": 206.53,
+   "end": 215.07,
+   "vi": "Đơn vị bộ hiện trong mục Đơn vị tính. Tồn kho chỉ giữ theo cái: bán một bộ sẽ trừ ba cái."
+  },
+  {
+   "key": "18_b8",
+   "start": 215.97,
+   "end": 225.2,
+   "vi": "Bấm Lưu. Sản phẩm mới hiện đầu danh sách, kèm số biến thể, nhãn thêm một đơn vị và số có thể bán."
+  },
+  {
+   "key": "19_p3",
+   "start": 226.1,
+   "end": 229.69,
+   "vi": "Phần ba. Danh mục và thuộc tính."
+  },
+  {
+   "key": "20_c1",
+   "start": 230.59,
+   "end": 244.95,
+   "vi": "Vào Hàng hoá, Danh mục và thuộc tính. Trang có bốn thẻ: Danh mục, Thuộc tính, Nhãn, và Đơn vị và thương hiệu. Kéo tay cầm ở đầu dòng để đổi thứ tự danh mục."
+  },
+  {
+   "key": "21_c2",
+   "start": 245.85,
+   "end": 259.17,
+   "vi": "Bấm Thêm danh mục: chọn ảnh đại diện, nhập tên, chọn danh mục cha nếu là danh mục con, tối đa ba cấp. Đường dẫn và tiêu đề SEO được tạo tự động."
+  },
+  {
+   "key": "22_c3",
+   "start": 260.07,
+   "end": 268.61,
+   "vi": "Thẻ Thuộc tính liệt kê các thuộc tính dùng để tạo biến thể, như Màu sắc, Size, Chất liệu."
+  },
+  {
+   "key": "23_c4",
+   "start": 269.51,
+   "end": 279.1,
+   "vi": "Mở một thuộc tính để chọn kiểu chữ, ô màu hoặc ảnh, chọn cách hiển thị trên website, và thêm giá trị."
+  },
+  {
+   "key": "24_c5",
+   "start": 280.0,
+   "end": 290.45,
+   "vi": "Thẻ Đơn vị và thương hiệu là danh sách gợi ý khi nhập sản phẩm. Bấm một đơn vị để đặt làm mặc định, có dấu sao."
+  },
+  {
+   "key": "25_end",
+   "start": 291.35,
+   "end": 301.54,
+   "vi": "Vậy là xong hướng dẫn thêm sản phẩm. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
