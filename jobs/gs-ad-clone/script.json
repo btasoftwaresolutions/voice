@@ -1,0 +1,131 @@
+{
+ "total": 69,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.1,
+   "end": 2.9,
+   "vi": "Bán sỉ mà vẫn báo giá bằng tay?"
+  },
+  {
+   "key": "l01",
+   "start": 3.1,
+   "end": 5.4,
+   "vi": "Mỗi khách một bảng giá, nhớ sao nổi?"
+  },
+  {
+   "key": "l02",
+   "start": 5.6,
+   "end": 7.9,
+   "vi": "Khách sỉ đặt trên web, vẫn ra giá lẻ."
+  },
+  {
+   "key": "l03",
+   "start": 8.1,
+   "end": 9.9,
+   "vi": "Lại ngồi sửa giá từng đơn."
+  },
+  {
+   "key": "l04",
+   "start": 10.1,
+   "end": 11.9,
+   "vi": "Báo nhầm giá, đại lý giận luôn."
+  },
+  {
+   "key": "l05",
+   "start": 12.1,
+   "end": 14.9,
+   "vi": "Mua nhiều không được giảm, khách bỏ đi."
+  },
+  {
+   "key": "l06",
+   "start": 15.1,
+   "end": 15.95,
+   "vi": "Bỏ ngay!"
+  },
+  {
+   "key": "l07",
+   "start": 16.05,
+   "end": 17.9,
+   "vi": "Cách bán sỉ thủ công!"
+  },
+  {
+   "key": "l08",
+   "start": 18.1,
+   "end": 20.9,
+   "vi": "Giá sỉ Bi Ti Ây Seo lơ: mua nhiều, giá tự giảm!"
+  },
+  {
+   "key": "l09",
+   "start": 21.1,
+   "end": 24.9,
+   "vi": "Tạo nhóm khách sỉ, đại lý. Khách tự vào nhóm theo điều kiện."
+  },
+  {
+   "key": "l10",
+   "start": 25.1,
+   "end": 28.9,
+   "vi": "Đặt bậc giá theo số lượng, mỗi bậc cho nhóm khách riêng."
+  },
+  {
+   "key": "l11",
+   "start": 29.1,
+   "end": 32.9,
+   "vi": "Khác màu, khác size, vẫn cộng dồn số lượng."
+  },
+  {
+   "key": "l12",
+   "start": 33.1,
+   "end": 36.9,
+   "vi": "Khách sỉ đăng nhập là thấy đúng giá của mình."
+  },
+  {
+   "key": "l13",
+   "start": 37.1,
+   "end": 40.9,
+   "vi": "Tăng số lượng, giá tự nhảy bậc, không cần mã."
+  },
+  {
+   "key": "l14",
+   "start": 41.1,
+   "end": 44.9,
+   "vi": "Thuộc nhiều nhóm, tự lấy giá tốt nhất. Mã giảm giá vẫn dùng thêm."
+  },
+  {
+   "key": "l15",
+   "start": 45.1,
+   "end": 48.9,
+   "vi": "Website, app, tại quầy, cộng tác viên, chung một bảng giá."
+  },
+  {
+   "key": "l16",
+   "start": 49.1,
+   "end": 52.9,
+   "vi": "Hàng trăm sản phẩm? Nhập giá sỉ bằng Excel."
+  },
+  {
+   "key": "l17",
+   "start": 53.1,
+   "end": 56.9,
+   "vi": "Muốn kín giá? Ẩn giá, chỉ khách sỉ mới thấy."
+  },
+  {
+   "key": "l18",
+   "start": 57.1,
+   "end": 60.9,
+   "vi": "Báo giá cho đại lý, giá sỉ tự điền sẵn."
+  },
+  {
+   "key": "l19",
+   "start": 61.1,
+   "end": 63.9,
+   "vi": "Bán sỉ chuyên nghiệp, đơn sỉ tăng đều!"
+  },
+  {
+   "key": "l20",
+   "start": 64.1,
+   "end": 67.9,
+   "vi": "Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com."
+  }
+ ]
+}
