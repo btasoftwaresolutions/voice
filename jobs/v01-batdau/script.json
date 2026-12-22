@@ -1,0 +1,167 @@
+{
+ "total": 302.2,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 13.82,
+   "vi": "Xin chào! Video này hướng dẫn bắt đầu với Bi Ti Ây Seo lơ: đăng ký mở cửa hàng, đăng nhập, làm quen trang Tổng quan, và cài app trên điện thoại."
+  },
+  {
+   "key": "01_p1",
+   "start": 14.72,
+   "end": 18.13,
+   "vi": "Phần một. Đăng ký mở cửa hàng."
+  },
+  {
+   "key": "02_s1",
+   "start": 19.03,
+   "end": 26.44,
+   "vi": "Vào admin chấm Bi Ti Ây Seo lơ chấm com. Ở trang đăng nhập, bấm Mở cửa hàng."
+  },
+  {
+   "key": "03_s2",
+   "start": 27.34,
+   "end": 36.49,
+   "vi": "Chọn Đăng bán sản phẩm của bạn, để mở shop có website, bán tại quầy, đơn hàng, kho và giao hàng."
+  },
+  {
+   "key": "04_s3",
+   "start": 37.39,
+   "end": 50.1,
+   "vi": "Chọn đăng ký bằng email, hoặc số điện thoại có Zalo. Nhập email, đặt mật khẩu ít nhất tám ký tự có cả chữ và số, rồi bấm Gửi mã xác thực."
+  },
+  {
+   "key": "05_s4",
+   "start": 51.0,
+   "end": 58.32,
+   "vi": "Mở email hoặc Zalo lấy mã sáu số, nhập vào ô Mã xác thực, rồi bấm Xác nhận."
+  },
+  {
+   "key": "06_s5",
+   "start": 59.22,
+   "end": 73.24,
+   "vi": "Đặt tên cửa hàng. Địa chỉ website tự tạo theo tên, dòng chữ Còn trống màu xanh là dùng được. Chọn ngành hàng để hệ thống gợi ý giao diện và dữ liệu mẫu."
+  },
+  {
+   "key": "07_s6",
+   "start": 74.14,
+   "end": 87.98,
+   "vi": "Cài đặt nâng cao gồm quốc gia, tiền tệ, múi giờ và ngôn ngữ website, tự nhận theo mạng của bạn. Lưu ý, tiền tệ chỉ đổi được trước khi có đơn đầu tiên."
+  },
+  {
+   "key": "08_s7",
+   "start": 88.88,
+   "end": 101.25,
+   "vi": "Bấm Mở cửa hàng. Cửa hàng đã sẵn sàng, kèm địa chỉ website và gói dùng thử miễn phí một trăm đơn. Bấm Vào trang tổng quan để bắt đầu."
+  },
+  {
+   "key": "09_s8",
+   "start": 102.15,
+   "end": 114.77,
+   "vi": "Mỗi email hoặc số điện thoại chỉ mở được một cửa hàng. Nếu đã có, màn hình báo Bạn đã có cửa hàng, bạn bấm Đăng nhập hoặc Quên mật khẩu."
+  },
+  {
+   "key": "10_p2",
+   "start": 115.67,
+   "end": 119.69,
+   "vi": "Phần hai. Đăng nhập và quên mật khẩu."
+  },
+  {
+   "key": "11_l1",
+   "start": 120.59,
+   "end": 134.09,
+   "vi": "Chủ shop và nhân viên đăng nhập cùng một trang. Nhập email hoặc số điện thoại, mật khẩu, rồi bấm Đăng nhập. Phiên đăng nhập được giữ ba mươi ngày."
+  },
+  {
+   "key": "12_l2",
+   "start": 134.99,
+   "end": 145.96,
+   "vi": "Quên mật khẩu thì bấm Quên mật khẩu, nhập email hoặc số điện thoại, bấm Gửi mã, nhập mã sáu số, rồi đặt mật khẩu mới."
+  },
+  {
+   "key": "13_p3",
+   "start": 146.86,
+   "end": 149.83,
+   "vi": "Phần ba. Trang Tổng quan."
+  },
+  {
+   "key": "14_d1",
+   "start": 150.73,
+   "end": 163.8,
+   "vi": "Đăng nhập xong, bạn vào trang Tổng quan. Bên trái là thanh menu, chia theo nhóm: Bán hàng, Hàng hoá, Khách hàng, Tài chính, và các nhóm khác."
+  },
+  {
+   "key": "15_d2",
+   "start": 164.7,
+   "end": 175.15,
+   "vi": "Các thẻ số liệu hôm nay gồm doanh thu thuần, số đơn, lãi gộp, và đơn chờ xác nhận. Bấm vào thẻ để xem chi tiết."
+  },
+  {
+   "key": "16_d3",
+   "start": 176.05,
+   "end": 189.54,
+   "vi": "Nút Bán hàng mở máy bán tại quầy, nút Xem website mở website của shop. Dòng nhắc cho biết website còn bao nhiêu ngày trước khi cần tên miền riêng."
+  },
+  {
+   "key": "17_d4",
+   "start": 190.44,
+   "end": 201.94,
+   "vi": "Biểu đồ so sánh doanh thu mười bốn ngày gần nhất với mười bốn ngày trước. Bảng Cần xử lý liệt kê các đơn đang chờ xác nhận."
+  },
+  {
+   "key": "18_d5",
+   "start": 202.84,
+   "end": 210.77,
+   "vi": "Cảnh báo kho hiện các sản phẩm sắp hết hàng. Bấm Nhập hàng để tạo phiếu nhập ngay."
+  },
+  {
+   "key": "19_d6",
+   "start": 211.67,
+   "end": 222.38,
+   "vi": "Ô Tìm trong menu giúp mở nhanh tính năng. Gõ không cần dấu, ví dụ kho hàng, rồi nhấn Enter. Phím tắt là Control K."
+  },
+  {
+   "key": "20_d7",
+   "start": 223.28,
+   "end": 232.52,
+   "vi": "Chuông thông báo báo đơn mới, báo giá, tiền về, hàng sắp hết. Bấm vào thông báo để mở đúng trang."
+  },
+  {
+   "key": "21_d8",
+   "start": 233.42,
+   "end": 241.78,
+   "vi": "Nút ngôn ngữ đổi giao diện quản trị sang tiếng Anh, tiếng Nhật, và nhiều ngôn ngữ khác."
+  },
+  {
+   "key": "22_p4",
+   "start": 242.68,
+   "end": 247.48,
+   "vi": "Phần bốn. App Bi Ti Ây Seo lơ trên điện thoại."
+  },
+  {
+   "key": "23_a1",
+   "start": 248.38,
+   "end": 261.7,
+   "vi": "App miễn phí trên App Store và Google Play, dùng chung tài khoản với trang quản trị. Trang Tải app có nút tải và mã Q R để quét bằng điện thoại."
+  },
+  {
+   "key": "24_a2",
+   "start": 262.6,
+   "end": 277.84,
+   "vi": "Lần đầu mở app, chọn chế độ Quản trị cho chủ shop và nhân viên, hoặc Máy POS để bán tại quầy. Ở tab Tài khoản, bật Nhận thông báo trên máy này, và đổi chế độ khi cần."
+  },
+  {
+   "key": "25_a3",
+   "start": 278.74,
+   "end": 287.45,
+   "vi": "Vào Cài đặt, Thông báo, để chọn loại thông báo đẩy về app, ví dụ đơn mới, đơn huỷ, tiền về."
+  },
+  {
+   "key": "26_end",
+   "start": 288.35,
+   "end": 299.33,
+   "vi": "Vậy là xong phần bắt đầu với Bi Ti Ây Seo lơ. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
