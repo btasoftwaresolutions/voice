@@ -1,0 +1,125 @@
+{
+ "total": 218.1,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 17.47,
+   "vi": "Xin chào! Video này hướng dẫn trả hàng và nhận hàng hoàn trên Bi Ti Ây Seo lơ: nhận lại kiện giao không thành công, tạo phiếu trả khi khách trả hàng, nhập lại kho, và ghi nhận hoàn tiền."
+  },
+  {
+   "key": "01_p1",
+   "start": 18.37,
+   "end": 22.39,
+   "vi": "Phần một. Kiện giao không thành công."
+  },
+  {
+   "key": "02_a1",
+   "start": 23.29,
+   "end": 36.96,
+   "vi": "Khi người giao không giao được, ở Vận đơn và COD chọn Đổi trạng thái, Không giao được hàng, rồi nhập lý do, ví dụ khách hẹn lại, gọi không nghe máy."
+  },
+  {
+   "key": "03_a2",
+   "start": 37.86,
+   "end": 52.14,
+   "vi": "Kiện đó chuyển sang Hàng hoá, Nhận hàng hoàn, tab Kiện đơn vị vận chuyển hoàn. Mỗi dòng có mã vận đơn, đơn gốc, khách, hãng và chi nhánh. Bấm Kiểm và nhận."
+  },
+  {
+   "key": "04_a3",
+   "start": 53.04,
+   "end": 63.93,
+   "vi": "Kiểm số lượng thực nhận từng sản phẩm, chọn nhập lại kho hay hàng lỗi, chọn vị trí kho, rồi ghi chú tình trạng kiện."
+  },
+  {
+   "key": "05_a4",
+   "start": 64.83,
+   "end": 73.45,
+   "vi": "Bấm Xác nhận nhập kho hàng hoàn. Hàng được cộng lại vào tồn, kiện biến khỏi danh sách chờ."
+  },
+  {
+   "key": "06_p2",
+   "start": 74.35,
+   "end": 77.33,
+   "vi": "Phần hai. Khách trả hàng."
+  },
+  {
+   "key": "07_b1",
+   "start": 78.23,
+   "end": 90.68,
+   "vi": "Vào Bán hàng, Trả hàng. Danh sách phiếu trả chia theo trạng thái: chờ nhận hàng, đã nhận hàng, hoàn tất và từ chối. Bấm Tạo phiếu trả."
+  },
+  {
+   "key": "08_b2",
+   "start": 91.58,
+   "end": 100.64,
+   "vi": "Tìm đơn gốc theo mã đơn. Chỉ trả được số lượng đã giao, tiền hoàn tối đa bằng giá khách đã trả."
+  },
+  {
+   "key": "09_b3",
+   "start": 101.54,
+   "end": 111.64,
+   "vi": "Nhập số lượng trả, chọn lý do như khách đổi ý, lỗi sản phẩm, giao nhầm, và chọn nhập lại kho hoặc hàng lỗi."
+  },
+  {
+   "key": "10_b4",
+   "start": 112.54,
+   "end": 126.73,
+   "vi": "Số tiền hoàn mặc định bằng giá khách đã trả. Có thể giảm nếu trừ phí đổi trả. Chọn hình thức hoàn và ghi chú. Nếu khách mang hàng tới quầy, bật nhận ngay."
+  },
+  {
+   "key": "11_b5",
+   "start": 127.63,
+   "end": 136.78,
+   "vi": "Bấm Tạo phiếu trả. Phiếu ở trạng thái Chờ nhận hàng, có nút Từ chối nếu hàng không đủ điều kiện."
+  },
+  {
+   "key": "12_p3",
+   "start": 137.68,
+   "end": 141.0,
+   "vi": "Phần ba. Nhận hàng khách trả."
+  },
+  {
+   "key": "13_c1",
+   "start": 141.9,
+   "end": 153.14,
+   "vi": "Khi hàng về, mở Nhận hàng hoàn, tab Khách trả hàng. Phiếu chờ nhận hiện ở đây, kèm chi nhánh và sản phẩm. Bấm Nhận hàng."
+  },
+  {
+   "key": "14_c2",
+   "start": 154.04,
+   "end": 161.71,
+   "vi": "Phiếu chuyển sang Đã nhận hàng và hàng được cộng lại vào tồn kho của chi nhánh."
+  },
+  {
+   "key": "15_p4",
+   "start": 162.61,
+   "end": 165.15,
+   "vi": "Phần bốn. Hoàn tiền."
+  },
+  {
+   "key": "16_d1",
+   "start": 166.05,
+   "end": 173.2,
+   "vi": "Mở phiếu trả. Khi đã nhận hàng, nút Hoàn tiền hiện số tiền cần trả khách."
+  },
+  {
+   "key": "17_d2",
+   "start": 174.1,
+   "end": 186.03,
+   "vi": "Bấm Hoàn tiền, nhập mã giao dịch hoặc ghi chú, rồi Ghi nhận hoàn tiền. Bi Ti Ây Seo lơ chỉ ghi nhận, shop tự trả tiền cho khách."
+  },
+  {
+   "key": "18_d3",
+   "start": 186.93,
+   "end": 201.99,
+   "vi": "Phiếu chuyển sang Hoàn tất. Danh sách Trả hàng cho thấy mọi phiếu, tiền hoàn và trạng thái. Điểm thưởng và hoa hồng cộng tác viên của phần trả được trừ lại tự động."
+  },
+  {
+   "key": "19_end",
+   "start": 202.89,
+   "end": 215.17,
+   "vi": "Vậy là xong phần trả hàng và nhận hàng hoàn. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
