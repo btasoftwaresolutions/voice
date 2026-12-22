@@ -1,0 +1,83 @@
+{
+ "total": 168.5,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 11.73,
+   "vi": "Xin chào! Video này hướng dẫn tối ưu SEO, thêm ngôn ngữ và gắn tên miền riêng cho website bán hàng trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_p1",
+   "start": 12.63,
+   "end": 14.65,
+   "vi": "Phần một. SEO."
+  },
+  {
+   "key": "02_a1",
+   "start": 15.55,
+   "end": 35.83,
+   "vi": "Vào Cửa hàng online, tab SEO. Mọi trang của website đã tự có tiêu đề, mô tả, ảnh chia sẻ, dữ liệu cấu trúc cho Google, sitemap và robots. Ở phần Cài đặt, xem trước kết quả trên Google và sửa tiêu đề, mô tả SEO của trang chủ."
+  },
+  {
+   "key": "03_a2",
+   "start": 36.73,
+   "end": 50.05,
+   "vi": "Phần Công cụ tìm kiếm: dán mã xác minh Google Search Console và Bing Webmaster, thêm mã đo lường, hoặc ẩn website khỏi Google khi chưa sẵn sàng."
+  },
+  {
+   "key": "04_a3",
+   "start": 50.95,
+   "end": 63.14,
+   "vi": "Tab Việc cần sửa chấm điểm SEO của website và liệt kê những mục nên sửa hoặc gợi ý, mỗi mục có nút Sửa đưa thẳng tới chỗ cần chỉnh."
+  },
+  {
+   "key": "05_a4",
+   "start": 64.04,
+   "end": 80.41,
+   "vi": "Tab Chuyển hướng đưa khách và Google từ link cũ sang link mới. Hệ thống tự tạo khi bạn đổi đường dẫn sản phẩm, danh mục, bài viết; bạn cũng thêm tay khi chuyển từ website cũ sang."
+  },
+  {
+   "key": "06_p2",
+   "start": 81.31,
+   "end": 83.76,
+   "vi": "Phần hai. Ngôn ngữ."
+  },
+  {
+   "key": "07_b1",
+   "start": 84.66,
+   "end": 99.81,
+   "vi": "Vào Cài đặt, Ngôn ngữ. Đây là ngôn ngữ của cửa hàng trực tuyến; ngôn ngữ mặc định không có tiền tố trên đường dẫn. Khung dưới giải thích khách thấy ngôn ngữ thế nào."
+  },
+  {
+   "key": "08_b2",
+   "start": 100.71,
+   "end": 117.07,
+   "vi": "Bấm Thêm ngôn ngữ, chọn ngôn ngữ BTA đã dịch sẵn giao diện. Nội dung của shop như sản phẩm, trang, blog có thể dịch tay hoặc dịch ngay bằng AI, tính vào tín dụng AI theo số ký tự."
+  },
+  {
+   "key": "09_p3",
+   "start": 117.97,
+   "end": 120.86,
+   "vi": "Phần ba. Tên miền riêng."
+  },
+  {
+   "key": "10_c1",
+   "start": 121.76,
+   "end": 131.95,
+   "vi": "Website dùng tên miền miễn phí chỉ chạy có thời hạn kể từ ngày mở shop. Tổng quan sẽ nhắc trước khi hết hạn."
+  },
+  {
+   "key": "11_c2",
+   "start": 132.85,
+   "end": 152.52,
+   "vi": "Tab Tên miền: nhập tên miền của bạn rồi bấm Thêm tên miền. Tên miền đi qua Cloudflare, chống tấn công và tự cấp SSL. Mỗi cửa hàng một tên miền riêng; làm theo hướng dẫn trỏ CNAME để website chạy trên tên miền của bạn."
+  },
+  {
+   "key": "12_end",
+   "start": 153.42,
+   "end": 165.61,
+   "vi": "Vậy là xong phần SEO, ngôn ngữ và tên miền. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
