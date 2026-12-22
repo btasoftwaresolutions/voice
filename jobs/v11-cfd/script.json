@@ -1,0 +1,149 @@
+{
+ "total": 246.3,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 17.04,
+   "vi": "Xin chào! Video này hướng dẫn màn hình khách và máy in trên Bi Ti Ây Seo lơ: cài đặt màn hình khách, danh sách phát, cách khách xem đơn và tự tích điểm, thêm máy in, và mẫu hoá đơn."
+  },
+  {
+   "key": "01_p1",
+   "start": 17.94,
+   "end": 21.61,
+   "vi": "Phần một. Cài đặt màn hình khách."
+  },
+  {
+   "key": "02_a1",
+   "start": 22.51,
+   "end": 38.79,
+   "vi": "Vào Cài đặt, Thiết bị và máy in, thẻ Màn hình khách. Bật trình chiếu lúc chờ, thanh tên shop, khách tự nhập số điện thoại tích điểm, và hiện mã QR khi thu ngân chọn chuyển khoản."
+  },
+  {
+   "key": "03_a2",
+   "start": 39.69,
+   "end": 47.1,
+   "vi": "Bấm Danh sách mới. Đặt tên, chọn loại Ảnh hoặc Video và hiệu ứng chuyển ảnh."
+  },
+  {
+   "key": "04_a3",
+   "start": 48.0,
+   "end": 58.71,
+   "vi": "Kéo thả ảnh vào ô nét đứt. Mỗi ảnh là một dòng: số giây hiển thị, chú thích, nút lên xuống để đổi thứ tự. Bấm Lưu."
+  },
+  {
+   "key": "05_a4",
+   "start": 59.61,
+   "end": 65.8,
+   "vi": "Danh sách phát hiện ở cuối trang, có nút Sửa, Nhân bản và Xoá."
+  },
+  {
+   "key": "06_a5",
+   "start": 66.7,
+   "end": 76.72,
+   "vi": "Ở thẻ Thiết bị tại cửa hàng, mỗi máy POS có sẵn một màn hình khách đi theo. Bấm Sửa ở dòng màn hình khách."
+  },
+  {
+   "key": "07_a6",
+   "start": 77.62,
+   "end": 82.59,
+   "vi": "Chọn danh sách phát cho màn hình đó rồi bấm Lưu."
+  },
+  {
+   "key": "08_p2",
+   "start": 83.49,
+   "end": 87.6,
+   "vi": "Phần hai. Màn hình khách khi bán hàng."
+  },
+  {
+   "key": "09_b1",
+   "start": 88.5,
+   "end": 100.86,
+   "vi": "Trên màn bán hàng, bấm nút Màn hình khách ở thanh trên. Cửa sổ mới mở ra, kéo sang màn hình thứ hai quay về phía khách. Không cần mã."
+  },
+  {
+   "key": "10_b2",
+   "start": 101.76,
+   "end": 107.69,
+   "vi": "Lúc rảnh, màn hình khách chạy danh sách phát toàn màn hình."
+  },
+  {
+   "key": "11_b3",
+   "start": 108.59,
+   "end": 112.09,
+   "vi": "Thu ngân thêm sản phẩm vào giỏ."
+  },
+  {
+   "key": "12_b4",
+   "start": 112.99,
+   "end": 119.79,
+   "vi": "Màn hình khách hiện ngay từng món, giá, tổng tiền và cách thanh toán."
+  },
+  {
+   "key": "13_b5",
+   "start": 120.69,
+   "end": 129.83,
+   "vi": "Khách bấm Tích điểm, nhập số điện thoại trên bàn phím số. Giỏ hàng ở máy POS tự nhận đúng khách."
+  },
+  {
+   "key": "14_b6",
+   "start": 130.73,
+   "end": 138.06,
+   "vi": "Thanh toán xong, màn hình khách hiện lời cảm ơn, số đã trả và tiền trả lại."
+  },
+  {
+   "key": "15_p3",
+   "start": 138.96,
+   "end": 142.1,
+   "vi": "Phần ba. Máy in và hoá đơn."
+  },
+  {
+   "key": "16_c1",
+   "start": 143.0,
+   "end": 155.46,
+   "vi": "Thẻ Máy in: cầu in Bi Ti Ây Seo lơ Print cho máy tính Windows hoặc Mac, danh sách máy in, lệnh in gần đây, và tự in bill khi thu tiền."
+  },
+  {
+   "key": "17_c2",
+   "start": 156.36,
+   "end": 167.59,
+   "vi": "Bấm Thêm máy in. Chọn chi nhánh, đặt tên, chọn dùng để in hoá đơn, tem mã vạch hay phiếu giao hàng, khổ giấy và số liên."
+  },
+  {
+   "key": "18_c3",
+   "start": 168.49,
+   "end": 183.73,
+   "vi": "Máy in nối bằng mạng LAN hoặc Wi-Fi thì nhập địa chỉ IP, cổng 9100. Hoặc chọn Bluetooth, Sunmi, USB qua máy tính, hay in qua trình duyệt. Bật máy POS dùng máy in này."
+  },
+  {
+   "key": "19_c4",
+   "start": 184.63,
+   "end": 194.12,
+   "vi": "Không cài cầu in thì in qua hộp thoại trình duyệt: mở Chrome chế độ in thẳng theo lệnh có sẵn ở đây."
+  },
+  {
+   "key": "20_c5",
+   "start": 195.02,
+   "end": 208.08,
+   "vi": "Mẫu hoá đơn ở Cài đặt, Hoá đơn và Phiếu giao hàng: dòng đầu, dòng cuối, Wi-Fi, số liên. Bản xem trước khổ 80 hoặc 58 mi li mét cập nhật ngay."
+  },
+  {
+   "key": "21_c6",
+   "start": 208.98,
+   "end": 219.87,
+   "vi": "Bật in logo, chọn thông tin hiện trên hoá đơn như địa chỉ chi nhánh, thu ngân, khách hàng, điểm và VAT, rồi bấm Lưu."
+  },
+  {
+   "key": "22_c7",
+   "start": 220.77,
+   "end": 230.44,
+   "vi": "Thẻ Khoá màn hình và PIN: tự khoá máy POS khi không dùng, số lần sai PIN tối đa và thời gian tạm khoá."
+  },
+  {
+   "key": "23_end",
+   "start": 231.34,
+   "end": 243.44,
+   "vi": "Vậy là xong phần màn hình khách và máy in. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
