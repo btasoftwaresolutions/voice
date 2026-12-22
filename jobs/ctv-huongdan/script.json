@@ -1,0 +1,299 @@
+{
+ "total": 415.0,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 8.6,
+   "vi": "Xin chào! Video này hướng dẫn chi tiết tính năng Cộng tác viên trên Bi Ti Ây Seo lơ, cho cả chủ shop và cộng tác viên."
+  },
+  {
+   "key": "01_intro",
+   "start": 9.5,
+   "end": 16.21,
+   "vi": "Chúng ta dùng shop mẫu M và M Fashion. Phần một dành cho chủ shop, phần hai dành cho cộng tác viên."
+  },
+  {
+   "key": "02_p1",
+   "start": 17.11,
+   "end": 20.77,
+   "vi": "Phần một. Chủ shop thiết lập chương trình cộng tác viên."
+  },
+  {
+   "key": "03_menu",
+   "start": 21.67,
+   "end": 31.43,
+   "vi": "Trong trang quản trị, mở menu Cộng tác viên. Ở đây có năm mục: Cộng tác viên, Chính sách hoa hồng, Báo cáo cộng tác viên, Đối soát, và Chi trả hoa hồng."
+  },
+  {
+   "key": "04_set1",
+   "start": 32.33,
+   "end": 36.54,
+   "vi": "Đầu tiên là cài đặt. Vào Cộng tác viên, chọn tab Cài đặt."
+  },
+  {
+   "key": "05_set2",
+   "start": 37.44,
+   "end": 44.43,
+   "vi": "Bật Mở chương trình cộng tác viên trên website. Khi bật, khách vào website sẽ thấy tab cộng tác viên để đăng ký."
+  },
+  {
+   "key": "06_set3",
+   "start": 45.33,
+   "end": 53.99,
+   "vi": "Bật Duyệt cộng tác viên tự động, rồi chọn chính sách hoa hồng mặc định. Người đăng ký sẽ thành cộng tác viên ngay, không phải chờ shop duyệt."
+  },
+  {
+   "key": "07_set4",
+   "start": 54.89,
+   "end": 59.66,
+   "vi": "Nếu tắt, mọi đăng ký sẽ nằm ở tab Chờ duyệt để shop xem xét."
+  },
+  {
+   "key": "08_set5",
+   "start": 60.56,
+   "end": 70.88,
+   "vi": "Bật Gán khách qua link giới thiệu. Khách đăng ký qua link của cộng tác viên nào sẽ thuộc về cộng tác viên đó, và mọi đơn sau này đều tính hoa hồng cho họ."
+  },
+  {
+   "key": "09_set6",
+   "start": 71.78,
+   "end": 78.49,
+   "vi": "Chọn trang Quy định và trang Hướng dẫn đăng ký. Nếu chưa có, bấm Tạo trang mẫu rồi sửa lại nội dung."
+  },
+  {
+   "key": "10_set7",
+   "start": 79.39,
+   "end": 87.77,
+   "vi": "Tiếp theo là chi trả. Nhập mức chi trả tối thiểu, bật Chốt kỳ tự động, nhập ngày chốt, và chọn chốt theo Tạm tính hay Đã duyệt."
+  },
+  {
+   "key": "11_set8",
+   "start": 88.67,
+   "end": 95.66,
+   "vi": "Đã duyệt là tính các đơn giao thành công trong kỳ. Tạm tính là tính các đơn tạo trong kỳ. Xong bấm Lưu."
+  },
+  {
+   "key": "12_pol1",
+   "start": 96.56,
+   "end": 102.99,
+   "vi": "Bước hai, tạo chính sách hoa hồng. Vào Chính sách hoa hồng, tab Hoa hồng bán hàng, bấm Thêm chính sách."
+  },
+  {
+   "key": "13_pol2",
+   "start": 103.89,
+   "end": 110.88,
+   "vi": "Đặt tên và mức hoa hồng mặc định, tính theo phần trăm tiền hàng sau giảm giá, trước thuế, không gồm phí giao."
+  },
+  {
+   "key": "14_pol3",
+   "start": 111.78,
+   "end": 119.04,
+   "vi": "Bạn có thể đặt mức riêng theo danh mục hoặc theo từng sản phẩm, kèm ngày hết hạn để chạy chương trình ngắn ngày."
+  },
+  {
+   "key": "15_pol4",
+   "start": 119.94,
+   "end": 128.88,
+   "vi": "Hệ thống luôn lấy mức cụ thể nhất: sản phẩm, rồi đến danh mục, rồi đến mức mặc định. Dùng ô Thử tính để kiểm tra trước, rồi bấm Lưu."
+  },
+  {
+   "key": "16_mgr1",
+   "start": 129.78,
+   "end": 136.77,
+   "vi": "Chuyển sang tab Hoa hồng quản lý. Đây là hoa hồng cho trưởng nhóm, tính theo doanh số của cả nhánh trong tháng."
+  },
+  {
+   "key": "17_mgr2",
+   "start": 137.67,
+   "end": 149.1,
+   "vi": "Bấm Thêm chính sách, nhập các mức doanh số và phần trăm tương ứng. Ví dụ: từ không đồng là ba phần trăm, từ một trăm triệu là bốn phần trăm, từ ba trăm triệu là năm phần trăm."
+  },
+  {
+   "key": "18_mgr3",
+   "start": 150.0,
+   "end": 156.16,
+   "vi": "Doanh số cả nhánh đạt mức nào thì toàn bộ doanh số được nhân với phần trăm của mức đó."
+  },
+  {
+   "key": "19_add1",
+   "start": 157.06,
+   "end": 162.38,
+   "vi": "Bước ba, thêm cộng tác viên. Ở danh sách cộng tác viên, bấm Thêm cộng tác viên."
+  },
+  {
+   "key": "20_add2",
+   "start": 163.28,
+   "end": 172.77,
+   "vi": "Nhập tên, số điện thoại, email và mật khẩu để cộng tác viên đăng nhập website. Mã cộng tác viên có thể tự nhập, hoặc để trống cho hệ thống tự tạo."
+  },
+  {
+   "key": "21_add3",
+   "start": 173.67,
+   "end": 181.21,
+   "vi": "Chọn người quản lý, chính sách hoa hồng bán hàng, hoa hồng quản lý nếu có, và tài khoản ngân hàng nhận tiền. Bấm Lưu."
+  },
+  {
+   "key": "22_apv1",
+   "start": 182.11,
+   "end": 188.82,
+   "vi": "Khi tắt duyệt tự động, người đăng ký trên website sẽ hiện ở tab Chờ duyệt. Bấm Duyệt để mở hộp duyệt."
+  },
+  {
+   "key": "23_apv2",
+   "start": 189.72,
+   "end": 198.38,
+   "vi": "Tại đây bạn sửa được mã cộng tác viên, chọn cấp trên, và chọn chính sách hoa hồng. Bấm Duyệt để hoàn tất, hoặc Từ chối kèm lý do."
+  },
+  {
+   "key": "24_lst1",
+   "start": 199.28,
+   "end": 205.71,
+   "vi": "Danh sách cộng tác viên cho biết chính sách đang áp dụng, số cấp dưới, và số khách được chỉ định."
+  },
+  {
+   "key": "25_lst2",
+   "start": 206.61,
+   "end": 217.49,
+   "vi": "Tab Mạng lưới vẽ sơ đồ ai quản lý ai. Bấm vào một cộng tác viên để xem chi tiết theo kỳ: doanh số, hoa hồng bán hàng, hoa hồng quản lý, và các bảng đơn hàng."
+  },
+  {
+   "key": "26_rep1",
+   "start": 218.39,
+   "end": 225.38,
+   "vi": "Bước bốn, theo dõi hiệu quả ở Báo cáo cộng tác viên. Chọn kỳ bảy, ba mươi, chín mươi ngày, hoặc tháng này."
+  },
+  {
+   "key": "27_rep2",
+   "start": 226.28,
+   "end": 234.66,
+   "vi": "Bạn xem được số cộng tác viên có đơn, doanh số, hoa hồng, lượt bấm link, phễu chuyển đổi, và sản phẩm bán chạy qua cộng tác viên."
+  },
+  {
+   "key": "28_rep3",
+   "start": 235.56,
+   "end": 245.88,
+   "vi": "Mục Cộng tác viên ngủ đông liệt kê những người không có đơn trong ba mươi ngày. Tick chọn rồi bấm Nhắc, lời nhắc sẽ hiện trên trang cộng tác viên và gửi qua email."
+  },
+  {
+   "key": "29_pay1",
+   "start": 246.78,
+   "end": 255.43,
+   "vi": "Bước cuối, chi trả hoa hồng. Hoa hồng ở trạng thái chờ khi đơn chưa giao, được duyệt khi đơn đã giao, và tự trừ khi khách trả hàng."
+  },
+  {
+   "key": "30_pay2",
+   "start": 256.33,
+   "end": 263.32,
+   "vi": "Vào Chi trả hoa hồng, bấm vào kỳ cần chốt, chọn Đã duyệt hoặc Tạm tính để xem trước số tiền từng người."
+  },
+  {
+   "key": "31_pay3",
+   "start": 264.22,
+   "end": 270.38,
+   "vi": "Bấm Chốt kỳ và xác nhận. Kỳ đã chốt sẽ khoá lại, kể cả hoa hồng quản lý của tháng."
+  },
+  {
+   "key": "32_pay4",
+   "start": 271.28,
+   "end": 281.88,
+   "vi": "Bấm Xuất file chuyển khoản để có file Excel, chuyển tiền xong thì bấm Đánh dấu đã trả. Nếu đã bật chốt kỳ tự động, hệ thống tự làm việc chốt vào ngày bạn đã chọn."
+  },
+  {
+   "key": "33_p2",
+   "start": 282.78,
+   "end": 286.16,
+   "vi": "Phần hai. Cộng tác viên sử dụng như thế nào?"
+  },
+  {
+   "key": "34_reg1",
+   "start": 287.06,
+   "end": 295.16,
+   "vi": "Trên website của shop, mở tab Cộng tác viên. Nếu chưa có tài khoản, bấm Tạo tài khoản, hoặc Tôi đã có tài khoản để đăng nhập."
+  },
+  {
+   "key": "35_reg2",
+   "start": 296.06,
+   "end": 304.43,
+   "vi": "Điền tài khoản ngân hàng nhận hoa hồng, đọc quy định, rồi bấm Gửi đăng ký. Shop bật duyệt tự động thì bạn thành cộng tác viên ngay."
+  },
+  {
+   "key": "36_lnk1",
+   "start": 305.33,
+   "end": 312.32,
+   "vi": "Trang cộng tác viên có link giới thiệu chính, với các nút Sao chép link, Mã Q R, Chia sẻ, và Tạo link."
+  },
+  {
+   "key": "37_lnk2",
+   "start": 313.22,
+   "end": 318.27,
+   "vi": "Khách mở link của bạn và đặt hàng, đơn đó sẽ tính hoa hồng cho bạn."
+  },
+  {
+   "key": "38_lnk3",
+   "start": 319.17,
+   "end": 327.27,
+   "vi": "Muốn biết kênh nào hiệu quả, bấm Tạo link. Dán link trang bất kỳ của shop, nhập mã theo dõi như facebook hay zalo, rồi bấm Tạo."
+  },
+  {
+   "key": "39_lnk4",
+   "start": 328.17,
+   "end": 334.88,
+   "vi": "Bạn nhận được link rút gọn. Bảng link cho biết lượt bấm, số đơn và tỉ lệ chuyển đổi của từng kênh."
+  },
+  {
+   "key": "40_sta1",
+   "start": 335.78,
+   "end": 344.71,
+   "vi": "Phần thống kê cho biết đơn và doanh số tạm tính, hoa hồng đã duyệt, hoa hồng bị trừ do hoàn trả, và số cộng tác viên bạn đã mời."
+  },
+  {
+   "key": "41_sta2",
+   "start": 345.61,
+   "end": 353.99,
+   "vi": "Nếu bạn là trưởng nhóm, phần Hoa hồng quản lý cho biết doanh số cả nhánh, mức đang đạt, và còn bao nhiêu để lên mức tiếp theo."
+  },
+  {
+   "key": "42_sta3",
+   "start": 354.89,
+   "end": 363.54,
+   "vi": "Tab Kỳ hoa hồng liệt kê các kỳ shop đã chốt, số tiền thực nhận, và đã chi trả hay chưa. Bấm vào một kỳ để xem từng dòng."
+  },
+  {
+   "key": "43_ord1",
+   "start": 364.44,
+   "end": 370.6,
+   "vi": "Khi khách nhắn tin đặt hàng, bạn tự tạo đơn cho khách, không cần báo shop. Bấm Tạo đơn hàng."
+  },
+  {
+   "key": "44_ord2",
+   "start": 371.5,
+   "end": 376.27,
+   "vi": "Chọn Khách lẻ, hoặc một khách được chỉ định cho bạn, rồi bấm Tiếp tục."
+  },
+  {
+   "key": "45_ord3",
+   "start": 377.17,
+   "end": 385.54,
+   "vi": "Bấm Thêm sản phẩm để quay về trang chủ, chọn sản phẩm như khách bình thường. Dòng chữ chạy phía trên nhắc bạn đang tạo đơn cho ai."
+  },
+  {
+   "key": "46_ord4",
+   "start": 386.44,
+   "end": 394.54,
+   "vi": "Mở giỏ đặt hộ, kiểm tra giá, bấm Tiến hành thanh toán. Thông tin khách được điền sẵn. Bấm Đặt hàng là xong, shop nhận đơn ngay."
+  },
+  {
+   "key": "47_net1",
+   "start": 395.44,
+   "end": 403.82,
+   "vi": "Cuối cùng, tab Cộng tác viên đã mời, mục Sơ đồ, cho bạn thấy các cộng tác viên cấp dưới và khách đang được chỉ định cho bạn."
+  },
+  {
+   "key": "48_end",
+   "start": 404.72,
+   "end": 413.1,
+   "vi": "Vậy là xong hướng dẫn tính năng Cộng tác viên. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
