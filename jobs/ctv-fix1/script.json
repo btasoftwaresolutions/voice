@@ -1,0 +1,35 @@
+{
+ "total": 23,
+ "lines": [
+  {
+   "key": "a1",
+   "start": 15.1,
+   "end": 15.95,
+   "vi": "Bỏ ngay!"
+  },
+  {
+   "key": "a2",
+   "start": 16.05,
+   "end": 17.9,
+   "vi": "Cách làm thủ công!"
+  },
+  {
+   "key": "b1",
+   "start": 18.1,
+   "end": 19.6,
+   "vi": "Cộng tác viên, Bi Ti Ây Xe-lơ!"
+  },
+  {
+   "key": "b2",
+   "start": 19.75,
+   "end": 20.9,
+   "vi": "Đơn tự ghi."
+  },
+  {
+   "key": "b3",
+   "start": 21.0,
+   "end": 22.4,
+   "vi": "Hoa hồng, tự tính!"
+  }
+ ]
+}
