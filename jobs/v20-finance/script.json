@@ -1,0 +1,65 @@
+{
+ "total": 146.8,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 11.13,
+   "vi": "Xin chào! Video này hướng dẫn quản lý tài chính trên Bi Ti Ây Seo lơ: sổ quỹ, báo cáo kinh doanh và báo cáo thuế."
+  },
+  {
+   "key": "01_p1",
+   "start": 12.03,
+   "end": 14.3,
+   "vi": "Phần một. Sổ quỹ."
+  },
+  {
+   "key": "02_a1",
+   "start": 15.2,
+   "end": 43.13,
+   "vi": "Vào Sổ quỹ. Mỗi quỹ là tiền mặt của từng chi nhánh, tài khoản ngân hàng hay cổng thanh toán, kèm số dư hiện tại. Lọc theo ngày, thu hay chi, tự động hay thủ công, để xem số dư đầu kỳ, tổng thu, tổng chi và số dư cuối kỳ. Phiếu tự động được tạo từ chốt ca, hoàn tiền, trả nhà cung cấp, chi hoa hồng cộng tác viên."
+  },
+  {
+   "key": "03_a2",
+   "start": 44.03,
+   "end": 61.88,
+   "vi": "Bấm Lập phiếu thu hoặc Lập phiếu chi cho khoản ngoài bán hàng: chọn quỹ, số tiền, đối tượng, hạng mục, ngày chứng từ, diễn giải và đính kèm chứng từ. Có thể chuyển tiền giữa các quỹ và xuất Excel."
+  },
+  {
+   "key": "04_p2",
+   "start": 62.78,
+   "end": 65.14,
+   "vi": "Phần hai. Báo cáo."
+  },
+  {
+   "key": "05_b1",
+   "start": 66.04,
+   "end": 86.41,
+   "vi": "Vào Báo cáo. Tab Tổng quan có doanh thu thuần, lãi gộp, tổng doanh thu, giá vốn, phí vận chuyển, số đơn, giá trị trung bình mỗi đơn, tỉ lệ khách quay lại và huỷ đơn, so với kỳ trước. Lọc theo thời gian, chi nhánh và kênh bán."
+  },
+  {
+   "key": "06_b2",
+   "start": 87.31,
+   "end": 105.24,
+   "vi": "Các tab khác đi sâu theo bán hàng, lãi lỗ, sản phẩm, khách hàng, vận hành, thuế và công nợ. Lãi lỗ cho thấy doanh thu, lợi nhuận gộp và lợi nhuận ròng theo thời gian. Bấm Xuất Excel để tải báo cáo."
+  },
+  {
+   "key": "07_p3",
+   "start": 106.14,
+   "end": 108.16,
+   "vi": "Phần ba. Thuế."
+  },
+  {
+   "key": "08_c1",
+   "start": 109.06,
+   "end": 131.25,
+   "vi": "Tab Thuế tính thuế giá trị gia tăng theo quý: thuế đầu ra theo mức thuế, đầu vào được khấu trừ, kỳ trước chuyển sang và số phải nộp. Thêm hoá đơn đầu vào bằng file XML, lấy từ phiếu nhập hoặc nhập tay. Đây là số ước tính để đối chiếu với kế toán."
+  },
+  {
+   "key": "09_end",
+   "start": 132.15,
+   "end": 143.9,
+   "vi": "Vậy là xong phần tài chính và báo cáo. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com, mục Hướng dẫn. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
