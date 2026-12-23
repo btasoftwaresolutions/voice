@@ -1,0 +1,131 @@
+{
+ "total": 69,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.1,
+   "end": 2.9,
+   "vi": "Khách mua xong là đi luôn, không quay lại?"
+  },
+  {
+   "key": "l01",
+   "start": 3.1,
+   "end": 5.4,
+   "vi": "Thẻ tích điểm giấy, khách làm mất hoài."
+  },
+  {
+   "key": "l02",
+   "start": 5.6,
+   "end": 7.9,
+   "vi": "Ghi sổ, cộng điểm bằng tay, nhầm liên tục."
+  },
+  {
+   "key": "l03",
+   "start": 8.1,
+   "end": 9.9,
+   "vi": "Khách hỏi còn bao nhiêu điểm, shop chịu."
+  },
+  {
+   "key": "l04",
+   "start": 10.1,
+   "end": 11.9,
+   "vi": "Khách ruột cũng như khách lạ."
+  },
+  {
+   "key": "l05",
+   "start": 12.1,
+   "end": 14.9,
+   "vi": "Mua online, mua tại quầy, điểm mỗi nơi một kiểu."
+  },
+  {
+   "key": "l06",
+   "start": 15.1,
+   "end": 15.95,
+   "vi": "Bỏ ngay!"
+  },
+  {
+   "key": "l07",
+   "start": 16.05,
+   "end": 17.9,
+   "vi": "Cách tích điểm thủ công!"
+  },
+  {
+   "key": "l08",
+   "start": 18.1,
+   "end": 20.9,
+   "vi": "Thành viên Bi Ti Ây Seo lơ: mua là tích điểm, tự lên hạng!"
+  },
+  {
+   "key": "l09",
+   "start": 21.1,
+   "end": 24.9,
+   "vi": "Khách đăng ký thành viên bằng số điện thoại, xác nhận mã O T P."
+  },
+  {
+   "key": "l10",
+   "start": 25.1,
+   "end": 28.9,
+   "vi": "Mua trên website, app hay tại quầy, điểm đều tự cộng."
+  },
+  {
+   "key": "l11",
+   "start": 29.1,
+   "end": 32.9,
+   "vi": "Tích theo số tiền, hoặc theo sản phẩm, điểm có hạn dùng."
+  },
+  {
+   "key": "l12",
+   "start": 33.1,
+   "end": 36.9,
+   "vi": "Thanh toán bằng điểm, trừ thẳng vào đơn."
+  },
+  {
+   "key": "l13",
+   "start": 37.1,
+   "end": 40.9,
+   "vi": "Đổi quà bằng điểm, giới hạn suất, theo hạng."
+  },
+  {
+   "key": "l14",
+   "start": 41.1,
+   "end": 44.9,
+   "vi": "Chi tiêu càng nhiều, hạng càng cao, nhân điểm càng lớn."
+  },
+  {
+   "key": "l15",
+   "start": 45.1,
+   "end": 48.9,
+   "vi": "Khách luôn biết còn bao nhiêu để lên hạng."
+  },
+  {
+   "key": "l16",
+   "start": 49.1,
+   "end": 52.9,
+   "vi": "Thẻ trả trước: nạp một triệu, nhận một triệu một trăm hai mươi nghìn."
+  },
+  {
+   "key": "l17",
+   "start": 53.1,
+   "end": 56.9,
+   "vi": "Tại quầy, khách đưa mã thành viên, trừ điểm, trừ thẻ trong một giây."
+  },
+  {
+   "key": "l18",
+   "start": 57.1,
+   "end": 60.9,
+   "vi": "Khách tự xem điểm, hạng, số dư ngay trên website."
+  },
+  {
+   "key": "l19",
+   "start": 61.1,
+   "end": 63.9,
+   "vi": "Giữ chân khách, mua lại nhiều hơn!"
+  },
+  {
+   "key": "l20",
+   "start": 64.1,
+   "end": 67.9,
+   "vi": "Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com."
+  }
+ ]
+}
