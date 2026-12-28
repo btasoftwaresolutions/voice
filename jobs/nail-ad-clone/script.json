@@ -1,0 +1,136 @@
+{
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.1,
+   "end": 5.02,
+   "vi": "Bạn làm chủ tiệm nail và vẫn đang quản lý thủ công?"
+  },
+  {
+   "key": "l01",
+   "start": 5.22,
+   "end": 9.42,
+   "vi": "Khách đặt lịch ghi vào sổ tay rồi quên mất."
+  },
+  {
+   "key": "l02",
+   "start": 9.62,
+   "end": 13.46,
+   "vi": "Khách vãng lai đông, không biết ai tới lượt."
+  },
+  {
+   "key": "l03",
+   "start": 13.66,
+   "end": 17.5,
+   "vi": "Xếp tua không công bằng làm mất lòng thợ."
+  },
+  {
+   "key": "l04",
+   "start": 17.7,
+   "end": 21.9,
+   "vi": "Khách đặt rồi không tới, mất chỗ của người khác."
+  },
+  {
+   "key": "l05",
+   "start": 22.1,
+   "end": 25.94,
+   "vi": "Cuối ngày ngồi chia tip, tính lương từng thợ."
+  },
+  {
+   "key": "l06",
+   "start": 26.14,
+   "end": 30.7,
+   "vi": "Bạn đang làm chủ hay làm công cho chính mình vậy?"
+  },
+  {
+   "key": "l07",
+   "start": 30.9,
+   "end": 34.74,
+   "vi": "Nếu tiệm nail của bạn có trợ lý riêng!"
+  },
+  {
+   "key": "l08",
+   "start": 34.94,
+   "end": 39.5,
+   "vi": "Bi Ti Ây Seo lơ: phần mềm quản lý tiệm nail."
+  },
+  {
+   "key": "l09",
+   "start": 39.7,
+   "end": 44.62,
+   "vi": "Có website đặt lịch riêng, khách tự chọn dịch vụ, thợ, giờ."
+  },
+  {
+   "key": "l10",
+   "start": 44.82,
+   "end": 50.1,
+   "vi": "Đặt cọc online giữ chỗ, email tự nhắc lịch, bớt khách bỏ hẹn."
+  },
+  {
+   "key": "l11",
+   "start": 50.3,
+   "end": 54.86,
+   "vi": "Lịch hẹn chia theo từng thợ, kéo thả là đổi giờ."
+  },
+  {
+   "key": "l12",
+   "start": 55.06,
+   "end": 60.7,
+   "vi": "Khách vãng lai tự lấy số ở cửa, quét QR xem còn mấy người."
+  },
+  {
+   "key": "l13",
+   "start": 60.9,
+   "end": 65.82,
+   "vi": "Chia tua tự động: vào ca trước, ít lượt thì được trước."
+  },
+  {
+   "key": "l14",
+   "start": 66.02,
+   "end": 70.22,
+   "vi": "Thợ có app riêng, được xếp khách là biết ngay."
+  },
+  {
+   "key": "l15",
+   "start": 70.42,
+   "end": 75.34,
+   "vi": "Khách tự chọn tip trên màn hình, tip chia đúng từng thợ."
+  },
+  {
+   "key": "l16",
+   "start": 75.54,
+   "end": 79.38,
+   "vi": "Hoa hồng, lương giờ, tip: bảng lương tự tính."
+  },
+  {
+   "key": "l17",
+   "start": 79.58,
+   "end": 84.5,
+   "vi": "Gói nhiều buổi, mã giảm giá, tích điểm: khách quay lại tiệm."
+  },
+  {
+   "key": "l18",
+   "start": 84.7,
+   "end": 89.26,
+   "vi": "Thợ dùng tiếng Việt, khách xem tiếng Anh, một hệ thống."
+  },
+  {
+   "key": "l19",
+   "start": 89.46,
+   "end": 94.38,
+   "vi": "Doanh thu, khách, lịch hẹn mỗi ngày, xem ngay trên điện thoại."
+  },
+  {
+   "key": "l20",
+   "start": 94.58,
+   "end": 97.7,
+   "vi": "Tiệm đông khách, chủ vẫn nhẹ đầu."
+  },
+  {
+   "key": "l21",
+   "start": 97.9,
+   "end": 102.82,
+   "vi": "Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com."
+  }
+ ]
+}
