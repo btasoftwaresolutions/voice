@@ -1,0 +1,65 @@
+{
+ "total": 111.1,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 9.65,
+   "vi": "Xin chào! Video này hướng dẫn chủ tiệm mở tiệm dịch vụ trên Bi Ti Ây Seo lơ, chỉ trong vài phút."
+  },
+  {
+   "key": "01_a1",
+   "start": 10.55,
+   "end": 18.57,
+   "vi": "Mở trang quản trị Bi Ti Ây Seo lơ. Bấm Mở cửa hàng, rồi chọn Nhận đặt lịch dịch vụ."
+  },
+  {
+   "key": "02_a2",
+   "start": 19.47,
+   "end": 28.35,
+   "vi": "Nhập email và mật khẩu. Mật khẩu có ít nhất tám ký tự, gồm cả chữ và số. Bấm Gửi mã xác thực."
+  },
+  {
+   "key": "03_a3",
+   "start": 29.25,
+   "end": 35.44,
+   "vi": "Mở hộp thư, lấy mã sáu số vừa nhận, nhập vào rồi bấm Xác nhận."
+  },
+  {
+   "key": "04_a4",
+   "start": 36.34,
+   "end": 45.32,
+   "vi": "Đặt tên tiệm. Địa chỉ website tự tạo theo tên, bạn sửa lại được. Ngành dịch vụ chọn Tiệm nail."
+  },
+  {
+   "key": "05_a5",
+   "start": 46.22,
+   "end": 59.97,
+   "vi": "Cài đặt nâng cao đã chọn sẵn quốc gia, tiền tệ, múi giờ và ngôn ngữ. Lưu ý, loại cửa hàng chọn lúc đăng ký không tự đổi được về sau. Bấm Mở cửa hàng."
+  },
+  {
+   "key": "06_a6",
+   "start": 60.87,
+   "end": 72.02,
+   "vi": "Tiệm đã sẵn sàng, được dùng thử miễn phí mười bốn ngày, có sẵn mười dịch vụ mẫu và giờ mở cửa. Bấm Vào trang tổng quan."
+  },
+  {
+   "key": "07_a7",
+   "start": 72.92,
+   "end": 82.59,
+   "vi": "Khung Bắt đầu nhận khách nhắc ba việc cần làm trước: thêm thợ, xem lại giá dịch vụ, và đặt giờ mở cửa."
+  },
+  {
+   "key": "08_a8",
+   "start": 83.49,
+   "end": 94.29,
+   "vi": "Ở menu Dịch vụ, mười dịch vụ mẫu đã có giá theo từng cấp thợ. Bạn sửa giá hoặc thêm dịch vụ mới cho đúng tiệm mình."
+  },
+  {
+   "key": "09_end",
+   "start": 95.19,
+   "end": 108.17,
+   "vi": "Vậy là tiệm của bạn đã mở xong. Video tiếp theo hướng dẫn thêm thợ. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
