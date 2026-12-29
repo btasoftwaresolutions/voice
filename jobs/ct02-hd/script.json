@@ -1,0 +1,65 @@
+{
+ "total": 125.2,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 10.17,
+   "vi": "Xin chào! Video này giới thiệu trang Tổng quan và menu quản trị của tiệm dịch vụ trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 11.07,
+   "end": 21.7,
+   "vi": "Đăng nhập xong, bạn vào trang Tổng quan. Góc phải có ba nút làm nhanh: Thu tiền, Thêm khách chờ và Thêm lịch hẹn."
+  },
+  {
+   "key": "02_a2",
+   "start": 22.6,
+   "end": 34.61,
+   "vi": "Bốn ô số liệu cho biết tiền đã thu hôm nay, số lịch hẹn, số khách đang chờ và số khách không đến. Bấm vào ô để mở trang chi tiết."
+  },
+  {
+   "key": "03_a3",
+   "start": 35.51,
+   "end": 50.66,
+   "vi": "Khung Cần làm ngay gom các việc đang chờ, như lịch chưa xếp thợ, phiếu làm xong chờ thu tiền, khách chờ xếp thợ. Bên cạnh là công suất của từng thợ trong ca hôm nay."
+  },
+  {
+   "key": "04_a4",
+   "start": 51.56,
+   "end": 60.45,
+   "vi": "Kéo xuống để xem các lịch hẹn sắp tới, và doanh thu mười bốn ngày so với mười bốn ngày trước."
+  },
+  {
+   "key": "05_a5",
+   "start": 61.35,
+   "end": 73.97,
+   "vi": "Menu bên trái chia theo nhóm. Nhóm Tại tiệm gồm Lịch hẹn, Điều phối, Lịch cần xử lý, Phiếu dịch vụ, Tin nhắn, Ca làm việc và Khuyến mãi."
+  },
+  {
+   "key": "06_a6",
+   "start": 74.87,
+   "end": 86.63,
+   "vi": "Kéo menu xuống để thấy các nhóm Nhân sự và Khách hàng, tiếp theo là Tài chính, Kênh bán và Marketing. Cài đặt nằm ở cuối menu."
+  },
+  {
+   "key": "07_a7",
+   "start": 87.53,
+   "end": 96.94,
+   "vi": "Không nhớ trang nằm ở đâu, bạn gõ tên vào ô Tìm trong menu, ví dụ chữ lương, rồi chọn trang cần mở."
+  },
+  {
+   "key": "08_a8",
+   "start": 97.84,
+   "end": 109.33,
+   "vi": "Thanh trên cùng có nút đổi ngôn ngữ và chuông thông báo. Nút dấu hỏi cạnh tiêu đề mở bài hướng dẫn của đúng trang đang xem."
+  },
+  {
+   "key": "09_end",
+   "start": 110.23,
+   "end": 122.25,
+   "vi": "Vậy là bạn đã nắm được trang Tổng quan và menu của tiệm. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
