@@ -1,0 +1,6 @@
+import { q1 } from './test/rt.mjs';
+const CN = { 'Emily Carter': 'Thanh Hằng', 'Sophia Ngo': 'Ngô Bảo Anh', 'Olivia Brown': 'Trần Minh Thư', 'Grace Kim': 'Kim Ngân', 'Chloe Evans': 'Lê Diễm My', 'Ava Miller': 'Phạm Thu Trang', 'Isabella Tran': 'Trần Ngọc Hân', 'Mia Davis': 'Đỗ Mai Anh', 'Harper Lee': 'Lý Hải Yến', 'Ella Hall': 'Hà Phương Thảo', 'Rachel Adams': 'Võ Thị Lan', 'Jenny Hoang': 'Hoàng Kim Oanh', 'Kim Do': 'Đỗ Khánh Linh', 'Tracy Vo': 'Võ Thu Hà', 'Anna Bui': 'Bùi Ngọc Ánh', 'Bạn Hana': 'Bạn chị Hà', 'Nhóm Hana': 'Nhóm chị Hà', 'David Ho': 'Hồ Đức Duy', 'Lucy Dang': 'Đặng Thu Lụa', 'Lotus Nails': 'Lan Anh' };
+const cols = await q1("SELECT table_name t, column_name c FROM information_schema.columns WHERE table_schema='public' AND data_type IN ('text','character varying') AND column_name ~ 'name' AND table_name <> 'stores'");
+let n = 0; for (const { t, c } of cols) { for (const [a, b] of Object.entries(CN)) { try { const r = await q1(`UPDATE ${t} SET ${c}=$1 WHERE ${c}=$2 RETURNING 1`, [b, a]); n += r.length; if (r.length) console.log(t, c, a); } catch (e) { } } }
+await q1(`UPDATE branches SET hours = (SELECT jsonb_agg(jsonb_build_object('open', true, 'from', '08:30', 'to', '20:30')) FROM generate_series(1, 7))`);
+console.log('renamed', n, (await q1('SELECT name FROM stores'))); process.exit(0);
