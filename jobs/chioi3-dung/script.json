@@ -1,0 +1,29 @@
+{
+ "total": 48.85,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 13.71,
+   "vi": "Chị ơi! Em nhận được hoa hồng rồi chị ơi! Em rủ thêm bạn vô bán chung, có hoa hồng gì thêm không chị?"
+  },
+  {
+   "key": "l01",
+   "start": 14.71,
+   "end": 28.12,
+   "vi": "Chị ơi! Em nhận được hoa hồng rồi chị ơi! Em rủ thêm bạn vô bán chung, có hoa hồng gì thêm không chị?"
+  },
+  {
+   "key": "l02",
+   "start": 29.12,
+   "end": 37.98,
+   "vi": "Em rủ thêm bạn vô bán chung, có hoa hồng gì thêm không chị?"
+  },
+  {
+   "key": "l03",
+   "start": 38.98,
+   "end": 47.85,
+   "vi": "Em rủ thêm bạn vô bán chung có hoa hồng gì thêm không chị?"
+  }
+ ]
+}

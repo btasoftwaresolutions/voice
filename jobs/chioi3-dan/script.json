@@ -1,0 +1,23 @@
+{
+ "total": 36.71,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 11.44,
+   "vi": "Có luôn em! Giới thiệu thêm bạn, em làm trưởng nhóm, chị có hoa hồng cho quản lý nhé."
+  },
+  {
+   "key": "l01",
+   "start": 12.44,
+   "end": 23.57,
+   "vi": "Có luôn em! Giới thiệu thêm bạn, em làm trưởng nhóm, chị có hoa hồng cho quản lý nhé."
+  },
+  {
+   "key": "l02",
+   "start": 24.57,
+   "end": 35.71,
+   "vi": "Có luôn em! Giới thiệu thêm bạn, em làm trưởng nhóm, chị có hoa hồng cho quản lý nhé!"
+  }
+ ]
+}
