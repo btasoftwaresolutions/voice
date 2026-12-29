@@ -1,0 +1,41 @@
+{
+ "total": 40.47,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 6.55,
+   "vi": "Chị ơi, cho em xin hình với bảng giá!"
+  },
+  {
+   "key": "l01",
+   "start": 7.55,
+   "end": 12.97,
+   "vi": "Chị ơi, món này còn hàng không?"
+  },
+  {
+   "key": "l02",
+   "start": 13.97,
+   "end": 18.55,
+   "vi": "Chị ơi, em có đơn!"
+  },
+  {
+   "key": "l03",
+   "start": 19.55,
+   "end": 25.8,
+   "vi": "Chị ơi, sao tháng này em có nhiêu đây?"
+  },
+  {
+   "key": "l04",
+   "start": 26.8,
+   "end": 30.13,
+   "vi": "Chị ơi!"
+  },
+  {
+   "key": "l05",
+   "start": 31.13,
+   "end": 39.47,
+   "vi": "Chị ơi, em nhận hoa hồng rồi! Em rủ thêm bạn vô bán nha!"
+  }
+ ]
+}

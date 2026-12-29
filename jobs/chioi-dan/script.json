@@ -1,0 +1,59 @@
+{
+ "total": 131.8,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 13.63,
+   "vi": "Câu này, hôm nay shop nghe mấy lần rồi? Ba mươi cộng tác viên, là ba mươi lần gửi. Mai đổi giá? Gửi lại từ đầu!"
+  },
+  {
+   "key": "l01",
+   "start": 14.63,
+   "end": 20.88,
+   "vi": "Khách đang chờ, mà shop chưa kịp trả lời!"
+  },
+  {
+   "key": "l02",
+   "start": 21.88,
+   "end": 40.22,
+   "vi": "Lại chép tên, chép số, chép địa chỉ. Sót một tin, mất một đơn! Áo mười phần trăm, túi mười lăm, son hai mươi. Từng đơn, từng món, bấm máy tính! Khách trả hàng? Lật sổ, trừ lại!"
+  },
+  {
+   "key": "l03",
+   "start": 41.22,
+   "end": 52.05,
+   "vi": "Thôi rồi, dò lại từ đầu! Bán thì cộng tác viên bán. Còn shop, thành thư ký cho cả đội!"
+  },
+  {
+   "key": "l04",
+   "start": 53.05,
+   "end": 70.13,
+   "vi": "Khoan! Shop cần người bán, chứ đâu cần thêm việc! Đưa hết lên Bi Ti Ây Seo lơ! Hình, giá, còn hay hết, nằm sẵn trên Website. Đổi giá một lần, cả đội thấy liền!"
+  },
+  {
+   "key": "l05",
+   "start": 71.13,
+   "end": 86.97,
+   "vi": "Thấy món nào hay, cộng tác viên bấm chia sẻ. Link tự gắn mã của họ! Khách bấm link, tự đặt. Bùm! Đơn vô thẳng shop, ghi sẵn tên cộng tác viên!"
+  },
+  {
+   "key": "l06",
+   "start": 87.97,
+   "end": 106.72,
+   "vi": "Khách chỉ quen nhắn tin? Cộng tác viên tự lên đơn. Shop khỏi chép! Áo mười, túi mười lăm, son hai mươi? Cài một lần. Đơn vô, máy tính từng món! Giao xong, tự duyệt. Trả hàng, tự trừ!"
+  },
+  {
+   "key": "l07",
+   "start": 107.72,
+   "end": 126.05,
+   "vi": "Cộng tác viên mở điện thoại là thấy tiền của mình. Khỏi hỏi, khỏi cãi! Trưởng nhóm có thưởng riêng, theo doanh số cả đội! Cuối tháng, tới ngày là tự chốt. Xuất một file, chuyển khoản. Xong!"
+  },
+  {
+   "key": "l08",
+   "start": 127.05,
+   "end": 130.8,
+   "vi": "Gì nữa đây?!"
+  }
+ ]
+}
