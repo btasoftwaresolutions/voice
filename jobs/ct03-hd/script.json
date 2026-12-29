@@ -1,0 +1,71 @@
+{
+ "total": 137.1,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 9.56,
+   "vi": "Xin chào! Video này hướng dẫn cài thông tin tiệm, chi nhánh và giờ mở cửa trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 10.46,
+   "end": 18.04,
+   "vi": "Vào menu Cài đặt. Hai mục cần làm đầu tiên là Thông tin cửa hàng và Chi nhánh."
+  },
+  {
+   "key": "02_a2",
+   "start": 18.94,
+   "end": 30.7,
+   "vi": "Ở Thông tin cửa hàng, tải logo, kiểm tra tên tiệm và viết vài câu giới thiệu để hiện trên website. Bên phải là địa chỉ trụ sở."
+  },
+  {
+   "key": "03_a3",
+   "start": 31.6,
+   "end": 44.31,
+   "vi": "Kéo xuống, nhập mã số thuế, số điện thoại và email liên hệ. Ở Khu vực cửa hàng, kiểm tra quốc gia, tiền tệ và chọn đúng múi giờ của tiệm."
+  },
+  {
+   "key": "04_a4",
+   "start": 45.21,
+   "end": 54.1,
+   "vi": "Tiền tệ chỉ đổi được khi tiệm chưa có phiếu hay đơn nào. Chọn định dạng ngày giờ rồi bấm Lưu."
+  },
+  {
+   "key": "05_a5",
+   "start": 55.0,
+   "end": 68.06,
+   "vi": "Vào Cài đặt, Chi nhánh. Tiệm mới có sẵn một chi nhánh chính. Tiệm có nhiều địa điểm thì bấm Thêm chi nhánh. Ở đây ta bấm Sửa chi nhánh chính."
+  },
+  {
+   "key": "06_a6",
+   "start": 68.96,
+   "end": 84.11,
+   "vi": "Đặt tên, số điện thoại và người quản lý chi nhánh. Trạng thái Tạm đóng sẽ ngưng bán và ngưng nhận đặt lịch. Công tắc Nhận đơn online cho khách đặt lịch trên website."
+  },
+  {
+   "key": "07_a7",
+   "start": 85.01,
+   "end": 97.55,
+   "vi": "Nhập địa chỉ chi nhánh để hiện trên website và hoá đơn. Múi giờ chi nhánh quyết định giờ mở cửa, ca làm và giờ trống để khách đặt lịch."
+  },
+  {
+   "key": "08_a8",
+   "start": 98.45,
+   "end": 112.38,
+   "vi": "Ở Giờ mở cửa, đặt giờ cho thứ Hai rồi bấm Áp dụng giờ thứ Hai cho tất cả. Tắt ngày tiệm nghỉ, ví dụ Chủ nhật. Khách chỉ đặt được lịch trong giờ mở cửa."
+  },
+  {
+   "key": "09_a9",
+   "start": 113.28,
+   "end": 121.3,
+   "vi": "Bấm Lưu chi nhánh. Danh sách hiện địa chỉ, trạng thái và múi giờ mới của chi nhánh."
+  },
+  {
+   "key": "10_end",
+   "start": 122.2,
+   "end": 134.21,
+   "vi": "Vậy là tiệm đã có đủ thông tin, chi nhánh và giờ mở cửa. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
