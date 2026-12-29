@@ -1,0 +1,47 @@
+{
+ "total": 110.5,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 11.04,
+   "vi": "Xin chào! Video này hướng dẫn cài đặt cọc khi khách đặt lịch online và chính sách huỷ lịch trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 11.94,
+   "end": 29.43,
+   "vi": "Vào Cài đặt, Đặt cọc, bật Yêu cầu đặt cọc. Cọc áp dụng cho lịch khách đặt online và link gửi khách. Nếu tiệm chưa bật chuyển khoản hay PayPal, máy sẽ nhắc vào Cài đặt, Thanh toán để bật trước."
+  },
+  {
+   "key": "02_a2",
+   "start": 30.33,
+   "end": 47.05,
+   "vi": "Chọn cách tính theo phần trăm giá dịch vụ hoặc số tiền cố định, và nhập mức cọc. Ô Giữ chỗ chờ trả cọc là số phút giữ giờ cho khách. Quá hạn chưa trả thì giờ đó mở lại cho khách khác."
+  },
+  {
+   "key": "03_a3",
+   "start": 47.95,
+   "end": 65.88,
+   "vi": "Ô Khách được huỷ, đổi giờ trước là số giờ trước giờ hẹn. Huỷ trước hạn này được hoàn cọc, huỷ muộn hoặc không đến thì tiệm giữ cọc. Khung Khách nhìn thấy cho xem đúng câu khách sẽ đọc khi đặt lịch."
+  },
+  {
+   "key": "04_a4",
+   "start": 66.78,
+   "end": 76.97,
+   "vi": "Bật Miễn cọc khách quen và chọn phân nhóm khách, ví dụ khách thân thiết, để nhóm này đặt lịch không cần cọc."
+  },
+  {
+   "key": "05_a5",
+   "start": 77.87,
+   "end": 94.84,
+   "vi": "Ở Cài đặt, Thanh toán, bật chuyển khoản hoặc PayPal để khách trả cọc online. Cọc trả qua PayPal được hoàn tự động. Cọc chuyển khoản thì tiệm chuyển lại cho khách rồi ghi nhận trên phiếu."
+  },
+  {
+   "key": "06_end",
+   "start": 95.74,
+   "end": 107.59,
+   "vi": "Vậy là bạn đã cài xong đặt cọc và chính sách huỷ lịch. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
