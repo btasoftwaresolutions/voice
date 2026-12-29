@@ -1,0 +1,47 @@
+{
+ "total": 102.1,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 8.34,
+   "vi": "Xin chào! Video này hướng dẫn bật website đặt lịch cho tiệm trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 9.24,
+   "end": 28.48,
+   "vi": "Vào Cài đặt, Đặt lịch. Bật Nhận đặt lịch online, bên dưới là đường dẫn trang đặt lịch của tiệm. Cho chọn Thợ bất kỳ để hệ thống tự chọn thợ còn trống. Tắt Tự xác nhận lịch thì mỗi lịch phải chờ tiệm bấm Xác nhận."
+  },
+  {
+   "key": "02_a2",
+   "start": 29.38,
+   "end": 48.09,
+   "vi": "Đặt trước ít nhất bao nhiêu phút, tối đa bao nhiêu ngày, và khoảng cách giữa các giờ. Đặt cho tối đa mấy người để khách đặt cho cả nhóm. Báo trễ giờ hẹn sau số phút này thì lịch đổi màu để lễ tân gọi khách."
+  },
+  {
+   "key": "03_a3",
+   "start": 48.99,
+   "end": 61.27,
+   "vi": "Ngày lễ hay ngày tiệm nghỉ, bấm Thêm ngày, chọn nghỉ cả ngày, hoặc mở cửa giờ khác. Giờ mở cửa thường ngày lấy từ cài đặt chi nhánh."
+  },
+  {
+   "key": "04_a4",
+   "start": 62.17,
+   "end": 69.06,
+   "vi": "Vào Kênh bán, Cửa hàng online, bấm Xem website để mở website của tiệm."
+  },
+  {
+   "key": "05_a5",
+   "start": 69.96,
+   "end": 87.19,
+   "vi": "Trang Đặt lịch hiện dịch vụ theo nhóm, khách chọn số người, chọn dịch vụ, chọn thợ và giờ còn trống, rồi bấm Đặt lịch. Gửi đường dẫn trang này lên Facebook, Zalo hay Google để khách tự đặt."
+  },
+  {
+   "key": "06_end",
+   "start": 88.09,
+   "end": 99.15,
+   "vi": "Vậy là website đặt lịch của tiệm đã sẵn sàng. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
