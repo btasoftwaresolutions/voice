@@ -1,0 +1,65 @@
+{
+ "total": 131.7,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 10.69,
+   "vi": "Xin chào! Video này hướng dẫn kích hoạt máy POS, màn hình khách và máy lấy số cho tiệm trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 11.59,
+   "end": 22.39,
+   "vi": "Vào Cài đặt, Thiết bị và máy in. Danh sách cho biết từng máy, loại máy, chi nhánh và trạng thái. Bấm Thêm thiết bị."
+  },
+  {
+   "key": "02_a2",
+   "start": 23.29,
+   "end": 34.09,
+   "vi": "Máy hiện mã kích hoạt sáu số của chi nhánh, có hiệu lực năm phút. Bấm Sao chép để gửi Zalo nếu người ở quầy cần mã."
+  },
+  {
+   "key": "03_a3",
+   "start": 34.99,
+   "end": 47.53,
+   "vi": "Trên máy quầy, mở pos chấm Bi Ti Ây Seo lơ chấm com, hoặc mở app Bi Ti Ây Seo lơ và chọn Kích hoạt thiết bị. Nhập mã rồi bấm Kích hoạt."
+  },
+  {
+   "key": "04_a4",
+   "start": 48.43,
+   "end": 59.75,
+   "vi": "Chọn máy này dùng làm gì: Máy POS bán hàng, Màn hình khách, hoặc Máy lấy số đặt ở cửa tiệm. Đặt tên máy rồi bấm Tiếp tục."
+  },
+  {
+   "key": "05_a5",
+   "start": 60.65,
+   "end": 74.5,
+   "vi": "Với máy POS, chọn két riêng nếu máy có ngăn kéo tiền riêng, hoặc két chung với máy POS khác. Bấm Xong là máy sẵn sàng để nhân viên đăng nhập bằng PIN."
+  },
+  {
+   "key": "06_a6",
+   "start": 75.4,
+   "end": 90.02,
+   "vi": "Màn hình khách kích hoạt bằng một mã mới, chọn Màn hình khách và ghép với máy POS ở cùng quầy. Màn hình này quay về phía khách để hiện phiếu, mã QR và mức tip."
+  },
+  {
+   "key": "07_a7",
+   "start": 90.92,
+   "end": 105.63,
+   "vi": "Máy tính bảng ở cửa chọn Máy lấy số. Khách vãng lai tự chọn dịch vụ, nhập tên và lấy số. Muốn thoát chế độ này, chạm góc màn hình mười lần rồi nhập PIN quản lý."
+  },
+  {
+   "key": "08_a8",
+   "start": 106.53,
+   "end": 116.64,
+   "vi": "Các máy mới hiện trong danh sách. Khi mất máy hoặc thay máy, bấm Thu hồi để máy đó không vào được tiệm nữa."
+  },
+  {
+   "key": "09_end",
+   "start": 117.54,
+   "end": 128.77,
+   "vi": "Vậy là bạn đã kích hoạt xong thiết bị cho tiệm. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
