@@ -1,0 +1,47 @@
+{
+ "total": 98.9,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 10.26,
+   "vi": "Xin chào! Video này hướng dẫn cài quy tắc chia tua cho thợ và bật màn hình lấy số trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 11.16,
+   "end": 28.04,
+   "vi": "Vào Cài đặt, Tua và khách vãng lai. Ô Ai được xếp trước có ba cách: ít lượt nhất rồi tới người vào ca sớm nhất, xoay vòng theo thứ tự vào ca, hoặc thợ có doanh thu thấp nhất trong ngày."
+  },
+  {
+   "key": "02_a2",
+   "start": 28.94,
+   "end": 43.31,
+   "vi": "Ô Tính đủ một lượt từ đặt mức tiền của phiếu. Phiếu dưới mức này chỉ tính nửa lượt, ví dụ khách chỉ sửa một móng. Để trống thì khách nào cũng tính một lượt."
+  },
+  {
+   "key": "03_a3",
+   "start": 44.21,
+   "end": 56.05,
+   "vi": "Bật Khách chọn thợ có tính lượt nếu khách chỉ định thợ cũng làm thợ đó mất lượt. Tắt thì thợ được khách chọn không bị mất lượt."
+  },
+  {
+   "key": "04_a4",
+   "start": 56.95,
+   "end": 71.23,
+   "vi": "Bật màn hình lấy số để khách vãng lai tự lấy số bằng mã QR hoặc máy tính bảng ở quầy. Bấm Lưu. Cách kích hoạt máy lấy số có trong video kích hoạt thiết bị."
+  },
+  {
+   "key": "05_a5",
+   "start": 72.13,
+   "end": 84.15,
+   "vi": "Ở màn Điều phối, cột Thứ tự tua cho biết thợ nào tới lượt kế tiếp theo quy tắc vừa chọn. Thợ chưa vào ca nằm cuối, có nút Vào ca."
+  },
+  {
+   "key": "06_end",
+   "start": 85.05,
+   "end": 96.02,
+   "vi": "Vậy là bạn đã cài xong quy tắc tua cho tiệm. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
