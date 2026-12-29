@@ -1,0 +1,167 @@
+{
+ "total": 183.4,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 5.21,
+   "vi": "Mười một giờ đêm, chủ shop vẫn ngồi cộng sổ?!"
+  },
+  {
+   "key": "l01",
+   "start": 6.11,
+   "end": 12.68,
+   "vi": "Khách nhắn Facebook, nhắn Zalo, trả lời không kịp. Khách đi mất!"
+  },
+  {
+   "key": "l02",
+   "start": 13.58,
+   "end": 18.32,
+   "vi": "Shopee vừa báo có đơn, mở kho ra: hết hàng!"
+  },
+  {
+   "key": "l03",
+   "start": 19.22,
+   "end": 23.61,
+   "vi": "Khách sỉ hỏi giá, lại gõ tay từng dòng!"
+  },
+  {
+   "key": "l04",
+   "start": 24.51,
+   "end": 29.6,
+   "vi": "Đơn bị sửa, tiền bị thiếu. Hỏi ai cũng lắc đầu!"
+  },
+  {
+   "key": "l05",
+   "start": 30.5,
+   "end": 35.5,
+   "vi": "Bán thì nhiều, cuối tháng lời bao nhiêu? Chịu!"
+  },
+  {
+   "key": "l06",
+   "start": 36.4,
+   "end": 40.53,
+   "vi": "Thôi, đủ rồi! Để Bi Ti Ây Seo lơ lo!"
+  },
+  {
+   "key": "l07",
+   "start": 41.43,
+   "end": 48.43,
+   "vi": "Cần Website? Bùm! Hơn một trăm bảy mươi giao diện, ngành nào cũng có!"
+  },
+  {
+   "key": "l08",
+   "start": 49.33,
+   "end": 54.67,
+   "vi": "Khách quét Q R, tiền về, đơn tự báo đã thanh toán."
+  },
+  {
+   "key": "l09",
+   "start": 55.57,
+   "end": 63.1,
+   "vi": "Giao Hàng Nhanh, Giao Hàng Tiết Kiệm, Viettel Post, Vi En Pốt: nối sẵn hết!"
+  },
+  {
+   "key": "l10",
+   "start": 64.0,
+   "end": 70.56,
+   "vi": "Khách nhắn Website, Facebook, Instagram, Zalo? Về chung một chỗ!"
+  },
+  {
+   "key": "l11",
+   "start": 71.46,
+   "end": 76.46,
+   "vi": "Đăng bài, trả lời bình luận, làm luôn tại đây."
+  },
+  {
+   "key": "l12",
+   "start": 77.36,
+   "end": 82.01,
+   "vi": "Đang livestream? Khách gõ mã, đơn tự chốt!"
+  },
+  {
+   "key": "l13",
+   "start": 82.91,
+   "end": 90.0,
+   "vi": "Shopee, TikTok Shop, Lazada: sản phẩm, đơn hàng, tồn kho, gom một nơi!"
+  },
+  {
+   "key": "l14",
+   "start": 90.9,
+   "end": 98.07,
+   "vi": "Vừa bán lẻ, vừa bán sỉ? Mua nhiều giá khác, nhóm khách nào giá nhóm đó!"
+  },
+  {
+   "key": "l15",
+   "start": 98.97,
+   "end": 104.84,
+   "vi": "Sợ lộ giá? Ẩn luôn! Khách xin báo giá ngay trên Website."
+  },
+  {
+   "key": "l16",
+   "start": 105.74,
+   "end": 110.31,
+   "vi": "Gửi báo giá, khách xem, bấm đồng ý. Chốt!"
+  },
+  {
+   "key": "l17",
+   "start": 111.21,
+   "end": 118.73,
+   "vi": "Muốn kéo khách? Mã giảm giá, mua hai tặng một, đồng giá, flash sale, có đủ!"
+  },
+  {
+   "key": "l18",
+   "start": 119.63,
+   "end": 126.37,
+   "vi": "Khách mua là tích điểm, lên hạng, đổi quà, có luôn thẻ thành viên."
+  },
+  {
+   "key": "l19",
+   "start": 127.27,
+   "end": 131.75,
+   "vi": "Tới sinh nhật khách, lời chúc tự gửi đi."
+  },
+  {
+   "key": "l20",
+   "start": 132.65,
+   "end": 140.78,
+   "vi": "Thiếu người bán? Mở đội cộng tác viên! Hoa hồng tự tính, trưởng nhóm cũng có phần."
+  },
+  {
+   "key": "l21",
+   "start": 141.68,
+   "end": 148.24,
+   "vi": "Hàng nằm kệ nào, còn mấy cái, nợ nhà cung cấp bao nhiêu? Rõ hết!"
+  },
+  {
+   "key": "l22",
+   "start": 149.14,
+   "end": 154.75,
+   "vi": "Tiền vào, tiền ra, lời hay lỗ, mở điện thoại là thấy."
+  },
+  {
+   "key": "l23",
+   "start": 155.65,
+   "end": 160.83,
+   "vi": "Nhân viên nào làm gì, hệ thống ghi lại. Hết cãi!"
+  },
+  {
+   "key": "l24",
+   "start": 161.73,
+   "end": 168.2,
+   "vi": "Chưa có máy bán hàng? Điện thoại của bạn chính là máy bán hàng!"
+  },
+  {
+   "key": "l25",
+   "start": 169.1,
+   "end": 174.54,
+   "vi": "Bán khắp nơi, mà mười một giờ đêm, bạn đã ngủ ngon."
+  },
+  {
+   "key": "l26",
+   "start": 175.44,
+   "end": 180.53,
+   "vi": "Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com!"
+  }
+ ]
+}
