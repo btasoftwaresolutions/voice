@@ -1,0 +1,53 @@
+{
+ "total": 135.0,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 9.56,
+   "vi": "Xin chào! Video này hướng dẫn cài cách trả lương, hoa hồng và tip cho thợ trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 10.46,
+   "end": 28.57,
+   "vi": "Mở hồ sơ thợ, chọn tab Cách trả lương. Có thể trả theo hoa hồng, theo giờ, lương giờ cộng hoa hồng, hoặc lương cứng. Ví dụ thợ này hưởng sáu mươi phần trăm dịch vụ và mười phần trăm sản phẩm bán kèm."
+  },
+  {
+   "key": "02_a2",
+   "start": 29.47,
+   "end": 44.27,
+   "vi": "Đổi mức rồi bấm Lưu. Mức mới tính từ các phiếu thu sau đó, phiếu đã thu giữ nguyên. Mức hoa hồng sản phẩm ở đây là mức chung, từng sản phẩm có thể đặt mức riêng."
+  },
+  {
+   "key": "03_a3",
+   "start": 45.17,
+   "end": 61.62,
+   "vi": "Vào Cài đặt, Tip và lương. Chọn cách hỏi tip ở quầy, cách chia tip khi nhiều thợ cùng làm, trả tip vào bảng lương hay trả tiền mặt từ két, và các mức tip gợi ý trên màn hình khách."
+  },
+  {
+   "key": "04_a4",
+   "start": 62.52,
+   "end": 79.32,
+   "vi": "Hoa hồng tính trên giá sau giảm, chưa gồm thuế và tip, có thể trừ vật tư trước khi chia. Khách quay lại làm lại miễn phí trong số ngày đặt ở đây, hoa hồng xử lý theo lựa chọn bên cạnh."
+  },
+  {
+   "key": "05_a5",
+   "start": 80.22,
+   "end": 98.93,
+   "vi": "Với lương cứng, chọn trả đủ và trừ ngày nghỉ không lương, hay tính theo ngày công thực tế. Ngày công chuẩn là số cố định mỗi kỳ, hoặc theo lịch làm của từng thợ. Bật trả công khi làm vượt nếu tiệm trả thêm."
+  },
+  {
+   "key": "06_a6",
+   "start": 99.83,
+   "end": 118.98,
+   "vi": "Bảng lương tự tính theo các cài đặt này. Ví dụ thợ làm phiếu bốn trăm nghìn với hoa hồng sáu mươi phần trăm được hai trăm bốn mươi nghìn tiền công, cộng hai trăm nghìn tiền tip, phải trả bốn trăm bốn mươi nghìn."
+  },
+  {
+   "key": "07_end",
+   "start": 119.88,
+   "end": 132.07,
+   "vi": "Vậy là bạn đã cài xong cách trả lương và hoa hồng cho thợ. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
