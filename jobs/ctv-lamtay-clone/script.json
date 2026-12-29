@@ -1,0 +1,107 @@
+{
+ "total": 131.2,
+ "lines": [
+  {
+   "key": "00_hook",
+   "start": 0.5,
+   "end": 6.15,
+   "vi": "Bán qua cộng tác viên, mà sóp vẫn làm tay hết hả?"
+  },
+  {
+   "key": "01_p1",
+   "start": 7.05,
+   "end": 15.8,
+   "vi": "Có người mới vô, lại gửi hình, gửi bảng giá, chỉ từng bước. Mười người là mười lần!"
+  },
+  {
+   "key": "02_p2",
+   "start": 16.7,
+   "end": 22.54,
+   "vi": "Có đơn thì nhắn sóp. Sóp đang ngủ? Đơn nằm đó luôn!"
+  },
+  {
+   "key": "03_p3",
+   "start": 23.44,
+   "end": 29.64,
+   "vi": "Hoa hồng bấm máy tính từng đơn. Sai một số là mất lòng!"
+  },
+  {
+   "key": "04_p4",
+   "start": 30.54,
+   "end": 37.74,
+   "vi": "Tới kỳ trả tiền, ngồi cộng sổ từng người. Cộng tới sáng chưa xong!"
+  },
+  {
+   "key": "05_p5",
+   "start": 38.64,
+   "end": 43.93,
+   "vi": "Ai bán tốt, ai sắp bỏ cuộc? Hỏi tới là, chịu!"
+  },
+  {
+   "key": "06_p6",
+   "start": 44.83,
+   "end": 52.48,
+   "vi": "Người ta đông cộng tác viên thì giàu. Sóp đông cộng tác viên thì, đuối!"
+  },
+  {
+   "key": "07_flip",
+   "start": 53.38,
+   "end": 56.58,
+   "vi": "Thôi, dẹp! Để máy làm!"
+  },
+  {
+   "key": "08_s0",
+   "start": 57.48,
+   "end": 63.05,
+   "vi": "Đây, hệ thống cộng tác viên của Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "09_s1",
+   "start": 63.95,
+   "end": 72.6,
+   "vi": "Người mới tự đăng ký trên Website. Hình, giá, hướng dẫn có sẵn trong đó. Khỏi gửi!"
+  },
+  {
+   "key": "10_s2",
+   "start": 73.5,
+   "end": 79.34,
+   "vi": "Khách bấm linh là tự đặt. Sóp ngủ, bùm! Đơn vẫn vô!"
+  },
+  {
+   "key": "11_s3",
+   "start": 80.24,
+   "end": 87.16,
+   "vi": "Hoa hồng? Cài một lần. Đơn vào, bùm! Tự tính. Trả hàng, tự trừ."
+  },
+  {
+   "key": "12_s4",
+   "start": 88.06,
+   "end": 96.72,
+   "vi": "Còn trưởng nhóm? Hưởng thêm hoa hồng quản lý. Cả đội bán càng nhiều, mức càng cao!"
+  },
+  {
+   "key": "13_s5",
+   "start": 97.62,
+   "end": 103.82,
+   "vi": "Tới kỳ, bấm chốt. Bùm! Cả đội ra một phai chuyển khoản."
+  },
+  {
+   "key": "14_s6",
+   "start": 104.72,
+   "end": 112.83,
+   "vi": "Ai bán tốt, ai ngủ đông, mở báo cáo thấy liền. Bấm nhắc một cái, kéo họ dậy!"
+  },
+  {
+   "key": "15_s7",
+   "start": 113.73,
+   "end": 119.84,
+   "vi": "Mười người hay một trăm người, vẫn bấy nhiêu thao tác!"
+  },
+  {
+   "key": "16_cta",
+   "start": 120.74,
+   "end": 128.3,
+   "vi": "Bi Ti Ây Seo lơ, dùng thử miễn phí. Nhắn tin cho Bi Ti Ây liền đi sóp!"
+  }
+ ]
+}
