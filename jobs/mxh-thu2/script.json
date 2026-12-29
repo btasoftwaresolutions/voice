@@ -1,0 +1,41 @@
+{
+ "total": 60.5,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 10.100000000000001,
+   "vi": "Trời ơi, bán online mà chị vẫn ôm ba cái app trực tin nhắn hả?!"
+  },
+  {
+   "key": "l01",
+   "start": 10.3,
+   "end": 20.1,
+   "vi": "Facebook hỏi size, Instagram hỏi giá, Zalo đòi chốt đơn…"
+  },
+  {
+   "key": "l02",
+   "start": 20.3,
+   "end": 30.1,
+   "vi": "Livestream thì bình luận chạy như mưa, ghi sổ tay không kịp."
+  },
+  {
+   "key": "l03",
+   "start": 30.3,
+   "end": 40.1,
+   "vi": "Tới khuya ngồi dò lại: đơn này của ai, khách nào chuyển khoản rồi?"
+  },
+  {
+   "key": "l04",
+   "start": 40.3,
+   "end": 50.099999999999994,
+   "vi": "Sót một tin là mất luôn một khách."
+  },
+  {
+   "key": "l05",
+   "start": 50.3,
+   "end": 60.099999999999994,
+   "vi": "Bỏ ngay cách làm đó đi chị!"
+  }
+ ]
+}
