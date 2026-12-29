@@ -1,0 +1,53 @@
+{
+ "total": 72.2,
+ "lines": [
+  {
+   "key": "00_hook",
+   "start": 0.5,
+   "end": 7.66,
+   "vi": "Bán qua cộng tác viên, mà sóp vẫn làm tay hết hả?!"
+  },
+  {
+   "key": "01_p1",
+   "start": 8.56,
+   "end": 19.38,
+   "vi": "Có người mới vô, lại gửi hình, gửi bảng giá, chỉ từng bước. Mười người là mười lần!"
+  },
+  {
+   "key": "02_p2",
+   "start": 20.28,
+   "end": 27.54,
+   "vi": "Có đơn thì nhắn sóp. Sóp đang ngủ? Đơn nằm đó luôn!"
+  },
+  {
+   "key": "03_p3",
+   "start": 28.44,
+   "end": 36.16,
+   "vi": "Hoa hồng bấm máy tính từng đơn. Sai một số là mất lòng!"
+  },
+  {
+   "key": "04_p4",
+   "start": 37.06,
+   "end": 45.99,
+   "vi": "Tới kỳ trả tiền, ngồi cộng sổ từng người. Cộng tới sáng chưa xong!"
+  },
+  {
+   "key": "05_p5",
+   "start": 46.89,
+   "end": 53.71,
+   "vi": "Ai bán tốt, ai sắp bỏ cuộc? Hỏi tới là... chịu!"
+  },
+  {
+   "key": "06_p6",
+   "start": 54.61,
+   "end": 64.32,
+   "vi": "Người ta đông cộng tác viên thì giàu. Sóp đông cộng tác viên thì... đuối!"
+  },
+  {
+   "key": "07_flip",
+   "start": 65.22,
+   "end": 69.27,
+   "vi": "Thôi, dẹp! Để máy làm!"
+  }
+ ]
+}

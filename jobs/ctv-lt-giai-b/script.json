@@ -1,0 +1,59 @@
+{
+ "total": 89.6,
+ "lines": [
+  {
+   "key": "00_s0",
+   "start": 0.5,
+   "end": 7.43,
+   "vi": "Đây, hệ thống cộng tác viên của Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_s1",
+   "start": 8.33,
+   "end": 19.04,
+   "vi": "Người mới tự đăng ký trên Website. Hình, giá, hướng dẫn có sẵn trong đó. Khỏi gửi!"
+  },
+  {
+   "key": "02_s2",
+   "start": 19.94,
+   "end": 27.21,
+   "vi": "Khách bấm linh là tự đặt. Sóp ngủ, bùm! Đơn vẫn vô!"
+  },
+  {
+   "key": "03_s3",
+   "start": 28.11,
+   "end": 36.71,
+   "vi": "Hoa hồng? Cài một lần. Đơn vào, bùm! Tự tính. Trả hàng, tự trừ."
+  },
+  {
+   "key": "04_s4",
+   "start": 37.61,
+   "end": 48.32,
+   "vi": "Còn trưởng nhóm? Hưởng thêm hoa hồng quản lý. Cả đội bán càng nhiều, mức càng cao!"
+  },
+  {
+   "key": "05_s5",
+   "start": 49.22,
+   "end": 56.93,
+   "vi": "Tới kỳ, bấm chốt. Bùm! Cả đội ra một phai chuyển khoản."
+  },
+  {
+   "key": "06_s6",
+   "start": 57.83,
+   "end": 67.88,
+   "vi": "Ai bán tốt, ai ngủ đông, mở báo cáo thấy liền. Bấm nhắc một cái, kéo họ dậy!"
+  },
+  {
+   "key": "07_s7",
+   "start": 68.78,
+   "end": 76.38,
+   "vi": "Mười người hay một trăm người, vẫn bấy nhiêu thao tác!"
+  },
+  {
+   "key": "08_cta",
+   "start": 77.28,
+   "end": 86.66,
+   "vi": "Bi Ti Ây Seo lơ, dùng thử miễn phí. Nhắn tin cho Bi Ti Ây liền đi sóp!"
+  }
+ ]
+}
