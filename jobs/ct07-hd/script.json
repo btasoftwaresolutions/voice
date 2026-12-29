@@ -1,0 +1,53 @@
+{
+ "total": 118.7,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 12.26,
+   "vi": "Xin chào! Video này hướng dẫn thêm thợ cho tiệm, chọn cấp thợ, dịch vụ làm được, tài khoản app và mã PIN trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 13.16,
+   "end": 25.78,
+   "vi": "Vào Nhân sự, Danh sách thợ. Mỗi dòng cho biết cấp thợ, số dịch vụ làm được, cách trả lương và thợ đang trong ca hay không. Bấm Thêm thợ."
+  },
+  {
+   "key": "02_a2",
+   "start": 26.68,
+   "end": 41.92,
+   "vi": "Ô Người này chọn Người mới, hoặc chọn một nhân viên có sẵn, kể cả chủ tiệm cũng làm thợ được. Nhập tên, số điện thoại và chọn cấp thợ. Cấp thợ quyết định giá dịch vụ."
+  },
+  {
+   "key": "03_a3",
+   "start": 42.82,
+   "end": 55.36,
+   "vi": "Bên phải chọn cách trả lương, ví dụ hoa hồng phần trăm trên dịch vụ và trên sản phẩm bán kèm. Bên dưới tích những dịch vụ thợ làm được."
+  },
+  {
+   "key": "04_a4",
+   "start": 56.26,
+   "end": 75.32,
+   "vi": "Bật Cho xem lịch và tiền trên điện thoại để thợ đăng nhập app Bi Ti Ây Seo lơ bằng số điện thoại và mật khẩu. Vào ca bằng điện thoại thì thợ quét mã QR ở quầy. Mã PIN sáu số dùng để vào ca và ra ca tại máy POS."
+  },
+  {
+   "key": "05_a5",
+   "start": 76.22,
+   "end": 86.5,
+   "vi": "Bấm Lưu. Thợ mới hiện trong danh sách. Gói của tiệm giới hạn số thợ. Lễ tân và quản lý không tính vào số thợ."
+  },
+  {
+   "key": "06_a6",
+   "start": 87.4,
+   "end": 104.98,
+   "vi": "Bấm vào tên thợ để mở hồ sơ: doanh thu, tip và tiền tạm tính kỳ này, các tab Tay nghề, Cách trả lương, Lịch làm mặc định. Nút Tài khoản, PIN để đổi mật khẩu, còn Thôi làm thợ khi thợ nghỉ việc."
+  },
+  {
+   "key": "07_end",
+   "start": 105.88,
+   "end": 115.81,
+   "vi": "Vậy là bạn đã thêm thợ cho tiệm. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
