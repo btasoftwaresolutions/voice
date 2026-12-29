@@ -1,0 +1,59 @@
+{
+ "total": 127.6,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 10.43,
+   "vi": "Xin chào! Video này hướng dẫn thêm lễ tân, quản lý và phân quyền nhân viên cho tiệm trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 11.33,
+   "end": 22.57,
+   "vi": "Vào Cài đặt, Nhân viên và phân quyền. Tab Nhân viên liệt kê mọi tài khoản cùng vai trò và chi nhánh. Bấm Thêm nhân viên."
+  },
+  {
+   "key": "02_a2",
+   "start": 23.47,
+   "end": 40.53,
+   "vi": "Nhập họ tên, chức danh in trên hoá đơn và số điện thoại đăng nhập. Bên phải bật cho đăng nhập trang quản trị, đặt mật khẩu, và mã PIN dùng trên máy POS. Bấm Tạo ngẫu nhiên để có PIN ngay."
+  },
+  {
+   "key": "03_a3",
+   "start": 41.43,
+   "end": 52.83,
+   "vi": "Chọn vai trò, ví dụ Thu ngân cho lễ tân, hoặc Quản lý chi nhánh, rồi chọn chi nhánh nhân viên được vào. Bấm Tạo tài khoản."
+  },
+  {
+   "key": "04_a4",
+   "start": 53.73,
+   "end": 65.84,
+   "vi": "Tab Vai trò có sẵn Chủ cửa hàng, Quản lý chi nhánh, Thu ngân và Thợ, kèm số quyền đang bật. Bấm Sửa để xem quyền của từng vai trò."
+  },
+  {
+   "key": "05_a5",
+   "start": 66.74,
+   "end": 82.5,
+   "vi": "Mỗi vai trò có tên, mô tả và phạm vi dữ liệu: chỉ chi nhánh được giao hay tất cả chi nhánh. Có thể sao chép quyền từ vai trò khác, hoặc gõ vào ô tìm để tìm nhanh một quyền."
+  },
+  {
+   "key": "06_a6",
+   "start": 83.4,
+   "end": 99.85,
+   "vi": "Vài quyền nên xem kỹ: xem số điện thoại đầy đủ của khách, giảm giá, và chụp hoặc xoá ảnh Trước Sau. Tắt quyền nào thì nhân viên không thấy nút đó, và máy chủ cũng chặn thao tác đó."
+  },
+  {
+   "key": "07_a7",
+   "start": 100.75,
+   "end": 111.72,
+   "vi": "Tiệm cần vai trò khác, ví dụ điều phối viên không được thu tiền, thì bấm Tạo vai trò và chỉ bật những quyền cần dùng."
+  },
+  {
+   "key": "08_end",
+   "start": 112.62,
+   "end": 124.73,
+   "vi": "Vậy là bạn đã biết thêm nhân viên và phân quyền cho tiệm. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
