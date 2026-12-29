@@ -1,0 +1,47 @@
+{
+ "total": 133.1,
+ "lines": [
+  {
+   "key": "00_g1",
+   "start": 0.5,
+   "end": 22.4,
+   "vi": "Chủ tiệm nail gì mà ôm tới ba cuốn sổ vậy hả?! Sổ hẹn! Đang làm móng, điện thoại reo, bắt máy thì khách này chờ, không bắt thì khách kia mất! Ghi vội một dòng, hai khách trùng một giờ, trúng ngay một thợ!"
+  },
+  {
+   "key": "01_g2",
+   "start": 23.2,
+   "end": 35.02,
+   "vi": "Sổ tua! Khách vừa bước vô, cả tiệm hỏi, tới tua ai? Nhớ lộn một lượt là giận nhau cả ngày!"
+  },
+  {
+   "key": "02_g3",
+   "start": 35.82,
+   "end": 54.36,
+   "vi": "Sổ lương! Lật từng tờ phiếu, cộng hoa hồng, cộng típ, trừ tạm ứng. Sai một số, thợ buồn, thợ nghỉ, khách đi theo luôn! Làm chủ mà tối nào cũng ngồi làm kế toán! Thôi, dẹp!"
+  },
+  {
+   "key": "03_g4",
+   "start": 55.16,
+   "end": 73.28,
+   "vi": "Dẹp hết mấy cuốn sổ tay đi, để Bi Ti Ây Seo lơ giúp bạn! Khách tự đặt lịch trên Website, chọn dịch vụ, chọn thợ, chọn giờ. Giờ nào kín là không hiện, hết trùng!"
+  },
+  {
+   "key": "04_g5",
+   "start": 74.08,
+   "end": 93.88,
+   "vi": "Sợ khách hẹn rồi bỏ? Bật đặt cọc! Khách vãng lai thì tự lấy số, coi điện thoại là biết còn mấy người tới mình. Tới tua ai? Máy chỉ liền! Ai ít lượt được trước, khỏi nhớ, khỏi cãi!"
+  },
+  {
+   "key": "05_g6",
+   "start": 94.68,
+   "end": 113.22,
+   "vi": "Thu tiền xong, hoa hồng với típ tự chia đúng từng thợ. Ăn chia phần trăm, lương giờ, hay lương cứng, tính được hết! Thợ mở điện thoại là thấy tiền của mình, khỏi hỏi, khỏi nghi!"
+  },
+  {
+   "key": "06_g7",
+   "start": 114.02,
+   "end": 131.3,
+   "vi": "Tới kỳ, bấm chốt, bảng lương xong! Ba cuốn sổ, giờ còn một màn hình! Bi Ti Ây Seo lơ, dùng thử miễn phí. Nhắn tin cho Bi Ti Ây liền đi chủ tiệm!"
+  }
+ ]
+}
