@@ -1,0 +1,59 @@
+{
+ "total": 116.7,
+ "lines": [
+  {
+   "key": "00_intro",
+   "start": 0.5,
+   "end": 9.39,
+   "vi": "Xin chào! Video này hướng dẫn thêm dịch vụ và đặt giá theo từng cấp thợ trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_a1",
+   "start": 10.29,
+   "end": 20.57,
+   "vi": "Vào menu Dịch vụ. Dịch vụ chia theo nhóm, mỗi dịch vụ có giá riêng cho từng cấp thợ Junior, Senior và Master."
+  },
+  {
+   "key": "02_a2",
+   "start": 21.47,
+   "end": 32.35,
+   "vi": "Bấm Nhóm dịch vụ để thêm, đổi tên hoặc xếp lại thứ tự nhóm. Thứ tự ở đây là thứ tự khách thấy khi đặt lịch. Bấm Lưu."
+  },
+  {
+   "key": "03_a3",
+   "start": 33.25,
+   "end": 45.88,
+   "vi": "Bấm Thêm dịch vụ. Nhập tên, chọn nhóm, thời lượng làm, và thời gian đệm sau khi làm để dọn bàn. Khách không đặt được vào khoảng đệm này."
+  },
+  {
+   "key": "04_a4",
+   "start": 46.78,
+   "end": 60.53,
+   "vi": "Ở Giá theo cấp thợ, nhập giá Senior. Cấp nào để trống sẽ lấy bằng giá Senior. Ô bên dưới là phần trừ vật tư trước khi chia hoa hồng, nếu tiệm có trừ."
+  },
+  {
+   "key": "05_a5",
+   "start": 61.43,
+   "end": 75.54,
+   "vi": "Chọn những thợ làm được dịch vụ này. Bật Cho khách tự đặt để dịch vụ hiện trên website. Dịch vụ phụ như vẽ móng hay tháo gel thì bật Là dịch vụ làm thêm."
+  },
+  {
+   "key": "06_a6",
+   "start": 76.44,
+   "end": 87.67,
+   "vi": "Ô Đặt cọc chọn theo mức chung, không cần cọc, hoặc mức riêng cho dịch vụ này. Bấm Lưu, dịch vụ mới hiện trong danh sách."
+  },
+  {
+   "key": "07_a7",
+   "start": 88.57,
+   "end": 100.42,
+   "vi": "Khi không làm dịch vụ nào nữa, mở dịch vụ đó và bấm Ngừng nhận. Dịch vụ không hiện để đặt nữa, nhưng lịch sử cũ vẫn giữ nguyên."
+  },
+  {
+   "key": "08_end",
+   "start": 101.32,
+   "end": 113.77,
+   "vi": "Vậy là bạn đã biết cách thêm dịch vụ và đặt giá theo cấp thợ. Xem thêm hướng dẫn tại Bi Ti Ây Seo lơ chấm com. Cảm ơn bạn đã theo dõi!"
+  }
+ ]
+}
