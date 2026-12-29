@@ -1,0 +1,59 @@
+{
+ "total": 91.8,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 7.8,
+   "vi": "Chị ơi, cho em xin hình với bảng giá nha chị!"
+  },
+  {
+   "key": "l01",
+   "start": 8.8,
+   "end": 14.94,
+   "vi": "Chị ơi, món này còn hàng không chị?"
+  },
+  {
+   "key": "l02",
+   "start": 15.94,
+   "end": 21.62,
+   "vi": "Chị ơi, em có đơn nè chị!"
+  },
+  {
+   "key": "l03",
+   "start": 22.62,
+   "end": 30.12,
+   "vi": "Chị ơi, sao tháng này em có nhiêu đây hả chị?"
+  },
+  {
+   "key": "l04",
+   "start": 31.12,
+   "end": 38.16,
+   "vi": "Chị ơi! Chị ơi, em nhận được hoa hồng rồi!"
+  },
+  {
+   "key": "l05",
+   "start": 39.16,
+   "end": 46.66,
+   "vi": "Chị ơi, em rủ thêm bạn vô bán chung nha chị!"
+  },
+  {
+   "key": "l06",
+   "start": 47.66,
+   "end": 61.07,
+   "vi": "Chị ơi, cho em xin hình với bảng giá nha chị! Khách đang hỏi em nè. Chị ơi, món này còn hàng không chị?"
+  },
+  {
+   "key": "l07",
+   "start": 62.07,
+   "end": 75.03,
+   "vi": "Chị ơi, em có đơn nè chị! Khách lấy hai cái luôn! Chị ơi, sao tháng này em có nhiêu đây hả chị?"
+  },
+  {
+   "key": "l08",
+   "start": 76.03,
+   "end": 90.8,
+   "vi": "Chị ơi! Em nhận được hoa hồng rồi chị ơi, em cảm ơn chị nhiều nha! Chị ơi, em rủ thêm bạn vô bán chung nha chị!"
+  }
+ ]
+}
