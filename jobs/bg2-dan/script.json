@@ -1,0 +1,59 @@
+{
+ "total": 123.96,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 14.13,
+   "vi": "Mở bảng tính, dò giá từng món, cộng phí giao. Gõ tới trưa! Đang gõ, ba khách nữa hỏi giá. Ai trước, ai sau? Rối tung!"
+  },
+  {
+   "key": "l01",
+   "start": 15.13,
+   "end": 31.05,
+   "vi": "Trời ơi, làm lại từ đầu! Báo giá mới, báo giá mới nhất, báo giá chốt. Phai nào mới đúng đây? Gửi xong, khách im re. Xem chưa? Ai mà biết!"
+  },
+  {
+   "key": "l02",
+   "start": 32.05,
+   "end": 40.05,
+   "vi": "Mất khách, đâu phải vì giá cao. Mất vì báo giá chậm!"
+  },
+  {
+   "key": "l03",
+   "start": 41.05,
+   "end": 57.38,
+   "vi": "Từ nay, giá cứ ẩn, khách tự xin báo giá trên Website. Có Bi Ti Ây Seo lơ lo! Khách chọn món, nhập số lượng, bấm gửi. Khỏi nhắn qua nhắn lại!"
+  },
+  {
+   "key": "l04",
+   "start": 58.38,
+   "end": 70.96,
+   "vi": "Ting! Shop có thông báo liền. Mở ra, giá đã điền sẵn! Muốn bớt cho khách? Giảm từng món, phí giao tính luôn!"
+  },
+  {
+   "key": "l05",
+   "start": 71.96,
+   "end": 82.88,
+   "vi": "Gửi một đường link, qua Zalo hay email đều được! Khách mở xem là shop biết. Hết đoán mò!"
+  },
+  {
+   "key": "l06",
+   "start": 83.88,
+   "end": 96.88,
+   "vi": "Khách tự sửa trên báo giá, shop xem lại rồi gửi lại! Bản cũ vẫn lưu, khách luôn thấy bản mới. Hết nhầm giá!"
+  },
+  {
+   "key": "l07",
+   "start": 97.88,
+   "end": 109.63,
+   "vi": "Cần đặt cọc? Khách quét QR ngay trên báo giá! Khách bấm đồng ý, bùm! Thành đơn, đúng giá đã báo!"
+  },
+  {
+   "key": "l08",
+   "start": 110.63,
+   "end": 121.96,
+   "vi": "Báo bao nhiêu, chốt bao nhiêu, mở ra là thấy! Báo giá nhanh, khách khỏi chờ, shop khỏi mất đơn!"
+  }
+ ]
+}

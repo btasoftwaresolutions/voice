@@ -1,0 +1,35 @@
+{
+ "total": 52.96,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 15.38,
+   "vi": "Em ơi, chị cần một trăm mét vuông gạch lát nền, hai trăm mét vuông gạch ốp tường, bốn vòi sen, tám la va bô. Báo giá chị nha!"
+  },
+  {
+   "key": "l01",
+   "start": 16.38,
+   "end": 25.21,
+   "vi": "Em ơi, gạch lát nền chị lấy một trăm hai chục mét vuông nha!"
+  },
+  {
+   "key": "l02",
+   "start": 26.21,
+   "end": 32.54,
+   "vi": "Lâu quá, chị mua chỗ khác rồi em!"
+  },
+  {
+   "key": "l03",
+   "start": 33.54,
+   "end": 40.71,
+   "vi": "Gạch chị lấy một trăm hai chục mét vuông nha!"
+  },
+  {
+   "key": "l04",
+   "start": 41.71,
+   "end": 50.96,
+   "vi": "Ủa, có báo giá rồi hả em? Lẹ dữ! Chị đồng ý rồi đó nha!"
+  }
+ ]
+}
