@@ -1,0 +1,65 @@
+{
+ "total": 135.3,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 6.97,
+   "vi": "Câu này, một ngày shop trả lời mấy chục lần?"
+  },
+  {
+   "key": "l01",
+   "start": 7.97,
+   "end": 24.63,
+   "vi": "Lại bấm máy tính, gõ lại từ đầu! Khách sỉ một giá, đại lý một giá. Giá của ai, shop nhớ trong đầu hết! Gửi nhầm giá đại lý cho khách lẻ. Thôi xong!"
+  },
+  {
+   "key": "l02",
+   "start": 25.63,
+   "end": 30.22,
+   "vi": "Lại ngồi sửa từng đơn!"
+  },
+  {
+   "key": "l03",
+   "start": 31.22,
+   "end": 43.72,
+   "vi": "Ai thiếu, thiếu nhiêu, tới hạn chưa? Lật sổ mỏi tay! Bán sỉ để bán cho nhiều. Ai dè, việc tay cũng nhiều theo!"
+  },
+  {
+   "key": "l04",
+   "start": 44.72,
+   "end": 58.47,
+   "vi": "Thôi, khỏi nhớ! Để Bi Ti Ây Seo lơ nhớ giá giùm! Chia khách thành nhóm: khách sỉ, đại lý. Đủ điều kiện là tự vào nhóm!"
+  },
+  {
+   "key": "l05",
+   "start": 59.47,
+   "end": 75.72,
+   "vi": "Cài bậc giá một lần. Năm cái, hai mươi cái, năm mươi cái, mỗi mức một giá! Khách đăng nhập là thấy đúng giá của mình. Thêm số lượng, bùm! Giá tự xuống!"
+  },
+  {
+   "key": "l06",
+   "start": 76.72,
+   "end": 91.3,
+   "vi": "Ba sai ét, hai sai em? Cộng dồn đủ năm cái, vẫn được giá sỉ! Website, tại quầy, cộng tác viên, chung một bảng giá. Khỏi sửa từng đơn!"
+  },
+  {
+   "key": "l07",
+   "start": 92.3,
+   "end": 110.63,
+   "vi": "Sợ lộ giá? Ẩn luôn! Nhóm nào được phép mới thấy! Khách lạ muốn biết giá? Bấm xin báo giá. Giá điền sẵn, shop xem lại rồi gửi! Khách bấm đồng ý, bùm! Thành đơn, khỏi gõ lại!"
+  },
+  {
+   "key": "l08",
+   "start": 111.63,
+   "end": 127.88,
+   "vi": "Đại lý mua trước, trả sau? Cài hạn mức, cài ngày nợ. Vượt mức là máy chặn! Sắp tới hạn, máy tự nhắc. Đại lý mở web là biết mình nợ bao nhiêu!"
+  },
+  {
+   "key": "l09",
+   "start": 128.88,
+   "end": 134.3,
+   "vi": "Dạ, chị hỏi giá sỉ hả chị?"
+  }
+ ]
+}

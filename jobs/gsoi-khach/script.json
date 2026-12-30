@@ -1,0 +1,53 @@
+{
+ "total": 64.97,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 6.13,
+   "vi": "Shop ơi, áo này giá sỉ sao em?"
+  },
+  {
+   "key": "l01",
+   "start": 7.13,
+   "end": 13.38,
+   "vi": "Năm cái giá nhiêu? Hai chục cái giá nhiêu?"
+  },
+  {
+   "key": "l02",
+   "start": 14.38,
+   "end": 21.47,
+   "vi": "Ủa em, chị khách sỉ mà sao web tính giá lẻ?"
+  },
+  {
+   "key": "l03",
+   "start": 22.47,
+   "end": 27.88,
+   "vi": "Cho chị thiếu nha, cuối tháng trả!"
+  },
+  {
+   "key": "l04",
+   "start": 28.88,
+   "end": 32.22,
+   "vi": "Shop ơi!"
+  },
+  {
+   "key": "l05",
+   "start": 33.22,
+   "end": 42.38,
+   "vi": "Hỏi gì nữa em! Chị đặt xong rồi, năm chục cái, đúng giá đại lý luôn!"
+  },
+  {
+   "key": "l06",
+   "start": 43.38,
+   "end": 52.97,
+   "vi": "Shop ơi, áo này giá sỉ sao em? Năm cái giá nhiêu? Hai chục cái giá nhiêu?"
+  },
+  {
+   "key": "l07",
+   "start": 53.97,
+   "end": 63.97,
+   "vi": "Shop ơi! Hỏi gì nữa em! Chị đặt xong rồi, năm chục cái, đúng giá đại lý luôn!"
+  }
+ ]
+}
