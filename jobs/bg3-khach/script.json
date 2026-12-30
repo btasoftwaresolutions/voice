@@ -1,0 +1,41 @@
+{
+ "total": 58.22,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 7.05,
+   "vi": "Bốn vòi sen, tám lavabo. Báo giá chị nha!"
+  },
+  {
+   "key": "l01",
+   "start": 8.05,
+   "end": 14.8,
+   "vi": "Bốn vòi sen, tám la-va-bô. Báo giá chị nha!"
+  },
+  {
+   "key": "l02",
+   "start": 15.8,
+   "end": 30.05,
+   "vi": "Em ơi, chị cần một trăm mét vuông gạch lát nền, hai trăm mét vuông gạch ốp tường, bốn vòi sen, tám lavabo. Báo giá chị nha!"
+  },
+  {
+   "key": "l03",
+   "start": 31.05,
+   "end": 38.22,
+   "vi": "Gạch, chị lấy một trăm hai chục mét vuông nha!"
+  },
+  {
+   "key": "l04",
+   "start": 39.22,
+   "end": 48.89,
+   "vi": "Ủa, có báo giá rồi hả em? Lẹ dữ ha! Chị đồng ý rồi đó nha!"
+  },
+  {
+   "key": "l05",
+   "start": 49.89,
+   "end": 56.22,
+   "vi": "Lẹ dữ! Chị đồng ý rồi đó nha!"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "total": 33.13,
+ "lines": [
+  {
+   "key": "l00",
+   "start": 0.3,
+   "end": 9.13,
+   "vi": "Khách chọn món, nhập số lượng, bấm gửi. Khỏi nhắn qua, khỏi nhắn lại!"
+  },
+  {
+   "key": "l01",
+   "start": 10.13,
+   "end": 15.21,
+   "vi": "Khỏi nhắn qua nhắn lại!"
+  },
+  {
+   "key": "l02",
+   "start": 16.21,
+   "end": 24.21,
+   "vi": "Tinh! Shop có thông báo liền. Mở ra, giá đã điền sẵn!"
+  },
+  {
+   "key": "l03",
+   "start": 25.21,
+   "end": 31.13,
+   "vi": "Tinh tinh! Shop có thông báo liền."
+  }
+ ]
+}
