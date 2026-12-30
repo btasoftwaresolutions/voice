@@ -1,0 +1,53 @@
+{
+ "total": 63.5,
+ "lines": [
+  {
+   "key": "00_p01",
+   "start": 0.5,
+   "end": 5.85,
+   "vi": "Nhưng có những lúc, khách không cần xếp hàng chờ. Khi đó thu ngân tạo Phiếu mới ngay tại quầy."
+  },
+  {
+   "key": "01_p02",
+   "start": 6.75,
+   "end": 11.41,
+   "vi": "Có ba tình huống hay gặp. Một là tiệm đang có thợ rảnh, khách muốn làm liền."
+  },
+  {
+   "key": "02_p03",
+   "start": 12.31,
+   "end": 19.93,
+   "vi": "Hai là khách quen muốn làm với đúng thợ mình thích, mà thợ đó đang rảnh. Ba là khách chỉ mua sản phẩm, như lọ sơn hay dầu dưỡng móng."
+  },
+  {
+   "key": "03_p04",
+   "start": 20.83,
+   "end": 24.58,
+   "vi": "Thu ngân bấm Phiếu mới, hoặc nhấn phím ép ba trên máy tính."
+  },
+  {
+   "key": "04_p05",
+   "start": 25.48,
+   "end": 33.33,
+   "vi": "Chạm vào dịch vụ hay sản phẩm có hình để thêm vào phiếu. Ô khách thì gõ tên hoặc số điện thoại để tìm khách cũ, bỏ trống là Khách lẻ."
+  },
+  {
+   "key": "05_p06",
+   "start": 34.23,
+   "end": 43.21,
+   "vi": "Mỗi dịch vụ chọn một thợ, hoặc để Thợ theo tua cho máy tự xếp. Danh sách hiện rõ thợ nào rảnh, thợ nào đang bận. Thợ chưa vào ca thì bị khoá, không chọn được."
+  },
+  {
+   "key": "06_p07",
+   "start": 44.11,
+   "end": 55.36,
+   "vi": "Xong bấm Chuyển điều phối. Máy kiểm tra thợ ngay lúc bấm. Nếu thợ vừa nhận khách khác, máy hỏi đổi sang thợ đang rảnh, hay để khách chờ đúng thợ đó. Thợ rảnh thì bắt đầu làm liền, và nhận thông báo trên điện thoại."
+  },
+  {
+   "key": "07_p08",
+   "start": 56.26,
+   "end": 61.61,
+   "vi": "Phiếu chỉ có sản phẩm thì không cần thợ. Thu ngân bấm Thu, hoặc nhấn ép chín, thu tiền luôn."
+  }
+ ]
+}
