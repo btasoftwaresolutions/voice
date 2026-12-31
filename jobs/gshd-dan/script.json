@@ -1,0 +1,221 @@
+{
+ "total": 348.1,
+ "lines": [
+  {
+   "key": "01",
+   "start": 0.5,
+   "end": 9.56,
+   "vi": "Shop của bạn có khách lẻ, khách sỉ, và cả đại lý. Mỗi người một giá, làm sao để không báo nhầm?"
+  },
+  {
+   "key": "02",
+   "start": 10.46,
+   "end": 20.65,
+   "vi": "Trong video này, bạn sẽ cài giá sỉ một lần trên Bi Ti Ây Seo lơ, để Website tự tính đúng giá cho từng khách."
+  },
+  {
+   "key": "03",
+   "start": 21.55,
+   "end": 33.05,
+   "vi": "Ví dụ, áo thun giá lẻ một trăm tám mươi chín nghìn đồng. Mua từ năm cái còn một trăm sáu mươi chín nghìn, ai mua cũng được."
+  },
+  {
+   "key": "04",
+   "start": 33.95,
+   "end": 47.7,
+   "vi": "Từ hai mươi cái còn một trăm bốn mươi chín nghìn, dành cho khách sỉ và đại lý. Từ năm mươi cái còn một trăm hai mươi chín nghìn, chỉ dành cho đại lý."
+  },
+  {
+   "key": "05",
+   "start": 48.6,
+   "end": 55.67,
+   "vi": "Có ba bước: tạo nhóm khách, cài bậc giá, rồi xem khách mua trên Website."
+  },
+  {
+   "key": "06",
+   "start": 56.57,
+   "end": 60.93,
+   "vi": "Đầu tiên, vào Khách hàng, chọn Phân nhóm."
+  },
+  {
+   "key": "07",
+   "start": 61.83,
+   "end": 67.76,
+   "vi": "Bấm nút Phân khúc ở góc phải, đặt tên nhóm, ví dụ Khách sỉ."
+  },
+  {
+   "key": "08",
+   "start": 68.66,
+   "end": 80.24,
+   "vi": "Tiếp theo, chọn điều kiện để vào nhóm. Cách đơn giản nhất là dùng nhãn: khách nào được gắn nhãn khách sỉ thì thuộc nhóm này."
+  },
+  {
+   "key": "09",
+   "start": 81.14,
+   "end": 90.64,
+   "vi": "Bạn cũng có thể chọn theo chi tiêu hoặc số đơn. Khách mua đủ mức là tự vào nhóm, shop khỏi thêm tay."
+  },
+  {
+   "key": "10",
+   "start": 91.54,
+   "end": 98.08,
+   "vi": "Cột Khách khớp cho xem trước ai sẽ vào nhóm. Đúng rồi thì bấm Lưu."
+  },
+  {
+   "key": "11",
+   "start": 98.98,
+   "end": 102.3,
+   "vi": "Làm tương tự cho nhóm Đại lý."
+  },
+  {
+   "key": "12",
+   "start": 103.2,
+   "end": 110.52,
+   "vi": "Giờ mở sản phẩm cần bán sỉ, kéo xuống mục Giá sỉ, rồi bấm Thêm nhóm giá sỉ."
+  },
+  {
+   "key": "13",
+   "start": 111.42,
+   "end": 117.09,
+   "vi": "Chọn các sai dùng chung bảng giá, ở đây là ét, em và eo."
+  },
+  {
+   "key": "14",
+   "start": 117.99,
+   "end": 125.4,
+   "vi": "Dòng đầu tiên: từ năm cái, giá một trăm sáu mươi chín nghìn, chọn Mọi khách."
+  },
+  {
+   "key": "15",
+   "start": 126.3,
+   "end": 134.84,
+   "vi": "Bấm Thêm bậc. Từ hai mươi cái, giá một trăm bốn mươi chín nghìn, chọn Khách sỉ và Đại lý."
+  },
+  {
+   "key": "16",
+   "start": 135.74,
+   "end": 143.93,
+   "vi": "Thêm một bậc nữa: từ năm mươi cái, giá một trăm hai mươi chín nghìn, chỉ chọn Đại lý."
+  },
+  {
+   "key": "17",
+   "start": 144.83,
+   "end": 154.15,
+   "vi": "Cột So với giá lẻ cho biết mỗi bậc giảm bao nhiêu phần trăm, để shop cân lại lời lỗ trước khi lưu."
+  },
+  {
+   "key": "18",
+   "start": 155.05,
+   "end": 161.16,
+   "vi": "Xong thì bấm Lưu. Từ giờ, shop không phải nhớ giá của ai nữa."
+  },
+  {
+   "key": "19",
+   "start": 162.06,
+   "end": 174.6,
+   "vi": "Một điểm khách sỉ rất thích: các sai trong cùng nhóm được cộng dồn. Khách lấy ba áo sai ét, hai áo sai em, đủ năm cái, vẫn được giá sỉ."
+  },
+  {
+   "key": "20",
+   "start": 175.5,
+   "end": 183.08,
+   "vi": "Sản phẩm bán theo thùng hoặc hộp cũng cài được, mỗi đơn vị một bảng giá riêng."
+  },
+  {
+   "key": "21",
+   "start": 183.98,
+   "end": 189.65,
+   "vi": "Bây giờ, mình đóng vai khách hàng, vào Website của shop."
+  },
+  {
+   "key": "22",
+   "start": 190.55,
+   "end": 203.78,
+   "vi": "Khách chưa đăng nhập chỉ thấy bậc giá dành cho mọi người: mua từ năm cái, một trăm sáu mươi chín nghìn. Giá của khách sỉ và đại lý không bị lộ."
+  },
+  {
+   "key": "23",
+   "start": 204.68,
+   "end": 213.57,
+   "vi": "Khách sỉ đăng nhập, bảng giá tự hiện thêm bậc hai mươi cái, giá một trăm bốn mươi chín nghìn."
+  },
+  {
+   "key": "24",
+   "start": 214.47,
+   "end": 222.66,
+   "vi": "Còn đại lý đăng nhập thì thấy đủ cả ba bậc, tới một trăm hai mươi chín nghìn một cái."
+  },
+  {
+   "key": "25",
+   "start": 223.56,
+   "end": 232.45,
+   "vi": "Khách tăng số lượng tới đâu, giá đổi theo tới đó. Không cần nhập mã, không cần nhắn hỏi shop."
+  },
+  {
+   "key": "26",
+   "start": 233.35,
+   "end": 243.71,
+   "vi": "Trong giỏ hàng, ba áo sai ét và hai áo sai em được cộng dồn, cả năm cái đều tính một trăm sáu mươi chín nghìn."
+  },
+  {
+   "key": "27",
+   "start": 244.61,
+   "end": 257.93,
+   "vi": "Đại lý đặt năm mươi cái, tổng tiền hàng là sáu triệu bốn trăm năm mươi nghìn đồng. Tính theo giá lẻ thì phải chín triệu bốn trăm năm mươi nghìn."
+  },
+  {
+   "key": "28",
+   "start": 258.83,
+   "end": 269.98,
+   "vi": "Khách đặt xong, đơn về trang quản trị với đúng giá sỉ. Shop chỉ việc xác nhận và soạn hàng, khỏi ngồi sửa giá từng đơn."
+  },
+  {
+   "key": "29",
+   "start": 270.88,
+   "end": 280.73,
+   "vi": "Shop có hàng trăm sản phẩm? Vào Sản phẩm, chọn Giá sỉ, xuất file Ếch xeo, điền giá rồi nhập lại một lần."
+  },
+  {
+   "key": "30",
+   "start": 281.63,
+   "end": 287.21,
+   "vi": "Bấm Kiểm tra file để xem trước, thấy đúng rồi hãy nhập."
+  },
+  {
+   "key": "31",
+   "start": 288.11,
+   "end": 297.17,
+   "vi": "Không muốn người ngoài thấy giá? Vào Cài đặt bán hàng, bật Ẩn giá, và chọn nhóm khách được xem."
+  },
+  {
+   "key": "32",
+   "start": 298.07,
+   "end": 309.57,
+   "vi": "Bảng giá này dùng chung cho Website, ứng dụng, bán tại quầy và đơn của cộng tác viên. Bán ở đâu, khách sỉ cũng đúng giá sỉ."
+  },
+  {
+   "key": "33",
+   "start": 310.47,
+   "end": 320.22,
+   "vi": "Lưu ý: giá sỉ không áp dụng cho đơn trên Sóp pi, Tích Tóc Sóp, La za đa, và những dòng shop tự sửa giá."
+  },
+  {
+   "key": "34",
+   "start": 321.12,
+   "end": 330.1,
+   "vi": "Tóm lại, cài một lần, shop hết báo nhầm giá, hết trả lời đi trả lời lại, hết sửa đơn bằng tay."
+  },
+  {
+   "key": "35",
+   "start": 331.0,
+   "end": 339.45,
+   "vi": "Khách sỉ thì tự xem giá, tự đặt hàng bất cứ lúc nào, và có lý do để lấy thêm cho đủ bậc."
+  },
+  {
+   "key": "36",
+   "start": 340.35,
+   "end": 345.23,
+   "vi": "Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com."
+  }
+ ]
+}
