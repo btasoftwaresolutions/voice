@@ -1,0 +1,59 @@
+{
+ "total": 90.1,
+ "lines": [
+  {
+   "key": "00",
+   "start": 0.5,
+   "end": 6.0,
+   "vi": "Chọn các size dùng chung bảng giá, ở đây là S, M và L."
+  },
+  {
+   "key": "01",
+   "start": 6.9,
+   "end": 13.17,
+   "vi": "Chọn các sai dùng chung bảng giá, ở đây là ét, em mờ, và eo lờ."
+  },
+  {
+   "key": "02",
+   "start": 14.07,
+   "end": 26.7,
+   "vi": "Một điểm khách sỉ rất thích: các size trong cùng nhóm được cộng dồn. Khách lấy ba áo size S, hai áo size M, đủ năm cái, vẫn được giá sỉ."
+  },
+  {
+   "key": "03",
+   "start": 27.6,
+   "end": 34.4,
+   "vi": "Khách lấy ba áo sai nhỏ, hai áo sai vừa, đủ năm cái, vẫn được giá sỉ."
+  },
+  {
+   "key": "04",
+   "start": 35.3,
+   "end": 45.67,
+   "vi": "Trong giỏ hàng, ba áo size S và hai áo size M được cộng dồn, cả năm cái đều tính một trăm sáu mươi chín nghìn."
+  },
+  {
+   "key": "05",
+   "start": 46.57,
+   "end": 56.23,
+   "vi": "Shop có hàng trăm sản phẩm? Vào Sản phẩm, chọn Giá sỉ, xuất file Excel, điền giá rồi nhập lại một lần."
+  },
+  {
+   "key": "06",
+   "start": 57.13,
+   "end": 66.89,
+   "vi": "Shop có hàng trăm sản phẩm? Vào Sản phẩm, chọn Giá sỉ, xuất phai Ét xeo, điền giá rồi nhập lại một lần."
+  },
+  {
+   "key": "07",
+   "start": 67.79,
+   "end": 77.29,
+   "vi": "Lưu ý: giá sỉ không áp dụng cho đơn trên Shopee, TikTok Shop, Lazada, và những dòng shop tự sửa giá."
+  },
+  {
+   "key": "08",
+   "start": 78.19,
+   "end": 87.25,
+   "vi": "Không muốn người ngoài thấy giá? Vào Cài đặt bán hàng, bật Ẩn giá, và chọn nhóm khách được xem."
+  }
+ ]
+}
