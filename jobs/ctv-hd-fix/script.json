@@ -1,0 +1,23 @@
+{
+ "total": 36.2,
+ "lines": [
+  {
+   "key": "00_051",
+   "start": 0.5,
+   "end": 8.6,
+   "vi": "Nút Chia sẻ mở ngay các ứng dụng trên điện thoại để gửi link cho bạn bè, người quen."
+  },
+  {
+   "key": "01_069",
+   "start": 9.5,
+   "end": 23.78,
+   "vi": "Ở trang cộng tác viên, phần Bán hàng của bạn cho xem số liệu theo thời gian chọn: số đơn, doanh số, hoa hồng đã duyệt, hoàn trả và số cộng tác viên đã mời."
+  },
+  {
+   "key": "02_075",
+   "start": 24.68,
+   "end": 33.31,
+   "vi": "Trong cài đặt Hoá đơn điện tử, đơn cộng tác viên đặt hộ có thể dùng ký hiệu hoá đơn riêng."
+  }
+ ]
+}
