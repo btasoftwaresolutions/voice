@@ -1,0 +1,137 @@
+{
+ "total": 225.5,
+ "lines": [
+  {
+   "key": "00_001",
+   "start": 0.5,
+   "end": 11.13,
+   "vi": "Khách của bạn mua ở đâu? Trên website, trong app, trên Shopee, TikTok, qua Facebook, Zalo, hay ngay tại cửa hàng."
+  },
+  {
+   "key": "01_002",
+   "start": 12.03,
+   "end": 17.35,
+   "vi": "Mỗi nơi một phần mềm, một cuốn sổ, một file ếch xeo?"
+  },
+  {
+   "key": "02_003",
+   "start": 18.25,
+   "end": 26.0,
+   "vi": "Với Bi Ti Ây Seo lơ, tất cả về một chỗ. Cùng xem một ngày của Em en Em Phét sần."
+  },
+  {
+   "key": "03_004",
+   "start": 26.9,
+   "end": 38.83,
+   "vi": "Bảy giờ sáng, website đã bán từ đêm qua. Hơn một trăm sáu mươi giao diện theo ngành, đổi mẫu, sửa khối, xuất bản trong vài phút."
+  },
+  {
+   "key": "04_005",
+   "start": 39.73,
+   "end": 48.8,
+   "vi": "Thanh toán chuyển khoản tự xác nhận. Giao hàng tự báo phí từ các hãng, tạo vận đơn một lần bấm."
+  },
+  {
+   "key": "05_006",
+   "start": 49.7,
+   "end": 59.1,
+   "vi": "Khách quen thì mở app mang tên shop, nhận thông báo khuyến mãi và đơn hàng ngay trên màn hình khóa."
+  },
+  {
+   "key": "06_007",
+   "start": 60.0,
+   "end": 70.46,
+   "vi": "Tám giờ, đại lý đặt sỉ. Cùng một sản phẩm, giá sỉ theo số lượng và theo nhóm khách, chung một kho với khách lẻ."
+  },
+  {
+   "key": "07_008",
+   "start": 71.36,
+   "end": 82.33,
+   "vi": "Khách công trình hỏi giá? Ẩn giá trên website, khách gửi yêu cầu, shop gửi báo giá. Khách đồng ý online là thành đơn."
+  },
+  {
+   "key": "08_009",
+   "start": 83.23,
+   "end": 93.68,
+   "vi": "Mười giờ, cộng tác viên chia sẻ link. Đơn ghi đúng người, hoa hồng tự tính, cuối kỳ xuất một file chuyển khoản."
+  },
+  {
+   "key": "09_010",
+   "start": 94.58,
+   "end": 105.47,
+   "vi": "Trưa nay chạy flash sale. Thêm mã giảm giá, khuyến mãi tự động, đồng giá, mua ích tặng y, áp đúng cho từng kênh bán."
+  },
+  {
+   "key": "10_011",
+   "start": 106.37,
+   "end": 117.69,
+   "vi": "Đơn Shopee, TikTok Shop về cùng danh sách. Đăng sản phẩm lên sàn, tồn kho trừ chung, đối soát tiền sàn không cần ếch xeo."
+  },
+  {
+   "key": "11_012",
+   "start": 118.59,
+   "end": 130.43,
+   "vi": "Khách nhắn Facebook, Instagram, Zalo? Mọi tin nhắn về một hộp. Tạo đơn ngay trong khung chat, chốt đơn từ bình luận livestream."
+  },
+  {
+   "key": "12_013",
+   "start": 131.33,
+   "end": 141.7,
+   "vi": "Khách mua đủ, tự lên hạng. Tích điểm, đổi quà, nạp thẻ thành viên trả trước, dùng được cả online lẫn tại quầy."
+  },
+  {
+   "key": "13_014",
+   "start": 142.6,
+   "end": 153.23,
+   "vi": "Đại lý mua trước trả sau? Công nợ theo hạn mức, tự nhắc khi đến hạn. Nhập hàng nhà cung cấp cũng ghi nợ, trả dần."
+  },
+  {
+   "key": "14_015",
+   "start": 154.13,
+   "end": 163.27,
+   "vi": "Năm giờ chiều, hàng về. Mỗi món có vị trí kệ, lô, hạn dùng. Soạn đơn là biết đi thẳng tới ô nào."
+  },
+  {
+   "key": "15_016",
+   "start": 164.17,
+   "end": 170.63,
+   "vi": "Ba chi nhánh, một màn hình tồn kho. Thiếu ở đâu, chuyển kho ở đó."
+  },
+  {
+   "key": "16_017",
+   "start": 171.53,
+   "end": 181.98,
+   "vi": "Ca tối giao cho nhân viên. Mỗi người một vai trò, chỉ thấy đúng việc của mình, che số điện thoại khách nếu cần."
+  },
+  {
+   "key": "17_018",
+   "start": 182.88,
+   "end": 190.11,
+   "vi": "Cuối ngày, mở Tổng quan: doanh thu từng kênh, đơn cần xử lý, hàng sắp hết."
+  },
+  {
+   "key": "18_019",
+   "start": 191.01,
+   "end": 198.33,
+   "vi": "Mười một giờ đêm, shop tắt đèn. Website, app, sàn và cộng tác viên vẫn bán."
+  },
+  {
+   "key": "19_020",
+   "start": 199.23,
+   "end": 210.73,
+   "vi": "Website, app, sỉ lẻ, cộng tác viên, khuyến mãi, báo giá, công nợ, thành viên, sàn, mạng xã hội, phân quyền, kho, chi nhánh."
+  },
+  {
+   "key": "20_021",
+   "start": 211.63,
+   "end": 215.3,
+   "vi": "Bán ở mọi nơi. Quản lý ở một chỗ."
+  },
+  {
+   "key": "21_022",
+   "start": 216.2,
+   "end": 222.57,
+   "vi": "Bi Ti Ây Seo lơ. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com."
+  }
+ ]
+}
