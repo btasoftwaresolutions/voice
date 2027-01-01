@@ -1,0 +1,71 @@
+{
+ "total": 94.9,
+ "lines": [
+  {
+   "key": "00_14n",
+   "start": 0.5,
+   "end": 7.04,
+   "vi": "Khách vãng lai thì chạm vào dịch vụ, rồi tìm tên khách ở bên phải."
+  },
+  {
+   "key": "01_16n",
+   "start": 7.94,
+   "end": 17.87,
+   "vi": "Qua tab Điều phối: khách đang chờ, đang làm, chờ thu tiền. Cột bên phải là thợ trong ca, theo thứ tự tua."
+  },
+  {
+   "key": "02_17n",
+   "start": 18.77,
+   "end": 27.57,
+   "vi": "Bật Chia tua tự động thì hệ thống xếp khách cho thợ tới lượt. Muốn tự chọn thì bấm Chọn thợ."
+  },
+  {
+   "key": "03_k1",
+   "start": 28.47,
+   "end": 33.36,
+   "vi": "Làm xong, khách vào Lịch của tôi, bấm Đánh giá."
+  },
+  {
+   "key": "04_k2",
+   "start": 34.26,
+   "end": 40.71,
+   "vi": "Chấm sao cho buổi làm, chấm riêng từng thợ, viết vài chữ rồi gửi."
+  },
+  {
+   "key": "05_k3",
+   "start": 41.61,
+   "end": 50.84,
+   "vi": "Đánh giá xong, khách cũng có thể viết nhận xét trên Gu gồ. Nhận xét đã chép sẵn, chỉ cần dán vào."
+  },
+  {
+   "key": "06_k4",
+   "start": 51.74,
+   "end": 58.54,
+   "vi": "Chưa hài lòng thì khách góp ý riêng, chọn cách muốn tiệm liên hệ lại."
+  },
+  {
+   "key": "07_h1",
+   "start": 59.44,
+   "end": 65.81,
+   "vi": "Mở Đánh giá của tôi, Anna thấy khách chấm mấy sao, khen điều gì."
+  },
+  {
+   "key": "08_c1",
+   "start": 66.71,
+   "end": 76.47,
+   "vi": "Vào Đánh giá dịch vụ: điểm trung bình bao nhiêu, ai khen, ai chưa hài lòng, mấy khách đã bấm qua Gu gồ."
+  },
+  {
+   "key": "09_c2",
+   "start": 77.37,
+   "end": 83.38,
+   "vi": "Gọi lại khách rồi bấm Đã liên hệ. Muốn cảm ơn thì tặng điểm."
+  },
+  {
+   "key": "10_c3",
+   "start": 84.28,
+   "end": 91.95,
+   "vi": "Muốn mời khách qua Gu gồ, chủ tiệm dán link Gu gồ của tiệm vào Cài đặt là xong."
+  }
+ ]
+}
