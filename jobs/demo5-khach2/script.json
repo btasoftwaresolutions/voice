@@ -1,0 +1,47 @@
+{
+ "total": 50.7,
+ "lines": [
+  {
+   "key": "00_m03",
+   "start": 0.5,
+   "end": 7.3,
+   "vi": "Bước 1, chọn dịch vụ muốn làm. Giá và thời gian làm ghi sẵn bên cạnh."
+  },
+  {
+   "key": "01_m04",
+   "start": 8.2,
+   "end": 15.0,
+   "vi": "Bước 2, chọn thợ. Chưa quen ai thì để Thợ bất kỳ. Chị Emma chọn Anna."
+  },
+  {
+   "key": "02_m05",
+   "start": 15.9,
+   "end": 21.57,
+   "vi": "Bước 3, chọn ngày và giờ. Giờ nào còn trống mới hiện ra."
+  },
+  {
+   "key": "03_m06",
+   "start": 22.47,
+   "end": 26.83,
+   "vi": "Bước 4, nhập tên, số điện thoại và email."
+  },
+  {
+   "key": "04_m6b",
+   "start": 27.73,
+   "end": 33.75,
+   "vi": "Tiệm có yêu cầu cọc thì chọn cách trả cọc, rồi bấm đặt lịch."
+  },
+  {
+   "key": "05_m07",
+   "start": 34.65,
+   "end": 40.32,
+   "vi": "Đặt xong, khách có mã QR. Tới tiệm, đưa mã này cho quầy."
+  },
+  {
+   "key": "06_m08",
+   "start": 41.22,
+   "end": 47.76,
+   "vi": "Bận thì mở lại trang này, tự đổi giờ hoặc huỷ, không cần gọi tiệm."
+  }
+ ]
+}
