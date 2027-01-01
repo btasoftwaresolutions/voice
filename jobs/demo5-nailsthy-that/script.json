@@ -1,0 +1,269 @@
+{
+ "total": 352.9,
+ "lines": [
+  {
+   "key": "00_A",
+   "start": 0.5,
+   "end": 6.0,
+   "vi": "Đây là tiệm Nails THY, đang chạy trên Bi Ti Ây Seo lơ."
+  },
+  {
+   "key": "01_A",
+   "start": 6.9,
+   "end": 17.26,
+   "vi": "Mình sẽ làm thử từng vai: khách hàng, thu ngân, thợ, rồi tới chủ tiệm. Bấm ở đâu, ra cái gì, anh chị xem luôn."
+  },
+  {
+   "key": "02_B",
+   "start": 18.16,
+   "end": 24.09,
+   "vi": "Chị Emma mở Website của tiệm trên điện thoại, bấm Đặt lịch."
+  },
+  {
+   "key": "03_B",
+   "start": 24.99,
+   "end": 32.66,
+   "vi": "Chọn nhóm Manicure, bấm dấu cộng ở Gel Manicure. Giá và thời gian làm hiện sẵn."
+  },
+  {
+   "key": "04_B",
+   "start": 33.56,
+   "end": 40.45,
+   "vi": "Bước hai là chọn thợ. Chị chọn Anna. Ai cũng được thì chọn Thợ bất kỳ."
+  },
+  {
+   "key": "05_B",
+   "start": 41.35,
+   "end": 48.06,
+   "vi": "Bước ba, chọn ngày và giờ. Chỉ những giờ Anna còn trống mới hiện ra."
+  },
+  {
+   "key": "06_B",
+   "start": 48.96,
+   "end": 57.76,
+   "vi": "Bước bốn, nhập tên, số điện thoại, email. Tiệm này yêu cầu cọc ba mươi phần trăm để giữ chỗ."
+  },
+  {
+   "key": "07_B",
+   "start": 58.66,
+   "end": 63.98,
+   "vi": "Xong. Khách có mã đặt chỗ và mã Q R để đưa cho quầy."
+  },
+  {
+   "key": "08_B",
+   "start": 64.88,
+   "end": 71.94,
+   "vi": "Muốn đổi giờ hay huỷ, khách mở lại trang này tự làm, không cần gọi tiệm."
+  },
+  {
+   "key": "09_B",
+   "start": 72.84,
+   "end": 81.3,
+   "vi": "Khách không hẹn trước thì lấy số ở máy đặt ngay cửa: chọn dịch vụ, nhập tên, bấm Lấy số."
+  },
+  {
+   "key": "10_B",
+   "start": 82.2,
+   "end": 90.21,
+   "vi": "Quét mã là theo dõi được trên điện thoại: số của mình, và còn mấy người phía trước."
+  },
+  {
+   "key": "11_C",
+   "start": 91.11,
+   "end": 97.74,
+   "vi": "Giờ qua thu ngân. Đầu ngày, mở ca và nhập số tiền có sẵn trong két."
+  },
+  {
+   "key": "12_C",
+   "start": 98.64,
+   "end": 104.48,
+   "vi": "Chị Emma tới. Bấm Quét mã, quét mã Q R hoặc gõ mã đặt chỗ."
+  },
+  {
+   "key": "13_C",
+   "start": 105.38,
+   "end": 111.57,
+   "vi": "Phiếu mở đúng khách, đúng thợ, đúng dịch vụ. Bấm Khách đã đến."
+  },
+  {
+   "key": "14_C",
+   "start": 112.47,
+   "end": 120.32,
+   "vi": "Khách vãng lai thì bấm Phiếu mới. Chạm vào dịch vụ, rồi tìm tên khách ở bên phải."
+  },
+  {
+   "key": "15_C",
+   "start": 121.22,
+   "end": 126.02,
+   "vi": "Bấm Chuyển điều phối. Khách có số thứ tự liền."
+  },
+  {
+   "key": "16_C",
+   "start": 126.92,
+   "end": 136.59,
+   "vi": "Qua tab Điều phối. Dải trên cùng là thứ tự tua, bên dưới là khách đang chờ, đang làm, và chờ thu tiền."
+  },
+  {
+   "key": "17_C",
+   "start": 137.49,
+   "end": 145.5,
+   "vi": "Bật Tự động thì hệ thống xếp khách cho thợ tới lượt. Muốn tự chọn thì bấm Chọn thợ."
+  },
+  {
+   "key": "18_C",
+   "start": 146.4,
+   "end": 153.2,
+   "vi": "Thợ làm xong, phiếu nằm sẵn ở đây. Bấm vào là thu, không nhập lại gì."
+  },
+  {
+   "key": "19_C",
+   "start": 154.1,
+   "end": 158.9,
+   "vi": "Bước một, xem lại phiếu. Tiền cọc đã được trừ."
+  },
+  {
+   "key": "20_C",
+   "start": 159.8,
+   "end": 166.87,
+   "vi": "Bước hai, tip. Khách tự chọn trên màn hình của mình, hoặc quầy bấm giúp."
+  },
+  {
+   "key": "21_C",
+   "start": 167.77,
+   "end": 173.0,
+   "vi": "Bước ba, chọn cách trả, nhập số khách đưa, bấm Thu."
+  },
+  {
+   "key": "22_C",
+   "start": 173.9,
+   "end": 179.48,
+   "vi": "Máy báo tiền thối, in hoá đơn, rồi qua khách tiếp theo."
+  },
+  {
+   "key": "23_C",
+   "start": 180.38,
+   "end": 188.4,
+   "vi": "Cuối ngày, đếm tiền trong két, nhập vào, bấm Chốt ca. Lệch bao nhiêu, máy báo liền."
+  },
+  {
+   "key": "24_D",
+   "start": 189.3,
+   "end": 196.62,
+   "vi": "Tới lượt thợ. Anna vào ca bằng mã PIN ở quầy, hoặc quét mã bằng điện thoại."
+  },
+  {
+   "key": "25_D",
+   "start": 197.52,
+   "end": 204.76,
+   "vi": "Quầy xếp khách là máy Anna hiện liền: khách tên gì, làm gì, có ghi chú gì."
+  },
+  {
+   "key": "26_D",
+   "start": 205.66,
+   "end": 210.72,
+   "vi": "Bấm Mở việc đang làm, rồi chụp ảnh trước khi làm."
+  },
+  {
+   "key": "27_D",
+   "start": 211.62,
+   "end": 219.46,
+   "vi": "Đồng hồ chạy theo thời gian của dịch vụ. Cần thêm giờ thì bấm cộng mười lăm phút."
+  },
+  {
+   "key": "28_D",
+   "start": 220.36,
+   "end": 226.47,
+   "vi": "Khách muốn vẽ thêm hai móng? Bấm Báo quầy, chọn dịch vụ, gửi."
+  },
+  {
+   "key": "29_D",
+   "start": 227.37,
+   "end": 234.95,
+   "vi": "Bên quầy hiện thông báo. Thu ngân bấm Thêm vào phiếu, tiền cộng đúng cho Anna."
+  },
+  {
+   "key": "30_D",
+   "start": 235.85,
+   "end": 242.56,
+   "vi": "Làm xong, bấm Xong hết, chụp ảnh sau, bấm Đồng ý. Phiếu tự qua quầy."
+  },
+  {
+   "key": "31_D",
+   "start": 243.46,
+   "end": 251.83,
+   "vi": "Khách trả tiền rồi, Anna mở tab Tiền: hoa hồng bao nhiêu, tip bao nhiêu, của khách nào."
+  },
+  {
+   "key": "32_D",
+   "start": 252.73,
+   "end": 258.05,
+   "vi": "Tab Lịch làm để coi ca của mình và gửi đơn xin nghỉ."
+  },
+  {
+   "key": "33_E",
+   "start": 258.95,
+   "end": 267.66,
+   "vi": "Cuối cùng là chủ tiệm. Mở điện thoại là thấy hôm nay thu bao nhiêu, còn mấy khách đang chờ."
+  },
+  {
+   "key": "34_E",
+   "start": 268.56,
+   "end": 276.75,
+   "vi": "Vào Dịch vụ để đặt giá theo cấp thợ, thời gian làm, và mỗi dịch vụ tính mấy lượt tua."
+  },
+  {
+   "key": "35_E",
+   "start": 277.65,
+   "end": 285.06,
+   "vi": "Vào Thợ, chọn Anna. Đánh dấu dịch vụ Anna làm được, rồi chọn cách trả lương."
+  },
+  {
+   "key": "36_E",
+   "start": 285.96,
+   "end": 291.11,
+   "vi": "Ăn chia, theo giờ, lương cứng, hay kết hợp đều có."
+  },
+  {
+   "key": "37_E",
+   "start": 292.01,
+   "end": 298.81,
+   "vi": "Muốn khách đặt cọc thì bật ở đây: cọc bao nhiêu, huỷ trước mấy tiếng."
+  },
+  {
+   "key": "38_E",
+   "start": 299.71,
+   "end": 308.33,
+   "vi": "Mở Bảng lương, bấm vào Anna. Phiếu của chị Emma đã nằm trong này, tự cộng hoa hồng và tip."
+  },
+  {
+   "key": "39_E",
+   "start": 309.23,
+   "end": 313.34,
+   "vi": "Thưởng hay tạm ứng thì bấm Thêm khoản."
+  },
+  {
+   "key": "40_E",
+   "start": 314.24,
+   "end": 320.78,
+   "vi": "Hết kỳ, bấm Chốt kỳ là số liệu khoá lại, rồi xuất tệp gửi kế toán."
+  },
+  {
+   "key": "41_E",
+   "start": 321.68,
+   "end": 327.09,
+   "vi": "Ai giảm giá, ai sửa lượt tua, mở Nhật ký là thấy hết."
+  },
+  {
+   "key": "42_F",
+   "start": 327.99,
+   "end": 333.92,
+   "vi": "Bốn vai trò, mỗi người một màn hình, dữ liệu chung một chỗ."
+  },
+  {
+   "key": "43_F",
+   "start": 334.82,
+   "end": 349.97,
+   "vi": "Bi Ti Ây Seo lơ cho tiệm nail. Dùng thử miễn phí tại Bi Ti Ây Seo lơ chấm com, gạch chéo tiệm nail. Hoặc nhắn WhatsApp, đội Bi Ti Ây hướng dẫn cài đặt cho tiệm mình."
+  }
+ ]
+}
